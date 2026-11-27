@@ -10,11 +10,11 @@ QuestingTree,,Древо заданий
 Questing,,Задания
 Inventory,,Инвентарь
 Journal,,Дневник
-Spellbook,,Книга заклинаний
+Spellbook,,Книга магии
 Success,,Успех
 Failure,,Провал
 Failed,,Провалено
-Locked,,Заблокировано
+Locked,,Заперто
 Crowns,,{0} крон
 Strength,,Сила
 Level,,Уровень
@@ -29,7 +29,7 @@ Natural_20,,Натуральная 20
 NAT_1,,НАТ. 1
 Natural_1,,Натуральная 1
 Cantrips,,Заговоры
-Spells,,Заклинания
+Spells,,Магия
 Xp_Gained,,Получен опыт: {0} XP!
 Crowns_Gained,,Получен предмет: «Горсть крон».
 Item_Gained,,Получен предмет: «{0}».
@@ -42,10 +42,10 @@ QuestPoint_Updated,,Задание «{0}» обновлено.
 TriInteraction_Enter,,Войти
 TriInteraction_Trifle,,Стянуть
 TriInteraction_Behold,,Осмотреть
-TriInteraction_Engage,,Взаимодействовать
+TriInteraction_Engage,,Говорить
 Examine_Examine,,Изучить
 Examine_Memorize,,Запомнить
-Examine_Consume,,Использовать
+Examine_Consume,,Применить
 Haggle,,[Торг: {0}%]
 Check,,Проверка
 IROLL_Strength,,[Проверка Силы]
@@ -350,7 +350,7 @@ FinalMessage_4,OBJ,"Не терпится увидеть, что ты выкин
 Cant_Reach,,Отсюда не дотянуться.
 QuickResponse_Empty,,"Хм. Нечего сказать, да?"
 Success_Uppercase,,УСПЕХ
-Resisted_Uppercase,,СОПРОТИВЛЕНИЕ
+Resisted_Uppercase,,ОТРАЖЕНО
 Resistance_Magic,,Сопротивление магии
 Resistance_Legendary,,Легендарное сопротивление
 Counterspell,,Контрзаклинание
@@ -419,16 +419,16 @@ Democratic_Heal,,[Вестник демократии] Восстановлен�
 DialogError,,ВНИМАНИЕ: ОШИБКА В «{0}»
 DialogWarning,,ВНИМАНИЕ: Отсутствует строка в диалоге «{0}»
 Saving_Autosaving,,Автосохранение...
-Saving_Quicksaving,,Быстрое сохранение...
-Saving_InDialog,,Нельзя сохраняться во время диалога
+Saving_Quicksaving,,Быстросохранение...
+Saving_InDialog,,Нельзя сохранять в диалоге
 Saving_NoQuickSave,,Сейчас нельзя сохранить игру
 Saving_Save,,- Сохранить -
 Saving_Overwrite,,- Перезаписать -
-Loading_InDialog,,Нельзя загружаться во время диалога
+Loading_InDialog,,Нельзя загружать в диалоге
 Loading_NoQuickLoad,,Сейчас нельзя загрузиться
 Loading_NoSaveFile,,Нет доступного сохранения для загрузки
-Confirm_QuickLoad,,Загрузить быстрое сохранение?
-Confirm_QuitToMenu,,Выйти в главное меню?
+Confirm_QuickLoad,,Быстрая загрузка?
+Confirm_QuitToMenu,,Выйти в меню?
 Confirm_Skip_Level,,Пропустить это повышение уровня? Вы всегда сможете открыть лист персонажа и завершить его позже.
 Confirm_Spend_HP,,<shake>Пожертвовать</shake> {0} хитами для разблокировки?
 Confirm_Spend_Shard,,Потратить 1 Осколок для разблокировки?
@@ -487,23 +487,23 @@ Spellbook_NoSpells_Spam_0,,Тебе нужна молитва. Отчаянно.
 Spellbook_NoSpells_Spam_1,,Угх. У меня голова разболелась. Прекрати.
 Spellbook_NoSpells_Spam_2,,"Ещё буквально пару раз — уверен, сработает."
 SpellBook_InvalidTarget,,Нет подходящей цели.
-SpellBook_Target,,- Сотворить «{0}» -
+SpellBook_Target,,- Магия: {0} -
 SpellBook_Target_Title,,Цель для «{0}»
 SpellBook_Warning_Magic,,Внимание: Сопротивление магии
 SpellBook_Warning_Legendary,,Внимание: Легендарное сопротивление
-SpellBook_ItemCast,,Потрачено: {0}.
-SpellBook_Prepare,,- Подготовить -
+SpellBook_ItemCast,,Трата: {0}.
+SpellBook_Prepare,,- Готовить -
 SpellBook_Unprepare,,- Убрать -
 SpellBook_Prepare_Amount,,Нужно подготовить: {0}
-SpellBook_PreparedSpells,,Подготовленные заклинания
+SpellBook_PreparedSpells,,Подготовлено
 SpellBook_PreparedSpells_Info,,"Сколько заклинаний подготовлено сейчас. Подготавливать их можно у святилища в любое время.
 
 Лимит подготовки: 2 + уровень класса + модификатор Интеллекта."
-SpellBook_DifficultyClass,,Сложность заклинаний
+SpellBook_DifficultyClass,,Сложность магии
 SpellBook_DifficultyClass_Info,,"СЛ, которую цель должна выбросить при спасброске от вашего заклинания.
 
 СЛ равна: 8 + модификатор Мудрости или Интеллекта (что выше) + бонус мастерства."
-SpellBook_CollectedSpells,,Собранные заклинания
+SpellBook_CollectedSpells,,Изученная магия
 SpellBook_CollectedSpells_Info,,Число заклинаний в вашей книге. Новые открываются путём сбора и запоминания свитков.
 SpellTile_NoCast,,Незачем творить это заклинание.
 SpellTile_ShortRest,,Короткий отдых
@@ -585,7 +585,7 @@ Spell_PrayerofHealing_Ettir_0,Ettir,"«Благодарю, Жрец»."
 Spell_PrayerofHealing_Ettir_1,Ettir,"«В этом не было нужды, но я признательна»."
 Spell_PrayerofHealing_Ettir_2,Ettir,«Твоё исцеление могущественно».
 Spell_PrayerofHealing_Ettir_3,Ettir,«Магия Урта пробуждает воспоминания».
-Spell_InflictWound_Hit,,ПОПАДАНИЕ
+Spell_InflictWound_Hit,,УДАР
 Spell_InflictWound_Miss,,ПРОМАХ
 IdeaBox_Locked,,???
 IdeaBox_QuestTimes_0,,<i>безуспешно</i>
@@ -599,15 +599,15 @@ IdeaBox_DayBeforeElection,,"Канун выборов, {0}"
 IdeaBox_ElectionDay,,"День выборов, {0}"
 ItemType_Weapon,,Оружие
 ItemType_Head,,Голова
-ItemType_Spellbook,,Книга заклинаний
+ItemType_Spellbook,,Книги магии
 ItemType_Scroll,,Свиток
 ItemType_Potion,,Зелье
 ItemType_Shard,,Осколок
 ItemType_Incense,,Благовония
 ItemType_Coin,,Монета
 ItemType_Misc,,Разное
-ItemType_KeyItem,,Ключевой предмет
-ItemType_AllItem,,Все предметы
+ItemType_KeyItem,,Ключевые
+ItemType_AllItem,,Всё
 ItemType_StrMod,,Мод. СИЛ
 ItemType_DexMod,,Мод. ЛОВ
 ItemType_ConMod,,Мод. ТЕЛ
@@ -621,16 +621,16 @@ ItemTitle_Stupid_Weapon,,Аружее
 ItemTitle_VeryStupid_Weapon,,Бей-колоти
 ItemTitle_Normal_Head,,Шлемы
 ItemTitle_SlightlyOff_Head,,Шлемцы
-ItemTitle_Stupid_Head,,Штука на башку
+ItemTitle_Stupid_Head,,На башку
 ItemTitle_VeryStupid_Head,,Лицо
 ItemTitle_Normal_Spellbook,,Литература
 ItemTitle_SlightlyOff_Spellbook,,Тексты
 ItemTitle_Stupid_Spellbook,,Бумажки
 ItemTitle_VeryStupid_Spellbook,,Ниасилил
 ItemTitle_Normal_Scroll,,Свитки
-ItemTitle_SlightlyOff_Scroll,,Бумажные рулоны
+ItemTitle_SlightlyOff_Scroll,,Рулоны
 ItemTitle_Stupid_Scroll,,Кручёные штуки
-ItemTitle_VeryStupid_Scroll,,Волшебная салфетка
+ItemTitle_VeryStupid_Scroll,,Маг-тряпка
 ItemTitle_Normal_Potion,,Расходники
 ItemTitle_SlightlyOff_Potion,,Еда
 ItemTitle_Stupid_Potion,,Жратва
@@ -641,7 +641,7 @@ ItemTitle_Stupid_Shard,,Блястючие камни
 ItemTitle_VeryStupid_Shard,,Зачем?
 ItemTitle_Normal_Incense,,Святыни
 ItemTitle_SlightlyOff_Incense,,Штуки жреца
-ItemTitle_Stupid_Incense,,Святое барахло
+ItemTitle_Stupid_Incense,,Святота
 ItemTitle_VeryStupid_Incense,,Вкусная штука
 ItemTitle_Normal_Coin,,Норвикские кроны
 ItemTitle_SlightlyOff_Coin,,Кроны
@@ -651,8 +651,8 @@ ItemTitle_Normal_Misc,,Безделушки
 ItemTitle_SlightlyOff_Misc,,Побрякушки
 ItemTitle_Stupid_Misc,,Надеваемое
 ItemTitle_VeryStupid_Misc,,Фигнюшки
-ItemTitle_Normal_KeyItem,,Ключевые предметы
-ItemTitle_SlightlyOff_KeyItem,,Ключевые вещи
+ItemTitle_Normal_KeyItem,,Ключевые
+ItemTitle_SlightlyOff_KeyItem,,Важное
 ItemTitle_Stupid_KeyItem,,Важности
 ItemTitle_VeryStupid_KeyItem,,Ключики?
 ItemTitle_Normal_AllItem,,Все предметы
@@ -674,7 +674,7 @@ ItemTitle_VeryStupid_ConMod,,Чую нутром
 ItemTitle_Normal_IntMod,,Интеллект
 ItemTitle_SlightlyOff_IntMod,,Интеллект
 ItemTitle_Stupid_IntMod,,Умный
-ItemTitle_VeryStupid_IntMod,,Большая башка
+ItemTitle_VeryStupid_IntMod,,Умник
 ItemTitle_Normal_WisMod,,Мудрость
 ItemTitle_SlightlyOff_WisMod,,Мудрость
 ItemTitle_Stupid_WisMod,,Чувства
@@ -751,19 +751,19 @@ Race_Monstrosity,,Чудовище
 Race_Plant,,Растение
 Race_Fey,,Фея
 Race_Elemental,,Элементаль
-Alignment_Lawful_Good,,"Законопослушный
+Alignment_Lawful_Good,,"<size=72%>Законопослушный</size>
 Добрый"
-Alignment_Neutral_Good,,"Нейтральный
+Alignment_Neutral_Good,,"<size=82%>Нейтральный</size>
 Добрый"
 Alignment_Chaotic_Good,,"Хаотичный
 Добрый"
-Alignment_Lawful_Neutral,,"Законопослушный
-Нейтральный"
+Alignment_Lawful_Neutral,,"<size=72%>Законопослушный</size>
+<size=82%>Нейтральный</size>"
 Alignment_True_Neutral,,"Истинно
-Нейтральный"
-Alignment_Chaotic_Neutral,,"Хаотичный
-Нейтральный"
-Alignment_Lawful_Evil,,"Законопослушный
+<size=82%>Нейтральный</size>"
+Alignment_Chaotic_Neutral,,"<size=88%>Хаотичный</size>
+<size=82%>Нейтральный</size>"
+Alignment_Lawful_Evil,,"<size=72%>Законопослушный</size>
 Злой"
 Alignment_Neutral_Evil,,"Нейтральный
 Злой"
@@ -947,7 +947,7 @@ Variable_Desc_Woe,,БЕДА.
 Difficulty_0_0,,Пустяк
 Difficulty_0_1,,Не должно быть проблемой
 Difficulty_0_2,,Без труда
-Difficulty_0_3,,Проще простого
+Difficulty_0_3,,Легкотня
 Difficulty_0_4,,А.Н.П. (Абсолютно Не Нужно Пытаться)
 Difficulty_0_5,,Пара пустяков
 Difficulty_1,,Легко
@@ -955,7 +955,7 @@ Difficulty_6,,Умеренно
 Difficulty_11,,Сложно
 Difficulty_16,,Тяжело
 Difficulty_21,,Невозможно
-Difficulty_26,,Богоподобно
+Difficulty_26,,Божеств.
 Area_LL,,Нижнее логово
 Area_VL,,Логово Вискена
 Area_TS,,Толстад
@@ -1014,7 +1014,7 @@ InfoList_Proficient,,<i>Владение</i>
 InfoList_Potion,,Выпитое зелье
 InfoList_FEAT_MILL,,[Хранитель тысячелетий]
 InfoList_AbilityScore,,Благословлён Уртом
-InfoList_Enhance,,УЛУЧШЕНИЕ ХАРАКТЕРИСТИКИ
+InfoList_Enhance,,УСИЛЕНИЕ ХАР-КИ
 CalculateModifiers_Modified,,(Изменено)
 NewGame_RemainingPoints,,Характеристики — Осталось очков: {0}
 NewSpec_New,,"Теперь вы — <b>{0}</b>.

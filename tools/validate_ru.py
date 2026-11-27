@@ -12,8 +12,35 @@ from common import (
     RU_DIR,
     is_control_key,
     read_csv,
+    strip_markup,
     validate_translation_pair,
 )
+
+
+def is_compact_ui_key(filename: str, key: str) -> bool:
+    """Return True for UI/label keys rendered in fixed-width boxes where overflow causes overlap."""
+    if filename == "UIElements.csv":
+        return not key.endswith("_Info") and not key.startswith("Settings_Examples_") and not key.startswith("Intro_Message_") and key not in ("Credit_ClosingMessage", "SpellTutorial")
+    if filename == "MiscTexts.csv":
+        return any(
+            key.startswith(p)
+            for p in (
+                "TriInteraction_",
+                "Examine_",
+                "ItemType_",
+                "ItemTitle_",
+                "Saving_",
+                "Loading_",
+                "SpellBook_",
+                "Alignment_",
+                "Difficulty_",
+                "Resisted_",
+                "InfoList_",
+            )
+        ) or key in ("QuestingTree", "Questing", "Spellbook", "Locked", "Inventory", "Journal", "Spells", "Cantrips", "Spell_InflictWound_Hit")
+    if filename == "SheetInfo.csv":
+        return key.startswith("BG_") or key == "SI_ProfBonus_Title"
+    return False
 
 
 def main() -> int:
@@ -21,12 +48,15 @@ def main() -> int:
     parser.add_argument("--game-loc", type=Path, default=DEFAULT_GAME_LOC)
     parser.add_argument("--ru-dir", type=Path, default=RU_DIR)
     parser.add_argument("--max-errors", type=int, default=50)
+    parser.add_argument("--check-lengths", action="store_true", help="Print compact UI length overflow warnings")
+    parser.add_argument("--max-len-warnings", type=int, default=30)
     args = parser.parse_args()
 
     official_dir = args.game_loc / "Official"
     template_dir = args.game_loc / "Template"
 
     errors: list[str] = []
+    len_warnings: list[tuple[float, str, str, int, int, str, str]] = []
     total_translatable_rows = 0
     total_done_rows = 0
     total_en_words = 0
@@ -87,6 +117,12 @@ def main() -> int:
 
             errors.extend(validate_translation_pair(key, en_text, ru_text))
 
+            if ru_text and en_text and is_compact_ui_key(filename, key) and "<size=" not in ru_text.lower():
+                en_len = len(strip_markup(en_text))
+                ru_len = len(strip_markup(ru_text))
+                if en_len > 0 and ru_len > en_len * 1.35 and (ru_len - en_len) >= 4:
+                    len_warnings.append((ru_len / en_len, filename, key, en_len, ru_len, en_text, ru_text))
+
         total_translatable_rows += file_rows
         total_done_rows += file_done_rows
         total_en_words += file_words
@@ -106,6 +142,13 @@ def main() -> int:
         f"{'TOTAL':16s} {total_translatable_rows:7d} {total_done_rows:7d} {tot_rpct:5.1f}% "
         f"{total_en_words:8d} {total_done_words:8d} {tot_wpct:5.1f}%"
     )
+
+    if len_warnings:
+        print(f"\nCompact UI length warnings (>1.35x EN, without <size=...>): {len(len_warnings)}")
+        if args.check_lengths:
+            len_warnings.sort(reverse=True)
+            for ratio, fn, k, el, rl, en_s, ru_s in len_warnings[: args.max_len_warnings]:
+                print(f" ! [{fn}] {k} ({el}->{rl}, {ratio:.2f}x): {en_s!r} => {ru_s!r}")
 
     if errors:
         print(f"\nERRORS FOUND: {len(errors)}")

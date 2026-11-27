@@ -3,7 +3,7 @@ Credit_CreatedBy,Автор игры
 Credit_IllustrationsBy,Иллюстрации
 Credit_MusicBy,Музыка
 Credit_Musicians,Музыканты
-Credit_ArtworkBy,Художественное оформление
+Credit_ArtworkBy,Арт и графика
 Credit_ProgrammingBy,Программирование
 Credit_SoundDesignBy,Звуковой дизайн
 Credit_EditingBy,Редактура
@@ -13,14 +13,14 @@ Credit_AdditionalCollaborators,Дополнительные участники
 Credit_SoundtrackMasteredBy,"Мастеринг саундтрека Esoteric Ebb OST, Vol. I и ""Vol. II"""
 Credit_ReleasedOnVinylAndStreaming,Издано на виниле и стримингах через
 Credit_PublishedBy,Издатель
-Credit_Production,Продюсирование
+Credit_Production,Продакшн
 Credit_Marketing,Маркетинг
-Credit_Community,Работа с сообществом
+Credit_Community,Сообщество
 Credit_Sales,Продажи
 Credit_CompanyManagement,Руководство компании
 Credit_Finance,Финансы
 Credit_VoiceOvers,Озвучивание
-Credit_SpecialThanks,Особая благодарность
+Credit_SpecialThanks,Особое спасибо
 Credit_ClosingMessage,"	ОГРОМНОЕ и СЕРДЕЧНОЕ спасибо каждому, кто купил и прошёл (легально или не очень) эту мою дурацкую игру. Хотя последние два года мне выпала честь работать с множеством замечательных людей, Esoteric Ebb стала для меня одиноким путешествием — порой изнуряющим, порой радостным, но одиноким. Восемь лет проб и ошибок, сжигания сбережений, игнорирования хороших советов и отчаянного стука по клавиатуре, пока наконец что-то не сложилось. И всё же всё это стало возможным лишь благодаря поддержке тех, кто не сидел со мной в той тёмной комнате: моих друзей и игроков, моей семьи и коллег. Всем тем в сети и в жизни, кто верил в игру, когда в неё стоило верить, — и ещё больше тем, кто верил, когда не стоило. Спасибо, что помогли мне дотащить это дело до чего-то по-настоящему важного. Будем надеяться, что следующая игра выйдет ещё лучше."
 Credit_toTheDevelopersOf,разработчикам
 Credit_Featuring,В ролях
@@ -34,13 +34,13 @@ Credit_QAOperationsManager,Менеджер операций QA
 Credit_LeadQAProjectManager,Ведущий проект-менеджер QA
 Credit_QAProjectManager,Проект-менеджер QA
 Credit_SeniorCQAAndLnDManager,Старший менеджер CQA и обучения
-Credit_QALabManagers,Менеджеры лаборатории QA
+Credit_QALabManagers,Главы QA-отдела
 Credit_LearningAndDevelopmentCoordinator,Координатор обучения и развития
 Credit_LearningAndDevelopmentSpecialists,Специалисты по обучению и развитию
-Credit_FQATeamLeader,Руководитель команды FQA
-Credit_QATesters,Тестировщики QA
+Credit_FQATeamLeader,Лидер FQA-группы
+Credit_QATesters,Тестеры QA
 Credit_ITDirector,IT-директор
-Intro_Skip,Пропустить
+Intro_Skip,Пропуск
 Credit_AGameBy,Игра от
 Setting_Language_Title,Язык
 Setting_Language_Info,"Изначально игра написана и задумана на английском языке. Однако здесь вы можете выбрать её локализованные версии. Помните, что переводы являются интерпретациями оригинальной истории и могут иметь свои особенности и решения, необходимые для работы на других языках. Изменяются только интерфейс и диалоги. Огромное спасибо каждому, кто работал над этими локализациями!
@@ -55,7 +55,7 @@ Settings_VoiceOverMode_Info,"Полное озвучивание: актёры �
 Озвучены Отголоски: все персонажи молчат.
 Ворчание (классика): персонажи издают звук в начале диалога. Как в старые добрые времена.
 Без озвучивания: сладкая тишина."
-Settings_DmWantsToKillMe_Title,Мастер хочет меня убить
+Settings_DmWantsToKillMe_Title,Мастер хочет убить
 Settings_DmWantsToKillMe_Info,"Если включить этот режим, вступят в силу следующие изменения:
 - Все кости урона подкручены Мастером в большую сторону.
 - Если вы получаете урон выше суммы ваших текущих и максимальных хитов, вы умираете мгновенно.
@@ -68,7 +68,7 @@ Settings_DmWantsToKillMe_Info,"Если включить этот режим, в
 - Вас не покидает зловещее чувство, что Мастер, возможно — <i>вполне вероятно</i> — злобный ублюдок. Если вы сумеете это пройти, то явно заслужите огромное <color=red>уважение</color>."
 Settings_NoSavescumming_Title,Без сейвскамминга
 Settings_NoSavescumming_Info,"Если включить этот режим, результаты всех ваших бросков костей будут предопределены заранее. Это значит, что для нового результата нужно сначала провалить бросок — перезагрузка сохранения не поможет. Разумеется, вы можете выключить это в любой момент. А можете просто сами не перезагружаться ради удачных бросков. Не то чтобы я имел что-то против сейвскамминга — играйте как хотите! И никакой пассивной агрессии! Перестаньте так на меня смотреть!"
-Settings_BalancedDice_Title,Сбалансированные кости
+Settings_BalancedDice_Title,Баланс костей
 Settings_BalancedDice_Info,Этот режим снижает вероятность выбросить несколько натуральных 1 или натуральных 20 подряд.
 Settings_NoStressMode_Title,Режим без спешки
 Settings_NoStressMode_Info,"В Esoteric Ebb ход времени сбалансирован так, чтобы вы успели сделать всё необходимое до дня выборов. Однако некоторые задания и события доступны только в определённые дни и часы. Если включить этот режим, время будет идти чуть медленнее. На случай, если тиканье часов вызывает у вас лишний стресс."
@@ -82,32 +82,32 @@ Settings_AutoSaveLimit_Info,"Ограничивает количество хр�
 "
 Settings_Lightmode_Title,Светлая тема
 Settings_Lightmode_Info,"Включите, чтобы инвертировать цвета интерфейса диалогов — на случай, если вам приятнее светлый фон и тёмный текст."
-Settings_UISize_Title,Размер интерфейса
+Settings_UISize_Title,Размер UI
 Settings_UISize_Info,"Выберите крупный или огромный размер, если мелкий текст интерфейса тяжело читать."
 Settings_ColorblindMode_Title,Для дальтоников
 Settings_ColorblindMode_Info,"Подписи: добавляет названия характеристик к строкам, которые обычно выделяются только цветом."
-Settings_Quality_Title,Качество графики
+Settings_Quality_Title,Качество
 Settings_Quality_Info,"Низкое: тени низкого качества.
 Высокое: тени высокого качества."
 Settings_DisplayMode_Title,Режим экрана
 Settings_DisplayMode_Info,"Выберите оконный, полноэкранный или режим без рамок."
 Settings_Resolutions_Title,Разрешение
 Settings_Resolutions_Info,Выберите разрешение под ваш монитор.
-Settings_RefreshRate_Title,Частота обновления
+Settings_RefreshRate_Title,Частота (Гц)
 Settings_RefreshRate_Info,Выберите частоту обновления экрана.
 Settings_AudioInBackground_Title,Звук в фоне
 Settings_AudioInBackground_Info,"Если вы свернули окно или переключились куда-то ещё, выберите, должен ли звук продолжать играть."
 Settings_MasterVolumeSlider_Title,Общая громкость
 Settings_MasterVolumeSlider_Info,Управляет громкостью всего звука в игре.
-Settings_MusicVolumeSlider_Title,Громкость музыки
+Settings_MusicVolumeSlider_Title,Звук музыки
 Settings_MusicVolumeSlider_Info,Управляет громкостью всей музыки в игре.
-Settings_AmbientVolumeSlider_Title,Громкость окружения
+Settings_AmbientVolumeSlider_Title,Звук окружения
 Settings_AmbientVolumeSlider_Info,Управляет громкостью общих фоновых звуков.
-Settings_EnvironmentVolumeSlider_Title,Громкость мира
+Settings_EnvironmentVolumeSlider_Title,Звук мира
 Settings_EnvironmentVolumeSlider_Info,Управляет громкостью звуков конкретных локаций.
-Settings_VoiceVolumeSlider_Title,Громкость голосов
+Settings_VoiceVolumeSlider_Title,Звук голосов
 Settings_VoiceVolumeSlider_Info,Управляет громкостью озвучивания в игре.
-Settings_UIVolumeSlider_Title,Громкость интерфейса
+Settings_UIVolumeSlider_Title,Звук UI
 Settings_UIVolumeSlider_Info,"Управляет громкостью кнопок, инвентаря и прочего интерфейса."
 Keybind_ConfirmDelete,Удалить эту привязку клавиши?
 Keybind_DuplicateWarning,Уже назначено на другое действие.
@@ -128,11 +128,11 @@ Keybind_Move_Right,Вправо
 Keybind_Choose,Выбрать
 Keybind_Menu,Меню
 Keybind_Reject,Отмена
-Keybind_Utility,Взаимодействие
+Keybind_Utility,Функция
 Keybind_Running,Бег
 Keybind_Highlight,Подсветка
 Keybind_Start,Старт
-Keybind_Select,Лист персонажа
+Keybind_Select,Персонаж
 Keybind_LeftShoulder,Левый бампер
 Keybind_LeftTrigger,Левый триггер
 Keybind_RightShoulder,Правый бампер
@@ -143,11 +143,11 @@ Keybind_CycleFontRight,Следующий шрифт
 Keybind_CycleFontLeft,Предыдущий шрифт
 Keybind_ToggleInventory,Инвентарь
 Keybind_ToggleJournal,Дневник
-Keybind_ToggleIdea,Мысли / Задания
-Keybind_ToggleSpellbook,Книга заклинаний
-Keybind_ToggleSheet,Лист персонажа
-Keybind_QuickSave,Быстрое сохранение
-Keybind_QuickLoad,Быстрая загрузка
+Keybind_ToggleIdea,Древо заданий
+Keybind_ToggleSpellbook,Книга магии
+Keybind_ToggleSheet,Лист героя
+Keybind_QuickSave,Быстр. сохр.
+Keybind_QuickLoad,Быстр. загр.
 Keybind_Enter,Войти
 Keybind_Continue,Продолжить
 Keybind_DialogChoice1,Вариант ответа 1
@@ -160,7 +160,7 @@ Keybind_DialogChoice7,Вариант ответа 7
 Keybind_DialogChoice8,Вариант ответа 8
 Keybind_DialogChoice9,Вариант ответа 9
 Keybind_DialogChoice10,Вариант ответа 10
-Settings_ResetSettings_Title,Сбросить настройки
+Settings_ResetSettings_Title,Сброс настроек
 Settings_ResetSettings_Info,Восстановить настройки по умолчанию.
 Settings_Category_Game,Игра
 Settings_Category_Text,Текст
@@ -168,7 +168,7 @@ Settings_Category_Visuals,Графика
 Settings_Category_Audio,Звук
 Settings_Category_Other,Прочее
 Settings_DialogTextSize_Title,Размер текста
-Settings_DialogFonts_Title,Шрифты диалогов
+Settings_DialogFonts_Title,Шрифт диалогов
 Settings_ResetKeybindingsPopup_Header,"Сбросить управление?
 "
 Settings_ResetPopup_Header,Сбросить настройки?
@@ -186,12 +186,12 @@ Settings_RefreshRate_VSync,VSYNC
 Settings_VoiceOverMode_Option1,Озвучено всё
 Settings_VoiceOverMode_Option2,Озвучены вступления
 Settings_VoiceOverMode_Option3,Озвучены персонажи
-Settings_VoiceOverMode_Option4,Озвучены Отголоски
-Settings_VoiceOverMode_Option5,Ворчание (классика)
+Settings_VoiceOverMode_Option4,<size=88%>Озвучены Отголоски</size>
+Settings_VoiceOverMode_Option5,Звуки (классика)
 Settings_VoiceOverMode_Option6,Без озвучивания
 Settings_FontSize_Option1,Обычный
 Settings_FontSize_Option2,Крупный
-Settings_FontSize_Option3,Огромный
+Settings_FontSize_Option3,<size=85%>Огромный</size>
 Settings_ColorblindMode_Option1,Выкл.
 Settings_ColorblindMode_Option2,Цветные метки
 Settings_Quality_Option1,Высокое
@@ -212,28 +212,28 @@ Menu_Header_SessionNotes,Заметки о сессии
 Menu_Button_Continue,Продолжить
 Menu_Button_Finish,Завершить
 Sheet_BackgroundFocus,Фокус предыстории
-Sheet_PreBuilt,Готовый шаблон
+Sheet_PreBuilt,Шаблон
 Menu_Button_Return,Назад
 Sheet_Proficiencies,Владения
 Menu_Button_Randomize,Случайно
-Menu_DeepStorage,Глубокое хранилище
-Menu_SpellSlot_First,1-й круг
-Menu_SpellSlot_Second,2-й круг
-Menu_SpellSlot_Third,3-й круг
-Menu_PreparingSpells_Title,Подготовка заклинаний
+Menu_DeepStorage,Хранилище
+Menu_SpellSlot_First,1-й
+Menu_SpellSlot_Second,2-й
+Menu_SpellSlot_Third,3-й
+Menu_PreparingSpells_Title,Подготовка магии
 Menu_PreparingSpells_Finish,Готово
-Menu_PreparingSpells_Prepared,Подготовленные заклинания
-Menu_PreparingSpells_Difficulty,Сложность заклинаний
-Menu_PreparingSpells_Collected,Собранные заклинания
+Menu_PreparingSpells_Prepared,Подготовлено
+Menu_PreparingSpells_Difficulty,Сложность магии
+Menu_PreparingSpells_Collected,Изученная магия
 Menu_PreparingSpells_ToPrepare,Нужно подготовить: {0}
 Menu_PcInfo_Level_Short,Ур.
-Menu_PcInfo_Stats_Title,Характеристики
+Menu_PcInfo_Stats_Title,Статы
 Menu_PCInfo_Feats_Title,Черты
 Menu_PCInfo_Cleric_Title,Ж<size=90%>рец
 Menu_QuestTree_ChooseFeat,Выбрать черту
-Menu_QuestTree_ForgoFeat,Отказаться от черты
-Menu_QuestTree_QP_Show,- Показать ветку задания -
-Menu_QuestTree_QP_Hide,- Показать открытую черту -
+Menu_QuestTree_ForgoFeat,Без черты
+Menu_QuestTree_QP_Show,- Ветка задания -
+Menu_QuestTree_QP_Hide,- Открытая черта -
 Menu_QuestTree_TakeRoot,Укоренить
 Menu_QuestTree_Completed,ЗАВЕРШЕНО
 Menu_CharacterCreation_Lore,Лор
@@ -242,24 +242,24 @@ Menu_CharacterCreation_Role,Роль
 Menu_LevelUpButton,Повышение уровня
 Menu_Autosaving,Автосохранение...
 Menu_LoadFile,- Загрузить -
-Menu_LoadConfirmation,Загрузить игру?
+Menu_LoadConfirmation,Загрузить?
 Menu_SaveFile,- Сохранить -
 Menu_NewSaveFile,Создать новое сохранение...
-Menu_SaveConfirmation_AltText,Название сохранения
+Menu_SaveConfirmation_AltText,Имя сохранения
 Menu_SaveFile_Completed,Сохранено
-Menu_OverwriteConfirmation,Перезаписать файл?
-Menu_DeleteConfirmation,Удалить сохранение?
+Menu_OverwriteConfirmation,Перезаписать?
+Menu_DeleteConfirmation,Удалить файл?
 Journal_Empty,[Дневник пока пуст.]
-Loading_AnyKey,Нажмите любую клавишу для продолжения
-Loading_Title_DiceChecks,Проверки костями
+Loading_AnyKey,Нажмите любую клавишу
+Loading_Title_DiceChecks,Проверки
 Loading_Desc_DiceChecks,"Бросьте d20. Если результат больше или равен СЛ (Сложности), вы преуспели.
 
 Провал зачастую бывает интереснее успеха. Не бойтесь кости."
-Loading_Title_LockedChecks,Заблокированные проверки
+Loading_Title_LockedChecks,Закрытые проверки
 Loading_Desc_LockedChecks,"Некоторые проверки можно повторять, но лишь по одной попытке на каждый короткий или продолжительный отдых.
 
 Если только вы не разблокируете их Осколком Йора."
-Loading_Title_AbilityScore,Значения характеристик
+Loading_Title_AbilityScore,Характеристики
 Loading_Desc_AbilityScore,"Характеристики отражают ваши природные способности.
 
 Среднее значение — 10.
@@ -291,7 +291,7 @@ Loading_Desc_DialogChoices,"В диалогах есть три типа реп�
 Некоторые варианты сочетают сразу два или все три типа."
 Loading_Title_HiddenDialogChoices,Скрытые варианты
 Loading_Desc_HiddenDialogChoices,"Часть вариантов ответа скрыта, если вы не подходите под их условия. Но не переживайте: в EBB никто не должен открывать все пути за одно прохождение."
-Loading_Title_SpellCasting,Творение заклинаний
+Loading_Title_SpellCasting,Творение магии
 Loading_Desc_SpellCasting,"Будучи проводником божественной силы, вы способны творить заклинания жреца.
 
 Заклинания позволяют исцелять себя, защищаться, выполнять задания и открывать уникальные ветки диалогов.
@@ -309,7 +309,7 @@ Loading_Title_SpellScrolls,Свитки заклинаний
 Loading_Desc_SpellScrolls,"Обычно заклинатели тратят свитки ради однократного применения магии.
 
 Вы же используете свитки, чтобы за считаные секунды запомнить заклинание навсегда. Вот насколько вы хороши."
-Loading_Title_PreparingSpells,Подготовка заклинаний
+Loading_Title_PreparingSpells,Подготовка магии
 Loading_Desc_PreparingSpells,"Чтобы творить заклинания, сперва их нужно подготовить.
 
 Как магический жрец, вы должны подходить к СВЯТИЛИЩУ для подготовки заклинаний.
@@ -320,7 +320,7 @@ Loading_Title_SpellLevels,Круги заклинаний
 Loading_Desc_SpellLevels,"Сила заклинания измеряется его кругом. В наши дни заклинания выше 3-го круга встречаются всё реже.
 
 В истории смертные руки бывали способны на заклинания вплоть до 9-го круга."
-Loading_Title_SpellSlots,Ячейки заклинаний
+Loading_Title_SpellSlots,Ячейки магии
 Loading_Desc_SpellSlots,"В зависимости от уровня жреца у вас хватает сил сотворить лишь ограниченное число заклинаний.
 
 Это ограничение измеряется ячейками заклинаний.
@@ -338,7 +338,7 @@ Loading_Desc_DeathSaving,"Когда ваши хиты падают до 0, вы
 
 После трёх провалов вы умираете.
 "
-Loading_Title_LevelUp,Повышение уровня
+Loading_Title_LevelUp,Новый уровень
 Loading_Desc_LevelUp_Above,"Набрав достаточно опыта, вы повышаете уровень и получаете:"
 Loading_Desc_LevelUp_Below,Через каждый уровень вы также получаете +1 заряд Божественного канала.
 Loading_Desc_LevelUp_Gain_1,+1 к характеристике
@@ -351,7 +351,7 @@ Loading_Title_ClericSubclass,Подкласс жреца
 Loading_Desc_ClericSubclass,"Вы играете за магического жреца. Это позволяет изучать заклинания любых школ и традиций, обычно доступные только волшебникам, друидам и им подобным.
 
 Этот ваш талант — единственная причина, по которой вы ещё не стали полным изгоем."
-Loading_Title_Proficiency,Бонус мастерства
+Loading_Title_Proficiency,Мастерство
 Loading_Desc_Proficiency,"Вы владеете двумя характеристиками. Это позволяет прибавлять ваш бонус мастерства ко всем проверкам этих характеристик.
 
 Ваш бонус мастерства равен вашему уровню жреца."
@@ -361,17 +361,17 @@ Loading_Desc_Accessories,"Вы можете надеть три случайны
 Они могут повышать или понижать характеристики, а также давать особые эффекты в диалогах и открывать новые пути."
 Loading_Title_Weapons,Оружие
 Loading_Desc_Weapons,"Можно экипировать одно оружие. В столкновениях оно не применяется, зато придаёт уверенности, меняет характеристики и добавляет солидности."
-Loading_Title_Spellbooks,Книги заклинаний
+Loading_Title_Spellbooks,Книги магии
 Loading_Desc_Spellbooks,"Можно экипировать одну книгу заклинаний. Впрочем, поскольку вы заядлый читатель, «книгой заклинаний» тут могут оказаться и журналы, романы или любая другая литература.
 
 Разве читать не весело?"
 Loading_Title_Helmets,Шлемы
 Loading_Desc_Helmets,Свой шлем вы снять не можете. Но вы вправе сменить его на другой модный и мощный головной убор.
-Loading_Title_DivineIntervention,Божественное вмешательство
+Loading_Title_DivineIntervention,<size=82%>Божественное вмешательство</size>
 Loading_Desc_DivineIntervention,"Как жрец, вы прекрасно знаете о легендарном Божественном вмешательстве. Говорят, жрецы с достаточно крепкой связью с богом могут призвать его в час нужды.
 
 Разумеется, вы пока слишком слабы, чтобы даже мечтать о подобном."
-Loading_Title_EsotericEvents,Эзотерические события
+Loading_Title_EsotericEvents,<size=82%>Эзотерические события</size>
 Loading_Desc_EsotericEvents,"Струны Йора хаотичны и нередко расплетаются самым странным образом. Чем дальше вглубь материка, тем чаще встречаются Эзотерические события — явления, в которых трещит по швам сама реальность, — и Эзотерические карманы, где переписаны законы бытия.
 
 Жрецов Норвика обучают справляться с Эзотерическими событиями, пусть у побережья они и редки."
@@ -393,12 +393,12 @@ Loading_Desc_Exhaustion,"Преуспев в спасбросках от сме�
 Каждый уровень истощения даёт -1 ко всем проверкам. На 10-м уровне истощения вы умираете.
 
 Истощение снимается успешным продолжительным отдыхом. Если не лечь на продолжительный отдых до рассвета, вы получите 6 уровней истощения."
-Loading_Title_Pickpocket,Карманная кража
+Loading_Title_Pickpocket,Кража
 Loading_Desc_Pickpocket,"Некоторые предметы охраняются. Чтобы их стащить, нужно пройти проверку характеристики.
 
 При провале вас могут поймать. И если поймают — готовьтесь объясняться. Красиво не будет."
 Loading_AbilityScore_Mod,МОД
-Loading_AbilityScore_Short,ХАР-КА
+Loading_AbilityScore_Short,ХАР
 Intro_Message_1,До первых в истории выборов остаётся пять дней.
 Intro_Message_2,"В самом сердце города гремит взрыв.
 Никто не хочет с этим разбираться. Поэтому отправляют <i>вас</i>."
@@ -415,4 +415,4 @@ Intro_Message_Comment_Finish,(И не забывайте почаще сохра
 SpellTutorial,"<b>Подготовка заклинаний</b>. Справа вы видите список всех доступных заклинаний. Чтобы творить их, сперва подготовьте их у святилищ, разбросанных по городу. Для каждого нужного заклинания заполните пустую ячейку справа. Подготовить заклинание можно только при наличии ячейки соответствующего круга.
 
 <b>Ячейки заклинаний</b>. В левом нижнем углу показаны ваши текущие ячейки заклинаний. Каждый кружок — одна ячейка, которую можно потратить на сотворение магии. Творить заклинания можно только там, где для них есть применение. Если в диалоге возникает подходящая ситуация, плитка нужного заклинания подсветится. Плитки заклинаний появляются рядом с ячейками сразу после завершения подготовки."
-DicePart_vs,против
+DicePart_vs,<size=70%>против</size>
