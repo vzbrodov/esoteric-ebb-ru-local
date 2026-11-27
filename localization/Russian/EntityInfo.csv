@@ -1,0 +1,774 @@
+ID,Speaker,RU
+EntityDescription_0,OBJ,Подземный дварф.
+EntityDescription_1,OBJ,Дварф всматривается в верфь напротив.
+EntityDescription_2,OBJ,Сущность.
+EntityDescription_3,OBJ,"Обыкновенный, не гигантский краб."
+EntityDescription_4,OBJ,Ещё один рабочий.
+EntityDescription_5,OBJ,Хм?
+EntityDescription_6,OBJ,Скелет. Ходячий скелет в доспехах.
+EntityDescription_7,OBJ,Какой-то тип. Всё переминается с ноги на ногу.
+EntityDescription_8,OBJ,Остерегайся этих клыков. Да и всего остального тоже.
+EntityDescription_9,OBJ,Дракон Толстада. Осторожнее.
+EntityDescription_10,OBJ,"Тварь Йора, пережиток Эры Врат."
+EntityDescription_11,OBJ,Полурослик-торговец в ярких одеждах.
+EntityDescription_12,OBJ,Демоническая на вид женщина. Она не сводит с тебя глаз.
+EntityDescription_13,OBJ,Ржавник.
+EntityDescription_14,OBJ,Великолепная чайка.
+EntityDescription_15,OBJ,Чёрный кот.
+EntityDescription_16,OBJ,Дёрганый гоблин косится в твою сторону.
+EntityDescription_17,OBJ,Твой спутник Снелл.
+EntityDescription_18,OBJ,Крошечный первобытный дух.
+EntityDescription_19,OBJ,Внушительная фигура.
+EntityDescription_20,OBJ,Персонаж.
+EntityDescription_21,OBJ,Сущность. Крайне неинтересная.
+EntityDescription_22,OBJ,"Крошечная избушка. На ножках. Ну, теперь ты видел всё!"
+EntityDescription_23,OBJ,Идея.
+EntityDescription_24,OBJ,Вода здесь течёт как-то странно.
+EntityDescription_25,OBJ,Жаровня? И какие-то ящики?
+EntityDescription_26,OBJ,Крыса! И она даже не пытается от тебя убежать.
+EntityDescription_27,OBJ,Крыса. Почти не шевелится.
+EntityDescription_28,OBJ,"Крыса! Похоже, она хочет с тобой подраться."
+EntityDescription_29,OBJ,Испуганная крыска. Хватай её!
+EntityDescription_30,OBJ,Удивительно дружелюбная крыска. Подозрительно.
+EntityDescription_31,OBJ,Богато украшенный череп.
+EntityDescription_32,OBJ,Осколок.
+EntityDescription_33,OBJ,Наверх. Пахнет дурно.
+EntityDescription_34,OBJ,Далеко-далеко вниз...
+EntityDescription_35,OBJ,Вот так крошечная дверца.
+EntityDescription_36,OBJ,"Эти ступени уходят высоко наверх, через весь Толстад."
+EntityDescription_37,OBJ,"Светящиеся грибы. Наверное, вкусные."
+EntityDescription_38,OBJ,Изувеченные доспехи. Сломанный меч. А что за шлем?
+EntityDescription_39,OBJ,Фигура в капюшоне у Столпа.
+EntityDescription_40,OBJ,Следы лап. По одному с каждой стороны.
+EntityDescription_41,OBJ,В этом котелке что-то есть...
+EntityDescription_42,OBJ,Здесь студенистый куб.
+EntityDescription_43,OBJ,Вот это зловеще.
+EntityDescription_44,OBJ,"Обезглавленный труп. Судя по виду, какой-то... <i>плут</i>."
+EntityDescription_45,OBJ,Мёртвый боец. Явно утонул. Наружу торчат лишь обломки.
+EntityDescription_46,OBJ,Ага. Тут потайной ход.
+EntityDescription_47,OBJ,Оно смотрит на тебя глазами на стебельках.
+EntityDescription_48,OBJ,Улиточная раковина. Она перегораживает путь.
+EntityDescription_49,OBJ,Теневые птичьи лапы. Странная магия.
+EntityDescription_50,OBJ,Несчастный бедолага.
+EntityDescription_51,OBJ,"Да, ты мог бы. Верно?"
+EntityDescription_52,OBJ,Сердцевина великого брахен-древа Толстада.
+EntityDescription_53,OBJ,Львиный череп.
+EntityDescription_54,OBJ,Величественная резьба Божественной эры.
+EntityDescription_55,OBJ,Вот и оно.
+EntityDescription_56,OBJ,Дверь. Любопытно.
+EntityDescription_57,OBJ,Крыса. Едва шевелится среди черепов.
+EntityDescription_58,OBJ,"Крыса! Похоже, она хочет драться прямо с верхушки этого куста."
+EntityDescription_59,OBJ,Окаменевший лук.
+EntityDescription_60,OBJ,PILLAR_Door
+EntityDescription_61,OBJ,Эти камни недавно сдвигали.
+EntityDescription_62,OBJ,"Это что, шляпа? Странно."
+EntityDescription_63,OBJ,Искатели приключений наверняка спрятали что-то в этом горшке.
+EntityDescription_64,OBJ,Что-то блестит.
+EntityDescription_65,OBJ,Календарь. Просроченный.
+EntityDescription_66,OBJ,Массивная статуя минотавра.
+EntityDescription_67,OBJ,Среди этих пустых склянок есть зелье лечения!
+EntityDescription_68,OBJ,Что-то странное в этой пасти...
+EntityDescription_69,OBJ,Между ног чудовища...
+EntityDescription_70,OBJ,Долгий путь вниз...
+EntityDescription_71,OBJ,Таинственная дверь.
+EntityDescription_72,OBJ,В этом окаменелом волшебнике есть кое-что любопытное.
+EntityDescription_73,OBJ,<i>Не мимик.</i>
+EntityDescription_74,OBJ,Странный ящик.
+EntityDescription_75,OBJ,<i>Конечно</i>. Выглядит абсолютно безопасно.
+EntityDescription_76,OBJ,"Ладно, хорошо. На самом деле безопасно."
+EntityDescription_77,OBJ,Заклинание!
+EntityDescription_78,OBJ,Эта стена...
+EntityDescription_79,OBJ,О?
+EntityDescription_80,OBJ,О...?
+EntityDescription_81,OBJ,В этой урне лежит нечто помимо обычного праха...
+EntityDescription_82,OBJ,Погребальные обряды иной эры.
+EntityDescription_83,OBJ,Но всё ещё оставленные людьми.
+EntityDescription_84,OBJ,Фреска Божественной эры.
+EntityDescription_85,OBJ,Этот каменный саркофаг...
+EntityDescription_86,OBJ,Деревянный гроб. Совсем сгнил.
+EntityDescription_87,OBJ,Ого...
+EntityDescription_88,OBJ,Тысячи мертвецов.
+EntityDescription_89,OBJ,Первая гробница Урта.
+EntityDescription_90,OBJ,Булава?
+EntityDescription_91,OBJ,Могила воина. Внутри пусто. Если не считать...
+EntityDescription_92,OBJ,Склеп лучника. Внутри пусто.
+EntityDescription_93,OBJ,Странная книга.
+EntityDescription_94,OBJ,Под этим грибом сидит женщина.
+EntityDescription_95,OBJ,Они говорят очень громко.
+EntityDescription_96,OBJ,С утра гоблины вкалывают на совесть.
+EntityDescription_97,OBJ,Парень поглощён работой.
+EntityDescription_98,OBJ,Центральный камень.
+EntityDescription_99,OBJ,"О нет. Это незаконное заклинание. Хотя, полагаю, оно могло бы пригодиться..."
+EntityDescription_100,OBJ,Обычная палка с грибом на макушке.
+EntityDescription_101,OBJ,Грибы!
+EntityDescription_102,OBJ,Наскальные рисунки?
+EntityDescription_103,OBJ,Это эзотерический карман. Обходи стороной.
+EntityDescription_104,OBJ,"Ого, глянь-ка, кусочек студенистого куба! Выглядит вполне дружелюбно."
+EntityDescription_105,OBJ,<i>Частная ведовская и прорицательская лавка Лизы.</i>
+EntityDescription_106,OBJ,Призрачная алебарда.
+EntityDescription_107,OBJ,Сюда можно спрыгнуть.
+EntityDescription_108,OBJ,Сюда можно забраться.
+EntityDescription_109,OBJ,"Куча испорченных магических свитков. Лишь один, кажется, уцелел..."
+EntityDescription_110,OBJ,Стопка таинственных книг.
+EntityDescription_111,OBJ,Вот и тайник муравья. Тот самый из видения...
+EntityDescription_112,OBJ,До чего жуткий лик.
+EntityDescription_113,OBJ,Череп. Похож на гоблинский.
+EntityDescription_114,OBJ,Тайник.
+EntityDescription_115,OBJ,Яблоки!
+EntityDescription_116,OBJ,Листья. Оставлены сушиться надолго.
+EntityDescription_117,OBJ,«Южные пещеры. Берегитесь чудовищ».
+EntityDescription_118,OBJ,Столько книг...
+EntityDescription_119,OBJ,Тут дыра. Внутри что-то есть...
+EntityDescription_120,OBJ,Иллюзорная плита.
+EntityDescription_121,OBJ,Любопытно.
+EntityDescription_122,OBJ,Осколок во тьме.
+EntityDescription_123,OBJ,Лишь осколок от целого.
+EntityDescription_124,OBJ,"Выглядят не совсем по-настоящему, но на вкус вполне настоящие. Пора перекусить."
+EntityDescription_125,OBJ,Святилище!
+EntityDescription_126,OBJ,Огненный Язык Норвика.
+EntityDescription_127,OBJ,В клетке пляшет крошечный дёрганый гоблин.
+EntityDescription_128,OBJ,"Зелье лечения! Скучно, но полезно."
+EntityDescription_129,OBJ,Это зелье даже выглядит пригодным для питья. Прямо фабричного качества.
+EntityDescription_130,OBJ,Дверь. Наружу.
+EntityDescription_131,OBJ,Крошечные черепа без ртов.
+EntityDescription_132,OBJ,Это не дверь.
+EntityDescription_133,OBJ,...
+EntityDescription_134,OBJ,Это ключ.
+EntityDescription_135,OBJ,В воде что-то есть.
+EntityDescription_136,OBJ,Они... <i>сияют</i>.
+EntityDescription_137,OBJ,Она выронила это во время потасовки.
+EntityDescription_138,OBJ,Странная бутылка...
+EntityDescription_139,OBJ,Все кристаллы светятся.
+EntityDescription_140,OBJ,Побережье.
+EntityDescription_141,OBJ,Железная улиточная дверь.
+EntityDescription_142,OBJ,Ещё одна улиточная дверь.
+EntityDescription_143,OBJ,Жутковатая улиточная дверь.
+EntityDescription_144,OBJ,Очень пугающая круглая улиточная дверь.
+EntityDescription_145,OBJ,Эта плита шатается. Тайник?
+EntityDescription_146,OBJ,А?
+EntityDescription_147,OBJ,Опять этот тип. Будь оно проклято.
+EntityDescription_148,OBJ,Тут что-то вмёрзло.
+EntityDescription_149,OBJ,Корни шевелятся. Едва заметно.
+EntityDescription_150,OBJ,"Наверх, в Нижний город."
+EntityDescription_151,OBJ,Улиточная дверь. Она <i>пускает</i> тебя внутрь.
+EntityDescription_152,OBJ,"Большой гриб, вокруг которого растут... какие-то ягоды."
+EntityDescription_153,OBJ,Крошечный грибок.
+EntityDescription_154,OBJ,<i>Длинный</i> гриб.
+EntityDescription_155,OBJ,Столп уходит ещё глубже вниз.
+EntityDescription_156,OBJ,Клетка. Её можно открыть.
+EntityDescription_157,OBJ,Ящик с яблоками HWBT. Наверняка прибило течением.
+EntityDescription_158,OBJ,"Обезглавленное разлагающееся тело. Похоже, принадлежало какому-то друиду."
+EntityDescription_159,OBJ,По этим лозам можно взобраться.
+EntityDescription_160,OBJ,Ага. Пора спускаться.
+EntityDescription_161,OBJ,Свежее яблоко. Как оно вообще попало в такую глубь?
+EntityDescription_162,OBJ,Поясная сумка. Мокрая и покрытая... плесенью. Прелесть.
+EntityDescription_163,OBJ,Впереди лабиринт...
+EntityDescription_164,OBJ,Это ведёт глубоко в руины.
+EntityDescription_165,OBJ,Тут зарыт сундук!
+EntityDescription_166,OBJ,Великий дракон поджаривает улиток.
+EntityDescription_167,OBJ,Древнее святилище. Сойдёт.
+EntityDescription_168,OBJ,Самая дорогая добыча тролля...
+EntityDescription_169,OBJ,Старый щит. <i>Очень</i> старый щит.
+EntityDescription_170,OBJ,Зеркало. А за ним что-то... есть.
+EntityDescription_171,OBJ,Свиток заклинания с запиской: «НА ЭКСТРЕННЫЙ СЛУЧАЙ».
+EntityDescription_172,OBJ,Забирай!
+EntityDescription_173,OBJ,О да. Отличная добыча.
+EntityDescription_174,OBJ,Хватай! Хватай!
+EntityDescription_175,OBJ,Ещё добыча!
+EntityDescription_176,OBJ,Полусфера Побережья.
+EntityDescription_177,OBJ,Эта лестница спускается к докам.
+EntityDescription_178,OBJ,Улицы Водного переулка.
+EntityDescription_179,OBJ,Эта лестница ведёт на крышу штаб-квартиры.
+EntityDescription_180,OBJ,На стене висит невероятный меч.
+EntityDescription_181,OBJ,Эти штуки преграждают путь на сцену.
+EntityDescription_182,OBJ,[НИРЛИ ИГРАЕТ НА ГИТАРЕ КАЖДЫЙ ВЕЧЕР.]
+EntityDescription_183,OBJ,Гоблин не двигается.
+EntityDescription_184,OBJ,Мужчина смотрит на светлую сторону.
+EntityDescription_185,OBJ,Женщина звучит слегка раздражённо.
+EntityDescription_186,OBJ,Самодовольный гоблин.
+EntityDescription_187,OBJ,Ещё один гоблин пытается кого-то убедить.
+EntityDescription_188,OBJ,Уставший на вид дварф.
+EntityDescription_189,OBJ,"Здоровяк, который, похоже, возится со знаменем."
+EntityDescription_190,OBJ,Молодой дварф. Выглядит нервным.
+EntityDescription_191,OBJ,Женщина из азгалистов. Выглядит серьёзно.
+EntityDescription_192,OBJ,Высоковатый дварф. Он уставился на тебя.
+EntityDescription_193,OBJ,"Он вкалывает так, будто у него на плече сидит крошечный Азгал."
+EntityDescription_194,OBJ,Под этим камнем что-то есть...
+EntityDescription_195,OBJ,Старый колодец.
+EntityDescription_196,OBJ,Эти бочки преграждают путь к сцене.
+EntityDescription_197,OBJ,Музыкальный автомат!
+EntityDescription_198,OBJ,"Музыкальный автомат отключён, пока играет Нирли."
+EntityDescription_199,OBJ,Тарелка для пожертвований.
+EntityDescription_200,OBJ,Главный выход.
+EntityDescription_201,OBJ,"Лестница наверх, на Толстад."
+EntityDescription_202,OBJ,Древний.
+EntityDescription_203,OBJ,"Помнишь, что внутри? Пустота помнит тебя."
+EntityDescription_204,OBJ,Сундук.
+EntityDescription_205,OBJ,Гоблин.
+EntityDescription_206,OBJ,Пожилой гоблин.
+EntityDescription_207,OBJ,Молодой гоблин.
+EntityDescription_208,OBJ,"Очевидно, один из телохранителей Шалфейный Лист."
+EntityDescription_209,OBJ,"Стряпчая в очках. Кажется, она пишет на парящем листе бумаги."
+EntityDescription_210,OBJ,Мутный тип.
+EntityDescription_211,OBJ,Они носят одинаковые шляпы. Модный тренд?
+EntityDescription_212,OBJ,Гоблин-моряк.
+EntityDescription_213,OBJ,Выглядит небезопасно.
+EntityDescription_214,OBJ,Из руин доносится свист.
+EntityDescription_215,OBJ,Ничего интересного они не говорят.
+EntityDescription_216,OBJ,Он проверяет течь в трубе. Или что-то вроде того.
+EntityDescription_217,OBJ,Ремонтник корней. Тяжёлый труд.
+EntityDescription_218,OBJ,[НИРЛИ ИГРАЕТ В 1-Й ДЕНЬ.]
+EntityDescription_219,OBJ,Дозорный. Без оружия.
+EntityDescription_220,OBJ,Он ждёт.
+EntityDescription_221,OBJ,Утомлённый на вид садовник.
+EntityDescription_222,OBJ,"Садовник, мастер своего дела."
+EntityDescription_223,OBJ,Мускулистый гоблин.
+EntityDescription_224,OBJ,Хорошо одетый гоблин.
+EntityDescription_225,OBJ,Безволосый гоблин. Круто.
+EntityDescription_226,OBJ,Толстая книга в переплёте из коры. Никак не открывается...
+EntityDescription_227,OBJ,Прочь из сада.
+EntityDescription_228,OBJ,Туннель к реке.
+EntityDescription_229,OBJ,Миска с ингредиентами. Наверняка можно прихватить немного...
+EntityDescription_230,OBJ,Туннель в центр Толстада.
+EntityDescription_231,OBJ,Туннель в нижнее логово.
+EntityDescription_232,OBJ,"Гриб в горшке, припрятанный в углу."
+EntityDescription_233,OBJ,"Гриб в горшке, выращенный умелой рукой."
+EntityDescription_234,OBJ,<i>Ухаживаю за Садом. Вернусь после обеда. — Нессан</i>
+EntityDescription_235,OBJ,Большой ящик. Изнутри доносится какой-то звук.
+EntityDescription_236,OBJ,Дверь в порт.
+EntityDescription_237,OBJ,"Да, туда можно залезть."
+EntityDescription_238,OBJ,В этом мешке с зерном спрятана куча монет!
+EntityDescription_239,OBJ,Коробка с картриджами чернил.
+EntityDescription_240,OBJ,Шлем! В... песке.
+EntityDescription_241,OBJ,А эти яблоки выглядят вполне свежими.
+EntityDescription_242,OBJ,"Да, пару штук можно съесть."
+EntityDescription_243,OBJ,Одно из этих зелий выглядит эзотерическим.
+EntityDescription_244,OBJ,Несколько молотков. Один может пригодиться.
+EntityDescription_245,OBJ,Нарядная банка на полке. Высоковато.
+EntityDescription_246,OBJ,На верхней полке стоит дорогое зелье. Туда никак не дотянуться.
+EntityDescription_247,OBJ,Крошечные велосипеды.
+EntityDescription_248,OBJ,Несколько огромных свитков из Дивинии Торум.
+EntityDescription_249,OBJ,Он выглядит встревоженным.
+EntityDescription_250,OBJ,"Её глаза провожают тебя, когда ты проходишь мимо."
+EntityDescription_251,OBJ,Пронырливый гоблин.
+EntityDescription_252,OBJ,Гоблин-наблюдатель.
+EntityDescription_253,OBJ,Блондин внимательно осматривает фасад здания.
+EntityDescription_254,OBJ,Женщина из народа Урта. Редкое зрелище в этих краях.
+EntityDescription_255,OBJ,Тритон ковыряется в замке своей двери.
+EntityDescription_256,OBJ,Гоблин со строгим выражением лица.
+EntityDescription_257,OBJ,Усталый гоблин. Он перегораживает проход вперёд.
+EntityDescription_258,OBJ,Табличка гласит: «ОБЩЕЖИТИЕ — НЕ РАБОТАЕТ [орф. авт.]».
+EntityDescription_259,OBJ,Туннель к Виду на Водный переулок. Оттуда доносится шум доков.
+EntityDescription_260,OBJ,"Надпись на двери гласит: «Симии, сын Ударноспина»."
+EntityDescription_261,OBJ,"На щели для писем написано: «Снелл, HWBT»."
+EntityDescription_262,OBJ,На двери грубо вырезано: «Р&А».
+EntityDescription_263,OBJ,Туннель в Гоблинский сад. Пахнет мускусом.
+EntityDescription_264,OBJ,Главный вход в «Пьяного сфинкса».
+EntityDescription_265,OBJ,"<i>ПЬЯНЫЙ СФИНКС, ОТКРЫВАЕТСЯ В 18:00.</i>"
+EntityDescription_266,OBJ,"Тропа наверх, в Толстад."
+EntityDescription_267,OBJ,Извилистая тропа. В конце концов выводит наружу.
+EntityDescription_268,OBJ,Подозрительно заметный лаз.
+EntityDescription_269,OBJ,Красивая табличка на стене гласит: «Талассос Глаукодополис».
+EntityDescription_270,OBJ,На двери написано: «Ремонт запланирован на 4-4-26».
+EntityDescription_271,OBJ,Почти нетронутый и бесконечно уходящий ввысь Столп. Сердцевина Норвика.
+EntityDescription_272,OBJ,Какого чёрта...?
+EntityDescription_273,OBJ,Просто дверь.
+EntityDescription_274,OBJ,Под этим кирпичом монеты! ...Кто вообще прячет монеты под <i>кирпичом</i>?
+EntityDescription_275,OBJ,Медный печатный станок. Важнейшее изобретение Арканной эры.
+EntityDescription_276,OBJ,Уборная. Внутри на удивление чисто.
+EntityDescription_277,OBJ,Славный и могучий символ чемпиона Виз-Кха.
+EntityDescription_278,OBJ,Один из ящиков Снелла.
+EntityDescription_279,OBJ,Высоковато...
+EntityDescription_280,OBJ,Серийный фонарь со светящимся камнем.
+EntityDescription_281,OBJ,Дорогой материал.
+EntityDescription_282,OBJ,Работа Снелла.
+EntityDescription_283,OBJ,"Ты знаешь, куда это ведёт. Ты очень умный."
+EntityDescription_284,OBJ,Подборка книг. В основном про политику.
+EntityDescription_285,OBJ,Между страниц что-то застряло...
+EntityDescription_286,OBJ,Свиток заклинания. Можно быстро запомнить.
+EntityDescription_287,OBJ,На дне что-то лежит. Монеты?
+EntityDescription_288,OBJ,Волшебное перо и бумага.
+EntityDescription_289,OBJ,Статуэтка Урта. Кто оставил её здесь?
+EntityDescription_290,OBJ,Статуя Урта посреди тяжелого труда его рабочих.
+EntityDescription_291,OBJ,Щёгольский гоблин.
+EntityDescription_292,OBJ,Дварф осматривает стену.
+EntityDescription_293,OBJ,Старик перетаскивает ящики у воды.
+EntityDescription_294,OBJ,Мужчина промок до нитки. До самых костей.
+EntityDescription_295,OBJ,[НИРЛИ ИГРАЕТ НА ГИТАРЕ НА 2-Й ДЕНЬ.]
+EntityDescription_296,OBJ,Несколько монет. Несбывшиеся желания.
+EntityDescription_297,OBJ,"Эй, этот камень... как-то шатается."
+EntityDescription_298,OBJ,Длинный туннель к Столповому перекрёстку.
+EntityDescription_299,OBJ,Торговая компания «Аскан-Ридс».
+EntityDescription_300,OBJ,Табличка гласит: «<i>На сегодня мы закрыты. — Персонал AR</i>»
+EntityDescription_301,OBJ,Верхний вход в Торговую компанию «Аскан-Ридс».
+EntityDescription_302,OBJ,Это окно выглядит... открываемым.
+EntityDescription_303,OBJ,Окно открыто для тебя.
+EntityDescription_304,OBJ,Вход в компанию AR со стороны доков.
+EntityDescription_305,OBJ,"«Кабинет Снурре Яблозуба, ПН»."
+EntityDescription_306,OBJ,Тропинка вдоль воды.
+EntityDescription_307,OBJ,Путь наверх.
+EntityDescription_308,OBJ,Путь вниз. Далеко вниз.
+EntityDescription_309,OBJ,Дверь внизу ведёт на склад. Вход только вольным странникам и рабочим гильдии.
+EntityDescription_310,OBJ,Грузовой люк. С внутренней стороны есть верёвка.
+EntityDescription_311,OBJ,Надпись гласит: «С. Елан и сыновья».
+EntityDescription_312,OBJ,Уличный указатель: «Наверх: Вид на переулок — Вниз: Западные доки».
+EntityDescription_313,OBJ,«Торговая компания Аскан-Ридс» — с тем самым фирменным логотипом вольных странников.
+EntityDescription_314,OBJ,Здесь в двери есть прорезь.
+EntityDescription_315,OBJ,Записка на двери гласит: «Открывается на закате».
+EntityDescription_316,OBJ,Грузовой люк.
+EntityDescription_317,OBJ,Ящик с испорченной газировкой. Одна бутылка вроде ещё ничего.
+EntityDescription_318,OBJ,Эта дверь выглядит... многообещающе.
+EntityDescription_319,OBJ,Этот мусорный бак издаёт звук. Странный звук. Как странно.
+EntityDescription_320,OBJ,Чёрный ход монетного лорда. Хех.
+EntityDescription_321,OBJ,Разноцветный кит.
+EntityDescription_322,OBJ,Тут сзади есть потайной отсек...
+EntityDescription_323,OBJ,Рыцарский шлем! Наверняка завалялся с былых времён. Бери.
+EntityDescription_324,OBJ,"Светоотпечаток Норвика, светоотпечаток девушки и газетная вырезка о монетном лорде."
+EntityDescription_325,OBJ,"Сундук, высоко наверху."
+EntityDescription_326,OBJ,Выход.
+EntityDescription_327,OBJ,Величественное святилище единого и неповторимого Урта.
+EntityDescription_328,OBJ,Неплохое место для сна. Относительно неплохое.
+EntityDescription_329,OBJ,Стопка книг по теологии и истории.
+EntityDescription_330,OBJ,Стопка гроссбухов с официальными городскими печатями.
+EntityDescription_331,OBJ,Медный календарь!
+EntityDescription_332,OBJ,[Спасибо за игру в демо!]
+EntityDescription_333,OBJ,[Спасибо за игру в демо! Вот небольшая стартовая награда.]
+EntityDescription_334,OBJ,Какой-то тип. Выглядит нерешительным.
+EntityDescription_335,OBJ,Какой-то тип. Не двигается с места.
+EntityDescription_336,OBJ,Внутри этого туннеля есть дверь.
+EntityDescription_337,OBJ,Винтовая лестница. Древнее зодчество.
+EntityDescription_338,OBJ,"Лестница, ведущая далеко вниз, в Нижний город."
+EntityDescription_339,OBJ,В эту бочку воткнут сломанный меч. Выглядит старым.
+EntityDescription_340,OBJ,"Это ведь не твоё, правда?"
+EntityDescription_341,OBJ,Это труп. Под одеялом.
+EntityDescription_342,OBJ,Ваза с листьями. Пахнет чудесно.
+EntityDescription_343,OBJ,Это выглядит хорошим.
+EntityDescription_344,OBJ,Куча яблок.
+EntityDescription_345,OBJ,"Божественное святилище, заваленное яблоками."
+EntityDescription_346,OBJ,"Священное писание там, где ему совсем не место."
+EntityDescription_347,OBJ,"Яблоко. Выглядит лучше тех, что в куче."
+EntityDescription_348,OBJ,Очень важный листок бумаги.
+EntityDescription_349,OBJ,Ящик с песком.
+EntityDescription_350,OBJ,Корзина с яблоками. Некоторые с виду ничего так.
+EntityDescription_351,OBJ,Почти пустой ящик — не считая зачерствевшего угощения и кошеля.
+EntityDescription_352,OBJ,На обложке написано: «Песни Урта».
+EntityDescription_353,OBJ,О нет! Кто-то умер!
+EntityDescription_354,OBJ,Свиток арканного заклинания. Старый.
+EntityDescription_355,OBJ,"Свиток, перевязанный жреческим шнурком."
+EntityDescription_356,OBJ,Время пришло. Ты пробудишься.
+EntityDescription_357,OBJ,Слегка погнутый табельный клинок Стражи Урта.
+EntityDescription_358,OBJ,Боги. Тут целая куча зачерствевшей выпечки.
+EntityDescription_359,OBJ,Рабочие Вальцовой мельницы хранили в архиве не только гроссбухи.
+EntityDescription_360,OBJ,"Погоди, это что...?"
+EntityDescription_361,OBJ,Падать далеко. Должно быть безопасно.
+EntityDescription_362,OBJ,К шестерёнке что-то прилипло...
+EntityDescription_363,OBJ,Приставные лестницы. Самый прямой способ вознесения.
+EntityDescription_364,OBJ,У самой воды. Не свались снова.
+EntityDescription_365,OBJ,Выход наружу.
+EntityDescription_366,OBJ,На крышу.
+EntityDescription_367,OBJ,Куча правил <i>ТЕХНИКИ БЕЗОПАСНОСТИ</i>. Внизу дописано: <i>В случае поломки обратитесь к местному представителю профсоюза</i>.
+EntityDescription_368,OBJ,"Должно быть, это ведёт в остальную часть мельницы."
+EntityDescription_369,OBJ,Лестница вниз. Ведёт до самого... Столпового перекрёстка.
+EntityDescription_370,OBJ,Тёмный туннель. Зловещий.
+EntityDescription_371,OBJ,Этот туннель перекрывает «стена». Как её открыть?
+EntityDescription_372,OBJ,Кнопка.
+EntityDescription_373,OBJ,Путь наверх.
+EntityDescription_374,OBJ,Кто ж не любит хороший рычаг?
+EntityDescription_375,OBJ,В этом ящике что-то есть. Кто бы мог подумать.
+EntityDescription_376,OBJ,Ещё зелья.
+EntityDescription_377,OBJ,Целая тонна зелий!
+EntityDescription_378,OBJ,Коробка просроченных зелий.
+EntityDescription_379,OBJ,Тайник со священным писанием?!
+EntityDescription_380,OBJ,"Заглянув в этот сейф, ты видишь... ОХ! ТВОЮ Ж МАТЬ!"
+EntityDescription_381,OBJ,Несколько мешков. Один из них... выглядит любопытно.
+EntityDescription_382,OBJ,Буквально чуть-чуть не дотянуться...
+EntityDescription_383,OBJ,СОВСЕМ чуть-чуть вне досягаемости.
+EntityDescription_384,OBJ,Ох... ох...!
+EntityDescription_385,OBJ,Выход.
+EntityDescription_386,OBJ,Бывшие места для посетителей.
+EntityDescription_387,OBJ,"Осколки того, что когда-то было фарфором."
+EntityDescription_388,OBJ,Осталось только каменное основание.
+EntityDescription_389,OBJ,Под обломками и сажей виднеется железная дверь.
+EntityDescription_390,OBJ,"Настоящее чудо, что зал не обрушился полностью."
+EntityDescription_391,OBJ,...перевёрнутый стол. Выглядит тяжёлым.
+EntityDescription_392,OBJ,"Бумага, очевидно, уязвима к огню."
+EntityDescription_393,OBJ,Рама без картины.
+EntityDescription_394,OBJ,"О, а это что?"
+EntityDescription_395,OBJ,Сломанный стол. Или полка? Эх.
+EntityDescription_396,OBJ,Он второй в очереди.
+EntityDescription_397,OBJ,Волосатый мужчина без рубашки глубоко дышит посреди стройплощадки.
+EntityDescription_398,OBJ,Пожилая женщина звучит раздражённо.
+EntityDescription_399,OBJ,Девушка пытается отмахнуться от матери.
+EntityDescription_400,OBJ,Эти ступени уходят глубоко под город.
+EntityDescription_401,OBJ,Он первый в очереди.
+EntityDescription_402,OBJ,Он выглядит нервным.
+EntityDescription_403,OBJ,Зловещий воин в железных латах.
+EntityDescription_404,OBJ,Время пришло.
+EntityDescription_405,OBJ,Снаружи солёный воздух.
+EntityDescription_406,OBJ,Выборы всё ближе. Осталось четыре дня.
+EntityDescription_407,OBJ,Выборы всё ближе. Осталось три дня.
+EntityDescription_408,OBJ,Выборы уже совсем-совсем скоро.
+EntityDescription_409,OBJ,Путь вниз. <i>Потайной</i> путь.
+EntityDescription_410,OBJ,Сквозняк?
+EntityDescription_411,OBJ,"Величественная резьба по дереву: Урт, Отец Норвика."
+EntityDescription_412,OBJ,Эта плитка шатается...
+EntityDescription_413,OBJ,В грязи блестит что-то яркое.
+EntityDescription_414,OBJ,Ключ с запиской: <i>Ты достоин.</i>
+EntityDescription_415,OBJ,<i>ДЕНЬ ВЫБОРОВ — ОЧЕРЕДЬ НАЧИНАЕТСЯ ЗДЕСЬ.</i>
+EntityDescription_416,OBJ,<i>БЕСПЛАТНАЯ ВЫПИВКА — Спонсор: ТОРГОВАЯ КОМПАНИЯ АСКАН-РИДС</i>
+EntityDescription_417,OBJ,Улитка роняет перед тобой мешочек.
+EntityDescription_418,OBJ,Очень довольный дварф.
+EntityDescription_419,OBJ,Время рыбалки.
+EntityDescription_420,OBJ,Заразительно сонный.
+EntityDescription_421,OBJ,Она глубоко дышит.
+EntityDescription_422,OBJ,Двое намасленных гоблинов обсуждают планы.
+EntityDescription_423,OBJ,Двое намасленных гоблинов спорят из-за смазки.
+EntityDescription_424,OBJ,Весьма разговорчивый дварф.
+EntityDescription_425,OBJ,Она выглядит счастливой.
+EntityDescription_426,OBJ,Молодой парень что-то чинит.
+EntityDescription_427,OBJ,Её голос разносится на всю улицу.
+EntityDescription_428,OBJ,"«Да, да. Я здесь»."
+EntityDescription_429,OBJ,Стая крыс.
+EntityDescription_430,OBJ,Бочка с маслом. Отсюда чувствуется запах.
+EntityDescription_431,OBJ,Бесплатные газеты.
+EntityDescription_432,OBJ,"<i>«НИКАКИХ ПРЕДВЫБОРНЫХ ДЕЛ, СКОТИНА. Я СПЛЮ».</i>"
+EntityDescription_433,OBJ,Рабочий-дварф.
+EntityDescription_434,OBJ,Это дварф? Ага.
+EntityDescription_435,OBJ,"Гляди, дварф!"
+EntityDescription_436,OBJ,Столько дварфов.
+EntityDescription_437,OBJ,Ого. Это дварф.
+EntityDescription_438,OBJ,"Да уж, точно дварф."
+EntityDescription_439,OBJ,"Похоже, гоблин засыпает на ходу."
+EntityDescription_440,OBJ,Скучающий гоблин.
+EntityDescription_441,OBJ,Он стоит на страже. Или что-то вроде того.
+EntityDescription_442,OBJ,Она пялится на тебя.
+EntityDescription_443,OBJ,Слегка загадочный дварф.
+EntityDescription_444,OBJ,Мутноватый тип из дварфов.
+EntityDescription_445,OBJ,"Человек в мантии следит за тобой, когда ты проходишь."
+EntityDescription_446,OBJ,Полезнейший инструмент в истории человечества.
+EntityDescription_447,OBJ,Окошко в двери открыто. Оттуда тянет дымком.
+EntityDescription_448,OBJ,Кто это ошивается у чайной лавки?
+EntityDescription_449,OBJ,Бывшая бочка из-под эля.
+EntityDescription_450,OBJ,«Пустая» бочка.
+EntityDescription_451,OBJ,Мусорный бак. В основном набит старыми журналами.
+EntityDescription_452,OBJ,Мусорный бак. В основном забит старыми журналами. А ещё...
+EntityDescription_453,OBJ,Пустые бочки из-под воды.
+EntityDescription_454,OBJ,Хитро спрятавшееся яблоко.
+EntityDescription_455,OBJ,"Вниз, в морг."
+EntityDescription_456,OBJ,Снизу тянет сыростью.
+EntityDescription_457,OBJ,Внутри слышно эхо. Это ведёт на Столповый перекрёсток.
+EntityDescription_458,OBJ,"Лестница вниз, в «Пьяный сфинкс»."
+EntityDescription_459,OBJ,Главный Храм Урта.
+EntityDescription_460,OBJ,Взорвавшаяся чайная лавка.
+EntityDescription_461,OBJ,Чёрный ход магистрата. Выглядит тесновато.
+EntityDescription_462,OBJ,Вход в старую Сторожевую башню.
+EntityDescription_463,OBJ,Там дальше слышна верфь.
+EntityDescription_464,OBJ,Внутри слышно бесконечное вращение шестерён.
+EntityDescription_465,OBJ,Внутри работают механизмы.
+EntityDescription_466,OBJ,Шум снизу просто оглушительный.
+EntityDescription_467,OBJ,"Длинный туннель, ведущий в сторону Ям."
+EntityDescription_468,OBJ,Здесь пахнет сырой плесенью.
+EntityDescription_469,OBJ,В Норвике такая труба может вести куда угодно.
+EntityDescription_470,OBJ,[Спасибо за игру в демо! Вот небольшая награда.]
+EntityDescription_471,OBJ,В этой старой вазе что-то есть...
+EntityDescription_472,OBJ,Осторожнее с гвоздями.
+EntityDescription_473,OBJ,Дерево уходит высоко в небо. Демонстрация истинной мощи природы.
+EntityDescription_474,OBJ,"<i>«СПЛЮ. ПО ДЕЛАМ ЗАХОДИТЕ ПОСЛЕ ПОЛУНОЧИ, ПРИМЕРНО».</i>"
+EntityDescription_475,OBJ,"Внутри этой лачуги что-то шевелится. Вроде бы ничего странного, но почему-то жутко."
+EntityDescription_476,OBJ,Чайная лавка.
+EntityDescription_477,OBJ,Пёстрый уголок Толстада.
+EntityDescription_478,OBJ,В земле зарыт магический предмет. Очень круто.
+EntityDescription_479,OBJ,"Заросшее, древнее, по-своему интересное."
+EntityDescription_480,OBJ,На запад — Толский тракт. На север — Дом Дэрроу.
+EntityDescription_481,OBJ,Магические светящиеся буквы складываются в надпись «ДОМ ДЭРРОУ».
+EntityDescription_482,OBJ,Ряд велосипедов. Один из них сразу бросается в глаза.
+EntityDescription_483,OBJ,Яблоня магистрата. Она из дерева брахен.
+EntityDescription_484,OBJ,Очень красивое дерево.
+EntityDescription_485,OBJ,В одной из лопастей мельницы что-то застряло.
+EntityDescription_486,OBJ,Уличный указатель. Хочешь взглянуть?
+EntityDescription_487,OBJ,Призрачные буквы выводят: «Столповый перекрёсток».
+EntityDescription_488,OBJ,На вывеске изображён сфинкс с бокалом вина.
+EntityDescription_489,OBJ,Корявые буквы гласят: <i>АПАРТАМЕНТЫ НАШЕЙ ЛЕДИ</i>.
+EntityDescription_490,OBJ,"Написано «МОРГ ВИСКЕНА», но ниже приписка «и СТОМАТОЛОГИЯ» зачёркнута."
+EntityDescription_491,OBJ,Настенные художества гоблинов.
+EntityDescription_492,OBJ,"Старые выцветшие плакаты, прибитые к стене. Не разобрать."
+EntityDescription_493,OBJ,Вполне читаемые плакаты. Но всё равно староваты.
+EntityDescription_494,OBJ,Сумка. Выглядит засаленной.
+EntityDescription_495,OBJ,"Укромное птичье гнездо. Может, асканийских чаек?"
+EntityDescription_496,OBJ,Кто забыл тут это ведро?
+EntityDescription_497,OBJ,"Божественное святилище, заброшенное на десятилетия."
+EntityDescription_498,OBJ,На баннере написано: «<b>ООО Автономное Строительство</b> — Умелый незримый труд с 11 П.Э.»
+EntityDescription_499,OBJ,"Письмо, застрявшее между черепицей крыши."
+EntityDescription_500,OBJ,"Мешок, набитый... цементом? Там внутри есть ещё кое-что."
+EntityDescription_501,OBJ,В этом ящике что-то есть...
+EntityDescription_502,OBJ,Подлинно древний памятник истории — выставлен как садовое украшение.
+EntityDescription_503,OBJ,Попахивает ситуацией из басни про лису и виноград.
+EntityDescription_504,OBJ,Внутри вон того есть что-то блестящее...
+EntityDescription_505,OBJ,Ярлык на мешке гласит: «<b>ООО Автономное Строительство</b> — Умелый незримый труд с 11 П.Э.»
+EntityDescription_506,OBJ,Свежие яблоки. Почти все.
+EntityDescription_507,OBJ,Милая статуя кошки. Только вот... глаз светится?
+EntityDescription_508,OBJ,Кто это туда положил?
+EntityDescription_509,OBJ,Хм...?
+EntityDescription_510,OBJ,В этой трещине что-то есть...
+EntityDescription_511,OBJ,"О, ещё одна трещина!"
+EntityDescription_512,OBJ,По этому можно вскарабкаться. Наверное.
+EntityDescription_513,OBJ,Хм.
+EntityDescription_514,OBJ,Блестит.
+EntityDescription_515,OBJ,Ключ с запиской: <i>Жрец. Иди спать.</i>
+EntityDescription_516,OBJ,Какой-то тип. Лицо скрыто.
+EntityDescription_517,OBJ,Карманные часы. Твои?
+EntityDescription_518,OBJ,Почти целый меч.
+EntityDescription_519,OBJ,Нет. Слишком много читать.
+EntityDescription_520,OBJ,Твоя участь в один прекрасный день.
+EntityDescription_521,OBJ,"Горшок, полный странных камней."
+EntityDescription_522,OBJ,"Бочка, полная странных камней."
+EntityDescription_523,OBJ,Печальное зрелище.
+EntityDescription_524,OBJ,Мёртвая эльфийка.
+EntityDescription_525,OBJ,Иллюзорная стена?
+EntityDescription_526,OBJ,"Незапертый сундук, полный странных камней."
+EntityDescription_527,OBJ,Поднос со старыми благовониями. Кое-что ещё годно.
+EntityDescription_528,OBJ,Запах соли.
+EntityDescription_529,OBJ,Внизу ещё холоднее.
+EntityDescription_530,OBJ,Пустой горшок...
+EntityDescription_531,OBJ,"Грибы. Наверное, съедобные."
+EntityDescription_532,OBJ,Открытое пособие по эзотерической геометрии. Ты это уже знаешь.
+EntityDescription_533,OBJ,На железной плите лежит толстый том.
+EntityDescription_534,OBJ,Свиток арканного заклинания. Заговор?
+EntityDescription_535,OBJ,"Записка рядом гласит: <i>Магические предметы, принадлежавшие покойному</i>."
+EntityDescription_536,OBJ,Постой... это что...?
+EntityDescription_537,OBJ,Верхний Толстад.
+EntityDescription_538,OBJ,Сторожевая башня
+EntityDescription_539,OBJ,Гоблинский сад
+EntityDescription_540,OBJ,Столповый перекрёсток
+EntityDescription_541,OBJ,Вид на Водный переулок
+EntityDescription_542,OBJ,Храм Урта
+EntityDescription_543,OBJ,Вальцовая мельница
+EntityDescription_544,OBJ,Пьяный сфинкс
+EntityDescription_545,OBJ,Хижина Сида
+EntityDescription_546,OBJ,Бочка с листьями. Вонючими листьями.
+EntityDescription_547,OBJ,Святилище Урта.
+EntityDescription_548,OBJ,Старинное песнопение. Для тебя оно означает... ИСТИНУ.
+EntityName_0,,Акзель
+EntityName_1,,Альфоз
+EntityName_2,,Арн
+EntityName_3,,Авикнесс
+EntityName_4,,Бондавол
+EntityName_5,,Борго
+EntityName_6,,Браксо
+EntityName_7,,Бррр
+EntityName_8,,Шамар
+EntityName_9,,Краб
+EntityName_10,,Дэрроу
+EntityName_11,,Доден
+EntityName_12,,Домналл
+EntityName_13,,Драммер
+EntityName_14,,Эттир
+EntityName_15,,Вечно-Рад
+EntityName_16,,Фрей
+EntityName_17,,Верёвочник
+EntityName_18,,Скелет
+EntityName_19,,Зомби
+EntityName_20,,Горм
+EntityName_21,,Гургалаш
+EntityName_22,,Грифон
+EntityName_23,,Иом
+EntityName_24,,Иск
+EntityName_25,,Ивкс
+EntityName_26,,Жанна
+EntityName_27,,Краайд
+EntityName_28,,Куллерво
+EntityName_29,,Библ.
+EntityName_30,,Лиза
+EntityName_31,,В маске
+EntityName_32,,Мик
+EntityName_33,,Мериадок
+EntityName_34,,Миска
+EntityName_35,,Модисса
+EntityName_36,,Лунная Кровь
+EntityName_37,,Нирли
+EntityName_38,,Нессан
+EntityName_39,,Олзис
+EntityName_40,,Ост
+EntityName_41,,Ою
+EntityName_42,,Игрок
+EntityName_43,,Пинджа
+EntityName_44,,Пинджа (мертва)
+EntityName_45,,Горшок
+EntityName_46,,Разз
+EntityName_47,,Риксбайтер
+EntityName_48,,Ролло
+EntityName_49,,Ромул
+EntityName_50,,Чайка
+EntityName_51,,Шэнь
+EntityName_52,,Симии
+EntityName_53,,Сэр Трибан
+EntityName_54,,Умник
+EntityName_55,,Снурре
+EntityName_56,,Стенбускен
+EntityName_57,,Талассос
+EntityName_58,,Тинн
+EntityName_59,,Толи
+EntityName_60,,Урт-Ниссе
+EntityName_61,,Урт
+EntityName_62,,Ваттар
+EntityName_63,,Виира
+EntityName_64,,Вискен
+EntityName_65,,Ксерба
+EntityName_66,,Икскрафт
+EntityName_67,,CompanionBase
+EntityName_68,,СУЩНОСТЬ
+EntityName_69,,NPC
+EntityName_70,,ОБЪЕКТ
+EntityName_71,,Односторонняя дверь
+EntityName_72,,Плащ мимика
+EntityName_73,,Холодный труп
+EntityName_74,,Могучее древо
+EntityName_75,,Гоблинские рисунки
+EntityName_76,,Плакаты
+EntityName_77,,Птичье гнездо
+EntityName_78,,Озёрная тварь
+EntityName_79,,Ящики HWBT + эзотерическая печь
+EntityName_80,,Бонд
+EntityName_81,,Зловещий коридор
+EntityName_82,,Рунный факел
+EntityName_83,,Зловещий рунный факел
+EntityName_84,,Студенистый куб
+EntityName_85,,Потайная дверь
+EntityName_86,,Гигантская градовая улитка
+EntityName_87,,Танцовщица
+EntityName_88,,Столп Йора
+EntityName_89,,Мёртвый авантюрист
+EntityName_90,,Большая колонна
+EntityName_91,,Лорд Пуу
+EntityName_92,,Череп Белогривых
+EntityName_93,,Святилище Белогривых
+EntityName_94,,Из стопки...
+EntityName_95,,ОД
+EntityName_96,,Календарь Белогривых
+EntityName_97,,Вопросы
+EntityName_98,,Пасть Зверя
+EntityName_99,,Дверь Тайны
+EntityName_100,,Окаменелый волшебник
+EntityName_101,,Табличка «Не мимик»
+EntityName_102,,Подозрительный сундук
+EntityName_103,,Стена за корнями
+EntityName_104,,Дверь склепа
+EntityName_105,,Фреска
+EntityName_106,,Каменный саркофаг
+EntityName_107,,Череп дракона
+EntityName_108,,Груда черепов
+EntityName_109,,Эзотерическая книга
+EntityName_110,,Первобытный колодец
+EntityName_111,,Наскальные рисунки
+EntityName_112,,Вершина руин
+EntityName_113,,Низ руин
+EntityName_114,,Множество книг
+EntityName_115,,Крошечный голос
+EntityName_116,,Череп гоблина
+EntityName_117,,Святилище во тьме
+EntityName_118,,Палата Гостей
+EntityName_119,,Палата Владений
+EntityName_120,,Западная железная дверь
+EntityName_121,,Восточная железная дверь
+EntityName_122,,Южная железная дверь
+EntityName_123,,Северная железная дверь
+EntityName_124,,Мери
+EntityName_125,,Спящий тролль
+EntityName_126,,Странный ватте
+EntityName_127,,Замёрзший росток
+EntityName_128,,Пробудившиеся корни
+EntityName_129,,Низ руин улитки
+EntityName_130,,Верх руин улитки
+EntityName_131,,Лабиринт
+EntityName_132,,Древняя фреска
+EntityName_133,,Святилище Урта
+EntityName_134,,Спрятанный сейф вольных странников
+EntityName_135,,Полусфера
+EntityName_136,,Старый колодец
+EntityName_137,,Мешающие бочки
+EntityName_138,,Музыкальный автомат
+EntityName_139,,Чаша для пожертвований
+EntityName_140,,Ящик с ритмичным стуком изнутри
+EntityName_141,,Картриджи с чернилами
+EntityName_142,,Нерабочие складные велосипеды
+EntityName_143,,Азгальская дверь
+EntityName_144,,Столп Йора
+EntityName_145,,Светящиеся врата
+EntityName_146,,Медный пресс
+EntityName_147,,Фонарь со светящимся камнем
+EntityName_148,,Фонарь со светящимся камнем (починен)
+EntityName_149,,Кровать Снелла
+EntityName_150,,Доска
+EntityName_151,,Литература
+EntityName_152,,Статуэтка Урта
+EntityName_153,,Окно
+EntityName_154,,Переплётчик
+EntityName_155,,Люк
+EntityName_156,,Угловой дом
+EntityName_157,,Средний дом
+EntityName_158,,Мусорный бак
+EntityName_159,,Спальный мешок
+EntityName_160,,Стопка книг
+EntityName_161,,Архивы
+EntityName_162,,Календарь
+EntityName_163,,Центральная куча яблок
+EntityName_164,,Ящик песка
+EntityName_165,,Верх лестницы
+EntityName_166,,Антистресс-кубик
+EntityName_167,,Низ лестницы
+EntityName_168,,Нижняя мельница
+EntityName_169,,Странная кнопка
+EntityName_170,,Рычаг
+EntityName_171,,Накрытый ящик
+EntityName_172,,Ящик с зельями
+EntityName_173,,Боевой молот за решёткой
+EntityName_174,,Столики
+EntityName_175,,Битые чайные чашки
+EntityName_176,,Прилавок
+EntityName_177,,Покорёженная железная дверь
+EntityName_178,,Завалы
+EntityName_179,,Перевёрнутый стол
+EntityName_180,,Опалённые журналы
+EntityName_181,,Разбитая рама
+EntityName_182,,Потайная дверь
+EntityName_183,,Спрятанный сейф
+EntityName_184,,Яростно голосующий дварф
+EntityName_185,,Урна для голосования
+EntityName_186,,Урны для голосования
+EntityName_187,,Расшатанные камни
+EntityName_188,,Статуя
+EntityName_189,,Шаткая плитка в глубине храма
+EntityName_190,,Таинственная труба
+EntityName_191,,Пять крыс
+EntityName_192,,Ещё одно Послание
+EntityName_193,,Послание
+EntityName_194,,Чёрный кот
+EntityName_195,,Подозрительная дверь
+EntityName_196,,Вход в чайную лавку
+EntityName_197,,Цветочный дворик
+EntityName_198,,Садовый монумент
+EntityName_199,,Велосипед
+EntityName_200,,Нижняя ветка яблони
+EntityName_201,,Верхняя ветка яблони
+EntityName_202,,Странный жезл
+EntityName_203,,Уличный указатель
+EntityName_204,,Любопытная статуя кошки
+EntityName_205,,Пустой горшок
+EntityName_206,,Стена Толстада
+EntityName_207,,Эзотерический карман
+EntityName_208,,Эзотерические книги
+EntityName_209,,Мёртвая эльфийка
+EntityName_210,,Древний фолиант
+EntityName_211,,Странные книги
+EntityName_212,,СВЯТИЛИЩЕ
+EntityName_213,,Свиток заклинания — Область истины
+Entity_NameChange_0,,Черепной муравей
+Entity_NameChange_1,,<shake>Рёв Столпа</shake>
+Entity_NameChange_2,,"Фрэнк, сын Фрэнка"
+Entity_NameChange_3,,Странный череп
+Entity_NameChange_4,,Лорд-учёный Феттернакс Цивидикс
+Entity_NameChange_5,,Снурре
+Entity_NameChange_6,,Джорджо Вальцантиго
+Entity_NameChange_7,,Труп
+Entity_NameChange_8,,"Криминити, краб"
+Entity_NameChange_9,,Эльфийские сапоги

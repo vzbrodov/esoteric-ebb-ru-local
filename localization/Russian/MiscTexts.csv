@@ -1,0 +1,1452 @@
+ID,Speaker,RU
+LanguageDropdown,,Русский
+FallbackLanguage,,EN
+DC,,СЛ
+dc_smallcaps,,сл
+You,,Вы
+Yes,,Да
+No,,Нет
+QuestingTree,,Древо заданий
+Questing,,Задания
+Inventory,,Инвентарь
+Journal,,Дневник
+Spellbook,,Книга заклинаний
+Success,,Успех
+Failure,,Провал
+Failed,,Провалено
+Locked,,Заблокировано
+Crowns,,{0} крон
+Strength,,Сила
+Level,,Уровень
+Dexterity,,Ловкость
+Constitution,,Телосложение
+Intelligence,,Интеллект
+Wisdom,,Мудрость
+Charisma,,Харизма
+Proficient,,Владение
+NAT_20,,НАТ. 20
+Natural_20,,Натуральная 20
+NAT_1,,НАТ. 1
+Natural_1,,Натуральная 1
+Cantrips,,Заговоры
+Spells,,Заклинания
+Xp_Gained,,Получен опыт: {0} XP!
+Crowns_Gained,,Получен предмет: «Горсть крон».
+Item_Gained,,Получен предмет: «{0}».
+Feat_Unlocked,,Открыта черта «{0}»
+Feat_Unlocked_NoName,,Открыта черта
+Feat_EmptySlot,,[Пустая ячейка черты]
+QuestPoint_Added,,Задание «{0}» добавлено.
+QuestPoint_Completed,,Задание «{0}» завершено.
+QuestPoint_Updated,,Задание «{0}» обновлено.
+TriInteraction_Enter,,Войти
+TriInteraction_Trifle,,Стянуть
+TriInteraction_Behold,,Осмотреть
+TriInteraction_Engage,,Взаимодействовать
+Examine_Examine,,Изучить
+Examine_Memorize,,Запомнить
+Examine_Consume,,Использовать
+Haggle,,[Торг: {0}%]
+Check,,Проверка
+IROLL_Strength,,[Проверка Силы]
+IROLL_Dexterity,,[Проверка Ловкости]
+WOE,,БЕДА
+WEAL,,БЛАГО
+ADVANTAGE,,ПРЕИМУЩЕСТВО
+DISADVANTAGE,,ПОМЕХА
+MoveOn_PostFix,,(Дальше.)
+Leave_PostFix,,(Уйти.)
+UI_Health,,{0}/{1} ОЗ
+UI_Health_NoParams,,ОЗ
+UI_Health_HitPoints,,Хиты
+UI_Exhaustion,,{0} ист.
+UI_XP,,{0}/{1} XP
+DoorLocked_Default_1,,Не поддаётся.
+DoorLocked_Default_2,,Не-а. Не сработает.
+DoorLocked_Default_3,,Туда не пройти.
+DoorLocked_Default_4,,Мне туда нельзя.
+DoorLocked_Default_5,,Не могу пройти.
+DoorLocked_Default_6,,Пути дальше нет.
+DoorLocked_Default_7,,Этот путь закрыт.
+DoorLocked_Default_8,,Этой дорогой не пройти.
+DoorLocked_Default_9,,Проход преграждён.
+DoorLocked_Default_10,,Здесь не пролезть.
+DoorLocked_Default_11,,Не выйдет.
+DoorLocked_Default_12,,Я не могу этого сделать.
+DoorLocked_Default_13,,Это не вариант.
+DoorLocked_Default_14,,Так не получится.
+DoorLocked_Default_15,,Нет. Так сделать нельзя.
+Levelup_Available,,[Доступно повышение уровня!]
+Spell_Level0,,Заговор
+Spell_Level1,,1-й
+Spell_Level2,,2-й
+Spell_Level3,,3-й
+Spell_Level4,,4-й
+Spell_Level5,,5-й
+Spell_Level6,,6-й
+Spell_Level7,,7-й
+Spell_Level8,,8-й
+Spell_Level9,,9-й
+Spell_Level10,,10-й
+Spell_Level11,,11-й
+Spell_Level12,,12-й
+SpellSlot_Available_Level1_0,,Ячейки 1-го круга закончились.
+SpellSlot_Available_Level1_1,,Осталась одна ячейка 1-го круга. На исходе.
+SpellSlot_Available_Level1_2,,У меня две ячейки 1-го круга. Пригодятся.
+SpellSlot_Available_Level1_3,,Три ячейки 1-го круга! Я готов ко всему.
+SpellSlot_Available_Level1_4,,Урт присматривает за мной.
+SpellSlot_Available_Level1_5,,Что бы сотворить?
+SpellSlot_Available_Level1_6,,Чувствую прилив сил.
+SpellSlot_Available_Level2_0,,Ячейки 2-го круга закончились.
+SpellSlot_Available_Level2_1,,Осталась одна ячейка 2-го круга. Отлично.
+SpellSlot_Available_Level2_2,,У меня две ячейки 2-го круга. Что бы сотворить...
+SpellSlot_Available_Level2_3,,Ого! Потрясающе!
+SpellSlot_Available_Level2_4,,Меня будут называть игроком на Струнах.
+SpellSlot_Available_Level2_5,,Истинный повелитель Арканы...!
+SpellSlot_Available_Level2_6,,МОЯ МОЩЬ НЕ ЗНАЕТ ГРАНИЦ!
+SpellSlot_Available_Level3_0,,Ячейки 3-го круга закончились.
+SpellSlot_Available_Level3_1,,Одна ячейка 3-го круга. Лучше тратить с умом.
+SpellSlot_Available_Level3_2,,Две ячейки 3-го круга. Это могучая магия.
+SpellSlot_Available_Level3_3,,Три ячейки 3-го круга. Моё волшебное мастерство безгранично.
+SpellSlot_Available_Level3_4,,Четыре ячейки 3-го круга. Круто.
+SpellSlot_Available_Level3_5,,Пять ячеек 3-го круга! Я неостановим!
+SpellSlot_Available_Level3_6,,Шесть ячеек 3-го круга. Это вообще законно?
+Glossary_AlreadyClicked,,У меня это уже записано в глоссарии.
+Change_Font,,Шрифт изменён на: {0}
+New_Turn,,Ход: {0}
+CantAfford_0,,Не по карману.
+CantAfford_1,,Мне нужно больше крон.
+CantAfford_2,,Слишком дорого.
+CantAfford_3,,Неа.
+CantAfford_4,,"Может, после получки."
+CantAfford_5,,От этого мне грустно.
+ChoiceUnlock_NeedRest_0,,Позже.
+ChoiceUnlock_NeedRest_1,,Сперва надо отдохнуть.
+ChoiceUnlock_NeedRest_2,,Чуть позже.
+ChoiceUnlock_NeedRest_3,,Для этого мне нужен Осколок.
+ChoiceUnlock_NeedRest_4,,Не сейчас.
+ChoiceUnlock_Annoyed_0,,<b>Нет</b>.
+ChoiceUnlock_Annoyed_1,,Я устал от этого.
+ChoiceUnlock_Annoyed_2,,Я правда не могу сейчас этим заняться.
+ChoiceUnlock_Annoyed_3,,Мне стоит ПОЙТИ и добыть <shake>ОСКОЛОК ЙОРА</shake>!
+ChoiceUnlock_Annoyed_4,,"Никак не могу отпустить это, верно?"
+RollUnlock_NeedRest_0,,Перед этим нужно отдохнуть.
+RollUnlock_NeedRest_1,,"Может, завтра."
+RollUnlock_NeedRest_2,,Позже.
+RollUnlock_NeedRest_3,,Сперва отдых.
+RollUnlock_NeedRest_4,,Не прямо сейчас.
+RollUnlock_NeedRest_5,,Мне нужна передышка.
+RollUnlock_NotEnoughHP,,[Эзотерический невротизм] Недостаточно хитов.
+RollUnlock_HpCost,,{0} ОЗ
+SpellClick_NotEnoughHP,,[Магия крови] Недостаточно хитов для сотворения.
+SpellClick_NoSlot,,Нет доступных ячеек заклинаний.
+SpellClick_CantCast,,Сейчас это нельзя сотворить.
+SpellClick_InEncounter,,На это нет времени!
+SpellClick_MaxHp,,Мне не нужно лечение.
+Encounter_Round,,Раунд {0}
+Choice_Paranoia,,[Заразная паранойя] Бросок инициативы с преимуществом.
+Choice_Bless,,БЛАГОСЛОВЕНИЕ — Выпало {0} (1d4).
+Choice_Enhance,,УЛУЧШЕНИЕ ХАРАКТЕРИСТИКИ — Добавлено {0} (МАСТ.).
+Choice_CrusadersMantle,,МАНТИЯ КРЕСТОНОСЦА — Выпало {0} (1d12).
+Choice_DivineHex,,БОЖЕСТВЕННЫЙ СГЛАЗ добавляет {0}!
+Choice_WhitemanesBlessing,,Благословение Белогривых — Выпало {0} (1d4).
+Choice_WEAL_Success,,Струна дарует Благо!
+Choice_WEAL_Fail,,Благо Струны не сработало...!
+Choice_WOE_Success,,Беда Струны развеялась...!
+Choice_WOE_Fail,,Струна насылает Беду.
+Choice_LUCK_Once,,[Удача дурака] Выпала натуральная 1. Переброс 1 раз.
+Choice_LUCK_Multiple,,[Удача дурака] Выпала натуральная 1. Перебросов: {0}.
+Choice_LUCK_Damage,,[Удача дурака] Потеряно {0} ({1}d4) хитов.
+Choice_PROF,,[Профессиональный жрец] Критический провал предотвращён.
+Choice_VOICE_Nat20,,[Глас Божий] Он видит тебя.
+Choice_VOICE,,[Глас Божий] Критический успех!
+Choice_MUSH,,[Рефлексы подземелий] Добавлен бонус мастерства.
+Choice_DREAM,,[Имперская мечта] Добавлен бонус мастерства.
+Choice_BARB,,[Асканийский варвар] Добавлен бонус мастерства.
+Choice_NAT,,[Националист] Добавлен бонус мастерства.
+Choice_DRUID,,[Дружелюбный местный друид] Добавлен бонус мастерства.
+Choice_FEMI,,[Благородная дама] Добавлен бонус мастерства.
+Choice_MASC,,[Будущий патриарх] Добавлен бонус мастерства.
+Choice_APO,,[Аполитичный] Бонус мастерства увеличен на 1.
+Choice_APO_Election,,[Аполитичный] Бонус мастерства увеличен на 10.
+Choice_ASIncrease,,Характеристика увеличена на {0}.
+Choice_ASDecrease,,Характеристика снижена на {0}.
+Lost_Item,,Потеряно: {0}.
+Lost_Crowns,,Потрачено {0} крон.
+Lost_Crowns_All,,Потрачено {0} крон. Денег больше не осталось.
+DayMessage_Day,,День {0}
+DayMessage_Night,,Ночь
+DayMessage_Date_Day22,,"22 марта, 27 П.Э."
+DayMessage_Date_Day23,,"23 марта, 27 П.Э."
+DayMessage_Date_Day,,"{0} марта, 27 П.Э."
+LongRest_Done,,[Бодрость: преимущество на большинство проверок до получения истощения.]
+LongRest_Snell,Snell,"Так... ты спать пошёл? Ладно, я тогда пойду. <i>Доброй ночи</i>."
+PillarScene_Snell,OBJ,<shake>Снелл</shake>!
+PillarScene_Ettir,OBJ,<shake>...Эттир</shake>!
+PillarScene_Hey,OBJ,«...Эй!»
+PillarScene_No,OBJ,Нет...
+PillarScene_NotAgain,OBJ,Только не <i>снова</i>.
+PillarScene_You,OBJ,Ты...
+PillarScene_This,OBJ,Это...
+PillarScene_Strength_Low,STR,Ты — одно сплошное <b>разочарование</b>.
+PillarScene_Dexterity_Low,DEX,"Всё продолжаешь <i>ошибаться</i>, да?"
+PillarScene_Constitution_Low,CON,Здесь ты и <b>умрёшь</b>.
+PillarScene_Intelligence_Low,INT,Ты далеко <b>не гений</b>.
+PillarScene_Wisdom_Low,WIS,Ты <b>окончательно заблудился</b>.
+PillarScene_Charisma_Low,CHA,Ты <b>совершенно один</b>.
+PillarScene_Strength_High,STR,<b>Он</b> здесь.
+PillarScene_Dexterity_High,DEX,Чёртово место...
+PillarScene_Constitution_High,CON,Ты жив.
+PillarScene_Intelligence_High,INT,Как любопытно. Исследуй.
+PillarScene_Wisdom_High,WIS,Не всё ещё потеряно.
+PillarScene_Charisma_High,CHA,"Быть может, отсюда всё-таки есть выход."
+PillarScene_Dexterity0_0,DEX,Погоди...
+PillarScene_Dexterity0_1,DEX,Что здесь вообще происходит?
+PillarScene_Dexterity6_0,DEX,О нет.
+PillarScene_Dexterity6_1,DEX,Нет-нет-нет. Это плохо.
+PillarScene_Dexterity6_2,DEX,Ты СОВСЕМ это не продумал. Вообще никак.
+PillarScene_Dexterity10_0,DEX,Чёрт.
+PillarScene_Dexterity10_1,DEX,"Чёрт, чёрт, чёрт."
+PillarScene_Dexterity10_2,DEX,Это была ужасная идея.
+PillarScene_Dexterity16_0,DEX,Ладно. Небольшой просчёт.
+PillarScene_Dexterity16_1,DEX,Но ничего страшного. Справишься.
+PillarScene_Dexterity16_2,DEX,Время импровизировать. <i>Быстро</i>.
+PillarScene_Charisma0_0,CHA,"Может, попробовать покричать?"
+PillarScene_Charisma0_1,CHA,"Здесь ведь нет никаких... <i>чудовищ</i>, правда?"
+PillarScene_Charisma6_0,CHA,Только ты и пустота. На этот раз не выкрутишься.
+PillarScene_Charisma6_1,CHA,Это <i>паршиво</i>.
+PillarScene_Charisma10_0,CHA,"Да, ситуация и правда не ахти."
+PillarScene_Charisma10_1,CHA,"Но вдруг... с тем, что там снаружи, можно договориться?"
+PillarScene_Charisma16_0,CHA,"Сосредоточься. Что бы там ни было, с ним можно договориться."
+PillarScene_Charisma16_1,CHA,Каждому чего-то хочется. Всегда есть верный ход.
+PillarScene_Constitution0_0,CON,ПАНИКА. УЖАС. СМЕРТЬ.
+PillarScene_Constitution0_1,CON,Тело вопит. Всё вокруг вопит.
+PillarScene_Constitution6_0,CON,СТРАХ. ТЕЛО ТРЯСЁТСЯ.
+PillarScene_Constitution6_1,CON,Идти некуда. Здесь НИЧЕГО нет.
+PillarScene_Constitution10_0,CON,СТРАХ. Глубокий. Выворачивающий душу.
+PillarScene_Constitution10_1,CON,Желудок скручивает первобытный ужас.
+PillarScene_Constitution16_0,CON,СТРАХ. И всё же... ты ДЕРЖИШЬСЯ.
+PillarScene_Constitution16_1,CON,Тело выдержит. Оно всегда выдерживает.
+PillarScene_Wisdom0_0,WIS,Странное место. Сбивает с толку...
+PillarScene_Wisdom0_1,WIS,Голова кружится. Неужели ты ходишь кругами?
+PillarScene_Wisdom6_0,WIS,Чувства не улавливают ничего.
+PillarScene_Wisdom6_1,WIS,Голова путается. Разум никак не ухватит суть.
+PillarScene_Wisdom10_0,WIS,Взгляд в Потусторонье.
+PillarScene_Wisdom10_1,WIS,Оно погружает твой разум... во тьму.
+PillarScene_Wisdom10_2,WIS,Если не считать тонкого лучика света над эзотерической гладью.
+PillarScene_Wisdom16_0,WIS,Потусторонье вглядывается в тебя в ответ.
+PillarScene_Wisdom16_1,WIS,Ты чувствуешь всё — и ничего.
+PillarScene_Wisdom16_2,WIS,Тонкий лучик света над эзотерической гладью. Следуй за ним.
+PillarScene_Intelligence0_0,INT,Хм...
+PillarScene_Intelligence0_1,INT,<wiggle>Хмм...</wiggle>
+PillarScene_Intelligence6_0,INT,Всё это наверняка иллюзия.
+PillarScene_Intelligence6_1,INT,Пространство между мирами не может быть... просто ничем. Это было бы нелепо.
+PillarScene_Intelligence10_0,INT,Просчитай. Обработай. Найди закономерность.
+PillarScene_Intelligence10_1,INT,"Ты знаешь, Потусторонье неподвластно обычной логике. Это <i>Purus Esotericus</i>."
+PillarScene_Intelligence10_2,INT,Лишь ты один способен покорить его.
+PillarScene_Intelligence16_0,INT,Завораживающе. Ужасающе. Беспрецедентно.
+PillarScene_Intelligence16_1,INT,Сюда тебя привёл твой гений. В обитель <i>Purus Esotericus</i>.
+PillarScene_Intelligence16_2,INT,Лишь ты один покоришь его.
+PillarScene_Strength0_0,STR,Тело подводит тебя.
+PillarScene_Strength0_1,STR,Просто... сдайся. Тебе и не суждено было зайти так далеко.
+PillarScene_Strength0_2,STR,Ты не достоин зваться мужчиной.
+PillarScene_Strength6_0,STR,Это конец.
+PillarScene_Strength6_1,STR,Ты недостаточно силён для этого.
+PillarScene_Strength10_0,STR,Сейчас не время для раздумий.
+PillarScene_Strength10_1,STR,Сейчас время ДЕЙСТВОВАТЬ.
+PillarScene_Strength16_0,STR,ЗАКАЛИ ВОЛЮ. Вот твоё испытание.
+PillarScene_Strength16_1,STR,Герои не дрогнут. ЖМИ ВПЕРЁД.
+PillarScene_BigMessage_0,OBJ,"Ослеплённые странным светом сверху, твои глаза постепенно привыкают."
+PillarScene_BigMessage_1,OBJ,Ты всматриваешься вперёд.
+PillarScene_BigMessage_2,OBJ,Во тьме ты видишь Столп Света.
+PillarScene_BigMessage_3,OBJ,Что-то манит тебя вперёд.
+EndScene_0,,Это <shake>сложно</shake>...!
+EndScene_1,,"Уверен, я принял верное решение..."
+EndScene_2,,"Интересно, куда подевался Снелл...?"
+EndScene_3,,"Ладно. Пора, ведь так?"
+FinalMessage_0,OBJ,На этом мы заканчиваем сегодняшнюю сессию.
+FinalMessage_1,OBJ,Было честью вести для тебя это приключение. Наблюдать за твоим жрецом было <i>невероятно</i> любопытно.
+FinalMessage_AvikRich,OBJ,"(Я до сих пор в шоке, что ты отдал Колоду многих вещей тому дварфу, святое дерьмо.)"
+FinalMessage_LEVEL,OBJ,"(Меня до сих пор поражает, что ты дошёл до конца на 1-м уровне. Это что, личный челлендж такой?)"
+FinalMessage_TeaShop,OBJ,"(Я до сих пор не верю, что ты ни разу не зашёл в чайную лавку. Ни РАЗУ.)"
+FinalMessage_EverGlad,OBJ,"(Я до сих пор в шоке, что ты подписал контракт Вечно-Рада. Это неслабо поменяет мои планы.)"
+FinalMessage_CLERIC,OBJ,"(Или мне стоит сказать — <i>ТОТ САМЫЙ</i> Жрец, верно?)"
+FinalMessage_WIZARD,OBJ,"(Или мне стоит сказать — твой <i>волшебник</i>, верно?)"
+FinalMessage_ROGUE,OBJ,"(Или мне стоит сказать — твой <i>плут-засранец</i>, верно?)"
+FinalMessage_BARB,OBJ,"(Или мне стоит сказать — твой сыроед-<i>ВАРВАР</i>, верно?)"
+FinalMessage_BARD,OBJ,"(Или мне стоит сказать — твой будущий легендарный <i>ТАНЦУЮЩИЙ БАРД</i>, верно?)"
+FinalMessage_DRUID,OBJ,"(Или мне стоит сказать — твой дружелюбный местный <i>ДРУИД</i>, верно?)"
+FinalMessage_Compliment,OBJ,(Это комплимент.)
+FinalMessage_Date_Three_0,OBJ,Каким-то чудом за это приключение ты умудрился договориться сразу о ТРЁХ свиданиях. Выйдет ли из них хоть что-то путное — ещё предстоит узнать.
+FinalMessage_Date_Three_1,OBJ,"Чувствую, ты как минимум произведёшь незабываемое впечатление. Точнее, сразу три. <i>Твою ж мать</i>."
+FinalMessage_Date_Ettir_0,OBJ,Каким-то чудом ты действительно сумел выбить свидание у Эттир. У <i>настоящего</i> ангела.
+FinalMessage_Date_Ettir_1,OBJ,"Уверен, она удивлена не меньше моего. Но ты прошёл весь путь и сумел показаться любопытным — пусть и самую малость — этому древнему метафизическому существу."
+FinalMessage_Date_Ettir_2,OBJ,Гордись этим. И самую малость бойся.
+FinalMessage_Date_Moongore_0,OBJ,"Каким-то чудом ты договорился о настоящем, ну вроде как, свидании с <i>Лунной Кровью</i>. Очень полезный для здоровья выбор."
+FinalMessage_Date_Moongore_1,OBJ,"Есть предчувствие, что в конце ты окажешься в гипсе с головы до пят."
+FinalMessage_Date_Moongore_2,OBJ,(Не в том смысле.)
+FinalMessage_Date_Viira_0,OBJ,Каким-то чудом ты умудрился выбить настоящее свидание с видной орчанкой Виирой.
+FinalMessage_Date_Viira_1,OBJ,"Чувствую, ты как минимум произведёшь незабываемое впечатление."
+FinalMessage_Date_Viira_2,OBJ,(Помни: она просто тебя использует — и это нормально.)
+FinalMessage_Isk_0,OBJ,"О, и не забывай про своего нового приятеля Иска!"
+FinalMessage_Isk_1,OBJ,"Ему придётся искать <i>ужасающе</i> могущественную магию, чтобы вернуть дорогую жену. Как думаешь, справится? Может, придётся ему подсобить..."
+FinalMessage_Meek_0,OBJ,"Что касается Мика, у тебя теперь явно есть фамильяр на всю жизнь."
+FinalMessage_Meek_1,OBJ,"Только будь начеку. Его прежний хозяин точно всё ещё где-то рядом — быть может, однажды вы даже поболтаете."
+FinalMessage_Meek_Ant,OBJ,"Ах да — у тебя ещё и Черепной муравей в кармане. Мужик, ты прямо коллекционируешь этих «друзей», да?"
+FinalMessage_Ant_Individual_0,OBJ,"Помни, что при тебе всё ещё Черепной муравей. Может, он так и будет теперь с тобой жить. Наверное, да."
+FinalMessage_Ant_Individual_1,OBJ,Твоя мама с ума сойдёт.
+FinalMessage_Ant_Hive_0,OBJ,"О, и того Черепного муравья ты, скорее всего, больше не увидишь — того, что ты оставил там внизу."
+FinalMessage_Ant_Hive_1,OBJ,"Если только не захочешь. В смысле, мы можем это устроить. Может быть."
+FinalMessage_Mines,OBJ,"А ещё остаются вопросы о тех «Затерянных копях», что искал Акзель. Звучит как подземелье для более высокого уровня."
+FinalMessage_Mines_Key,OBJ,"Может, тот странный «Ключ в Никуда» как-то с ними связан! Что ж, поживём — увидим."
+FinalMessage_Mines_NoKey,OBJ,"Подозреваю, это станет отличной целью для следующего приключения. Кто ж откажется от славной охоты за сокровищами?"
+FinalMessage_Deal_0,OBJ,"Кстати, Модисса и Ролло вышли забавной парочкой, а?"
+FinalMessage_Deal_1,OBJ,"Сдаётся мне, эта путаница ещё аукнется в будущем. Союз азгалистов и националистов? Это никак не может продлиться долго. Или может?"
+FinalMessage_GoldenHorde,OBJ,"Что бы ни случилось, Золотая Орда продолжит пристально — и ослепительно — наблюдать за вашим городом."
+FinalMessage_GoldenHorde_A,OBJ,"К счастью для тебя, лично тобой этот взор особо не заинтересуется. Хотя, может, это и к худшему. Будет любопытно посмотреть."
+FinalMessage_GoldenHorde_B,OBJ,"И этот взор вполне может остановиться на <i>тебе</i> — из-за того, как ты повёл себя на той встрече. Будет любопытно посмотреть."
+FinalMessage_Visken_0,OBJ,Что до Вискена — твоё маленькое приключение для него сущая мелочь. Очевидно.
+FinalMessage_Visken_1,OBJ,Но я почти уверен: после вашей полуночной встречи ваши пути с ним и его подручными так или иначе ещё пересекутся.
+FinalMessage_Visken_Oath,OBJ,Тем более ты принёс ту клятву. Удачи с этим.
+FinalMessage_Iomestra_0,OBJ,"Ну и... ещё есть <i>Иоместра</i>. Ты ведь правда с ней не сталкивался, да?"
+FinalMessage_Iomestra_1,OBJ,"А может, и сталкивался. Наверняка не скажешь. Есть что-то странное в Йоре и его Струнах. Ты ловко на них играешь, но, распутывая эти перекрученные нити, задай себе один короткий вопрос:"
+FinalMessage_Iomestra_2,OBJ,<b>ЧТО ТАКОЕ ПЯТЬДЕСЯТ НА ПЯТЬДЕСЯТ?</b>
+FinalMessage_Crowns_0,OBJ,"Конечно, твой жрец ещё и набит богатствами из Колоды многих вещей."
+FinalMessage_Crowns_Pretend,OBJ,"(Не переживай, мы просто притворимся, будто именно так ты и добыл эти деньги.)"
+FinalMessage_Crowns_1,OBJ,"Не хочу слишком портить веселье, но... ему <i>придётся</i> заплатить с этого налоги. К тому же он получил это при исполнении служебного поручения."
+FinalMessage_Crowns_2,OBJ,Рассчитывай оставить меньше половины. Извини. Таковы правила. Не я их писал.
+FinalMessage_Crowns_3,OBJ,"Ладно, формально писал я. Но поверь, я позабочусь, чтобы твой жрец сохранил <i>солидный куш</i>."
+FinalMessage_Crowns_LandRights,OBJ,"И ты ещё прикупил права на землю подземелий... так что уверен, рано или поздно и с этого заработаешь. Наверное. Да?"
+FinalMessage_Fool_0,OBJ,Ещё кое-что — постоянная помеха от карты ДУРАК останется с тобой.
+FinalMessage_Fool_1,OBJ,Извини. Таковы правила. Не я их писал.
+FinalMessage_Fool_2,OBJ,"Ладно, формально я. Но считай это весёлым испытанием. Хардмодом!"
+FinalMessage_Fool_Sword_0,OBJ,"И что ещё важнее: за спиной ты носишь <i>Меч Тола</i>. Подумай, что выгравировано на рукояти."
+FinalMessage_Fool_Sword_1,OBJ,"Благодаря этой помехе ты умудрился открыть ту самую зацепку намного, <i>намного</i> раньше, чем должен был. Уровней на десять раньше! Так что можешь собой гордиться."
+FinalMessage_ROGUECard_0,OBJ,"И ещё — ты ведь вытянул карту ПЛУТ из Колоды многих вещей, да?"
+FinalMessage_ROGUECard_1,OBJ,"Да, это тебе ещё аукнется. Скажем так: где-то в Норвике один очень злой старик прямо сейчас — тайно — строит планы твоей гибели."
+FinalMessage_ROGUECard_2,OBJ,Но это будет просто весёлое испытание. Хардмод!
+FinalMessage_Darrow_0,OBJ,"Впрочем, больше всего меня интригуют твои дела с Дэрроу. И то, что он выложил тебе всё про Пророчество Кровавого Языка."
+FinalMessage_Darrow_1,OBJ,Это почти наверняка ещё отзовётся твоему жрецу в будущем. Кстати говоря...
+FinalMessage_Urth,OBJ,"Впрочем, больше всего меня интригует твоя встреча с Уртом."
+FinalMessage_Urth_Snell_0,OBJ,Для Снелла это была встреча с ужасами прошлого.
+FinalMessage_Urth_Ettir,OBJ,"Для Эттир — напоминание: чем дольше она стоит на месте, тем быстрее вращается мир вокруг."
+FinalMessage_Urth_Snell_1,OBJ,А для Жреца это точно оставило неизгладимый след.
+FinalMessage_Urth_Snell_2,OBJ,"След, что определит его будущее. И грядущую Эру."
+FinalMessage_Urth_Snell_3,OBJ,Кстати говоря...
+FinalMessage_Urth_Alone_0,OBJ,Ты встретил своего бога — один в пустоте.
+FinalMessage_Urth_Alone_1,OBJ,Всего лишь человек. Или призрак прошлого — его последние слова были посланием для <i>тебя</i>.
+FinalMessage_Urth_Alone_2,OBJ,"Любопытно, как это изменит будущее Жреца. И грядущую Эру."
+FinalMessage_Urth_Alone_3,OBJ,Кстати говоря...
+FinalMessage_2,OBJ,"Теперь, когда выборы позади, кампании явно нужен таймскип. Пару месяцев? <i>Лет</i>?"
+FinalMessage_3,OBJ,Норвик вступает в смутные времена. {0}
+FinalMessage_3_NATIONALIST,OBJ,Но твой верный Партии жрец наверняка найдёт достойное место среди своих.
+FinalMessage_3_FREESTRIDER,OBJ,Но твой жрец из вольных странников наверняка преуспеет в этом новом мире. Или хотя бы найдёт работу.
+FinalMessage_3_AZGALIST,OBJ,Но твой жрец-азгалист наверняка найдёт смысл в общем деле.
+FinalMessage_3_ARCANIST,OBJ,Но твой жрец наверняка возвысится над всем этим как <i>Бог-Волшебник-Король</i>.
+FinalMessage_3_APOLITICAL,OBJ,Но твой восхитительно аполитичный жрец наверняка почувствует себя в этом хаосе как дома.
+FinalMessage_3_AGRARIAN,OBJ,"Но твой бедный, бедный яблочный аграрий наверняка обретёт покой среди Холмов."
+FinalMessage_4,OBJ,"Не терпится увидеть, что ты выкинешь дальше.
+<i>-Кристоффер Бодегорд</i>"
+Cant_Reach,,Отсюда не дотянуться.
+QuickResponse_Empty,,"Хм. Нечего сказать, да?"
+Success_Uppercase,,УСПЕХ
+Resisted_Uppercase,,СОПРОТИВЛЕНИЕ
+Resistance_Magic,,Сопротивление магии
+Resistance_Legendary,,Легендарное сопротивление
+Counterspell,,Контрзаклинание
+Spell_Failed,,Заклинание провалено
+Spell_Succeeded,,Заклинание сработало
+Spell_Timer_Expire,,Эффект «{0}» истёк.
+Arcanist_Roll,,"[Арканист] Выпало {0} (1d100), ячейка заклинаний восстановлена."
+Lichdom_NoDamage,,[Почти лич] Вы не получаете урона.
+Lichdom_BigHeal,,[Почти лич] Лечение: {0}. Снят 1 уровень истощения.
+Lichdom_SmallHeal,,[Почти лич] Лечение всего {0}. Истощение не снято.
+Patron_KeepAlive,,[Внимающий покровитель] Зловещее присутствие сохраняет вам жизнь.
+Periapt_KeepAlive,,"[Амулет здоровья] Как только вы теряете сознание, вы мгновенно приходите в себя."
+BlockMessage_RingOfProtection,,Кольцо защиты блокирует 1 урона!
+BlockMessage_Azgalist,,[Азгалист] Заблокирован 1 урон.
+BlockMessage_ShieldOfFaith,,Щит веры блокирует 1 урона.
+BlockMessage_Barkskin,,Дубовая кора поглощает {0} урона.
+BlockMessage_EsotericRage,,Эзотерическая ярость поглощает {0} урона.
+BlockMessage_Belly,,[Тёмное нутро души] Поглощено {0} урона.
+BlockMessage_Fragile,,[Хрупкое бессмертие] Вы выжили.
+DeathRoll_Man,,[Хороший человек] Восстановлено {0} хитов.
+DeathRoll_Exhaust_Increase,,Истощение усилилось...
+DeathRoll_Exhaust_Decrease,,Истощения удалось избежать...!
+Snell_SpinCheck,,Почему ты такой?
+ExamineItem_Spell,,Я уже запомнил это заклинание.
+ExamineItem_Food_NoHeal,,Незачем это делать.
+ExamineItem_Food_Heal,,Восстановлено {0}!
+ExamineItem_Food_Heal_Mill,,[Хранитель тысячелетий] Восстановлено {0}!
+ExamineItem_Food_Sick,,Что-то мне нехорошо...
+ExamineItem_Food_Full,,Больше не лезет — объелся.
+ExamineItem_Food_Keep,,Надо оставить при себе хотя бы <i>одну</i>.
+ExamineItem_Food_AbilityScore,,{1} увеличена на {0}
+ExamineItem_First_Full,,Ячейки 1-го круга ещё полны.
+ExamineItem_First_Refill,,<b>*Кхе-кхе*</b>
+ExamineItem_Second_Full,,С ячейками 2-го круга всё в порядке.
+ExamineItem_Second_Missing,,Ячеек 2-го круга не осталось.
+ExamineItem_Second_Refill,,<b>Прошло гладко.</b>
+ExamineItem_Third_Full,,Третий круг? Всё на месте.
+ExamineItem_Third_Missing,,Третий круг? Пока нет.
+ExamineItem_Third_Refill,,<b>Пластырь наклеен. На ощупь <i>эзотерично</i>.</b>
+Pickpocket_Item,,Украсть предмет
+Pickpocket_Success,,Кража удалась
+Pickpocket_Failure,,Кража провалена
+Pickpocket_NotAllowed_0,,Я не могу этого сделать.
+Pickpocket_NotAllowed_1,,Ни за что не стану красть это сейчас.
+Pickpocket_NotAllowed_2,,Сегодня до этого руки не дотянутся.
+Pickpocket_NotAllowed_3,,Надо сперва немного выждать.
+Pickpocket_NotAllowed_4,,На воровство есть перезарядка? Чёрт.
+Pickpocket_NotAllowed_5,,Мне нужна чёртова передышка.
+MageHand_NotAllowed,,Волшебной рукой не сдвинуть!
+AddItem_Spell_Toss,,Это заклинание я уже запомнил. (Вы бросаете свиток через плечо.)
+AddItem_Spell_Memorized,,Запомнено: {0}.
+AddItem_ExtraCrown,,[Деньги решают] Найдена лишняя крона!
+AddItem_ExtraCrowns,,[Деньги решают] Найдено лишних крон: {0}!
+AddItem_ExtraItem,,[Аграрий] Найден ещё один!
+PayCrowns,,Уплачено {0} крон.
+PayCrowns_Free,,"Так сторговался, что досталось вообще бесплатно!"
+PayCrowns_Haggled,,Сторговал крону! Уплачено всего {0}.
+PayCrowns_HaggledOne,,Сторговал {1} крон! Уплачено всего {0}!
+PayCrowns_HaggledProfit,,"Так жёстко торговался, что каким-то образом сам остался в плюсе. Получено {0} крон!"
+Feat_CantEquip_Cooldown,,Смогу взять это только завтра.
+Feat_CantEquip_ToManyFeats,,Выбрано слишком много черт.
+Exhaustion_WellRested_Gone,,Бодрость прошла.
+SheetRoll_Behold,,Осмотрено при СЛ {0}
+Sheet_BeholdBackground,,Ур. {0} «{1}»
+Democratic_Heal,,[Вестник демократии] Восстановлено {0} (1d4) хитов.
+DialogError,,ВНИМАНИЕ: ОШИБКА В «{0}»
+DialogWarning,,ВНИМАНИЕ: Отсутствует строка в диалоге «{0}»
+Saving_Autosaving,,Автосохранение...
+Saving_Quicksaving,,Быстрое сохранение...
+Saving_InDialog,,Нельзя сохраняться во время диалога
+Saving_NoQuickSave,,Сейчас нельзя сохранить игру
+Saving_Save,,- Сохранить -
+Saving_Overwrite,,- Перезаписать -
+Loading_InDialog,,Нельзя загружаться во время диалога
+Loading_NoQuickLoad,,Сейчас нельзя загрузиться
+Loading_NoSaveFile,,Нет доступного сохранения для загрузки
+Confirm_QuickLoad,,Загрузить быстрое сохранение?
+Confirm_QuitToMenu,,Выйти в главное меню?
+Confirm_Skip_Level,,Пропустить это повышение уровня? Вы всегда сможете открыть лист персонажа и завершить его позже.
+Confirm_Spend_HP,,<shake>Пожертвовать</shake> {0} хитами для разблокировки?
+Confirm_Spend_Shard,,Потратить 1 Осколок для разблокировки?
+Confirm_Skip_Credits,,Пропустить титры?
+Confirm_DeepStorage,,Вывернуть сумку наизнанку? Все вещи внутри переложатся в инвентарь.
+Confirm_Spell_Cast,,Сотворить «{0}» {1}
+Confirm_Spell_Replace,,Сейчас поддерживается концентрация на «{0}». Заменить на «{1}» {2}
+Confirm_Spell_Cost_Spellslot,,используя ячейку {0} круга?
+Confirm_Spell_Cost_Hp,,<shake>пожертвовав</shake> {0} хитами?
+Confirm_Spell_Cost_Storing,,используя заряды ({0}/{1}) Кольца хранения заклинаний?
+Confirm_Spell_Cost_Incense,,использовав <b>Благовония</b>?
+Confirm_Spell_Cost_Bondust,,использовав <b>Костяную пыль</b>?
+Confirm_Spell_Cost_Dreampatch,,использовав <b>Пластырь снов</b>?
+Confirm_Spell_Cost_Item,,использовав предмет?
+Confirm_Feat_Equip,,Добавить черту «{0}» в лист персонажа?
+Confirm_Feat_Unequip,,Убрать «{0}» из листа персонажа? Вернуть её можно будет лишь после отдыха.
+Confirm_ShortRest,,Потратить 1 кость хитов на часовой короткий отдых?
+Toggle_Running,,[Бег переключён]
+SpellSlot_Regain_Incense,,[Курильница] Восстановлена ячейка 1-го круга.
+Exhaustion_Endure,,[Азгальская стойкость] Снят 1 уровень истощения.
+Exhaustion_NoSleep,,Я так... устал. [КРИТИЧЕСКОЕ ИСТОЩЕНИЕ]
+NoSleep_Hour0_You,,Уже поздно. Надо ложиться спать.
+NoSleep_Hour1_Snell,Snell,"«Собираешься не спать всю ночь? Может, не стоит, Жрец»."
+NoSleep_Hour2_Snell,Snell,"«Я только за то, чтобы доделать работу, но отдых тоже важен, смекаешь?»"
+NoSleep_Hour3_Snell,Snell,«Решил бодрствовать до утра? ...Ладно. Погнали».
+NoSleep_Hour4_Snell,Snell,«Мм? Чего? ...Не сплю я».
+NoSleep_Hour5_Snell,Snell,"«Если вернёмся прямо сейчас, ещё успеем в кровать до рассвета»."
+NoSleep_Hour7_Snell,Snell,«Десять лет назад я бы такие ночи без проблем тянул. А сейчас чувствую себя как помёт совомедведя».
+Item_NoWear_Spellbook,,Туда книги не надеть.
+Item_NoWear_Head,,Нет. Это явно на голову.
+Item_NoWear_Weapon,,Оружие туда не надеть.
+Item_NoWear_Misc,,"Сказал бы, это аксессуар."
+Item_NoWear_KeyItem_0,,"Я бы, пожалуй, мог это надеть..."
+Item_NoWear_KeyItem_1,,Такое я на себя не надеваю.
+Item_NoWear_Incense,,У этого... другое применение.
+Item_NoWear_Shard,,С этим надо быть осторожнее.
+Item_NoWear_Potion,,"Это можно выпить, а не надеть."
+Item_NoWear_Scroll,,Не совсем.
+Item_NoPickup_Helm,,<b>Нет. Не сниму.</b>
+Item_DeepStorage_One,,На дне сумки нашёлся один предмет!
+Item_DeepStorage_Many,,На дне сумки нашлись предметы ({0})!
+Companion_Pickup_Snell_0,Snell,"«<i>Утречка</i>, Жрец»."
+Companion_Pickup_Snell_1,Snell,«Готов выдвигаться? Отлично».
+Companion_Pickup_Snell_2,Snell,"«Эй, Жрец. Да, пошли»."
+Companion_Pickup_Ettir_0,Ettir,«Отправляемся».
+Companion_Pickup_Ettir_1,Ettir,«Я готова».
+Companion_Pickup_Ettir_2,Ettir,«Я окажу содействие».
+Boon_Strength,STR,Ты чувствуешь себя <shake>сильнее</shake>...!
+Boon_Dexterity,DEX,Ого...! Ты чувствуешь <shake>божественную</shake> прыть...!
+Boon_Consitution,CON,Божественно. Вечно. <shake>НЕСОКРУШИМО</shake>.
+Boon_Intelligence,INT,"<shake>Необъятный простор</shake> сведений, ниспосланный божественной силой."
+Boon_Wisdom,WIS,Твой бог рядом. Он <shake>любит</shake> тебя.
+Boon_Charisma,CHA,Давно пора! Наконец-то хоть капля <shake>святого</shake> внимания.
+Spellbook_NoSpells,,Нет подготовленных заклинаний.
+Spellbook_NoSpells_Spam_0,,Тебе нужна молитва. Отчаянно. Прямо сейчас.
+Spellbook_NoSpells_Spam_1,,Угх. У меня голова разболелась. Прекрати.
+Spellbook_NoSpells_Spam_2,,"Ещё буквально пару раз — уверен, сработает."
+SpellBook_InvalidTarget,,Нет подходящей цели.
+SpellBook_Target,,- Сотворить «{0}» -
+SpellBook_Target_Title,,Цель для «{0}»
+SpellBook_Warning_Magic,,Внимание: Сопротивление магии
+SpellBook_Warning_Legendary,,Внимание: Легендарное сопротивление
+SpellBook_ItemCast,,Потрачено: {0}.
+SpellBook_Prepare,,- Подготовить -
+SpellBook_Unprepare,,- Убрать -
+SpellBook_Prepare_Amount,,Нужно подготовить: {0}
+SpellBook_PreparedSpells,,Подготовленные заклинания
+SpellBook_PreparedSpells_Info,,"Сколько заклинаний подготовлено сейчас. Подготавливать их можно у святилища в любое время.
+
+Лимит подготовки: 2 + уровень класса + модификатор Интеллекта."
+SpellBook_DifficultyClass,,Сложность заклинаний
+SpellBook_DifficultyClass_Info,,"СЛ, которую цель должна выбросить при спасброске от вашего заклинания.
+
+СЛ равна: 8 + модификатор Мудрости или Интеллекта (что выше) + бонус мастерства."
+SpellBook_CollectedSpells,,Собранные заклинания
+SpellBook_CollectedSpells_Info,,Число заклинаний в вашей книге. Новые открываются путём сбора и запоминания свитков.
+SpellTile_NoCast,,Незачем творить это заклинание.
+SpellTile_ShortRest,,Короткий отдых
+SpellTile_ShortRest_Info,,"Потратьте 1 час на передышку. Восстанавливает (1d8) хитов, снимает 1 уровень истощения и возвращает 1 ячейку заклинаний. После отдыха все проверки разблокируются."
+SpellTile_ShortRest_Desc,,"{0}/{1}
+Потратьте 1 час на передышку. Восстанавливает (1d8) хитов, снимает 1 уровень истощения и возвращает 1 ячейку заклинаний. После отдыха все проверки разблокируются."
+MiscTile_NoDice,,Кости хитов закончились.
+ShortRest_NeedLongRest,,"Нет. Нужен <i>продолжительный</i> отдых. (Слишком измотан, да и уже 5 утра.)"
+ShortRest_Lone,,[Одинокий жрец] Восстановлено {0} хитов.
+ShortRest_Exhaustion,,Истощение снижено на 1 уровень.
+ShortRest_Heal_Lone,,[Дружная компания] Выпало {0} и {1} (1d8 с преимуществом). Лечение по максимуму.
+ShortRest_Heal,,На кости хитов выпало {0} (1d8).
+ShortRest_Spellslots,,Пролистываю запомненные заклинания...
+ShortRest_Third,,Удалось восстановить ячейку 3-го круга!
+ShortRest_Second,,Удалось восстановить ячейку 2-го круга.
+ShortRest_First,,Удалось восстановить ячейку 1-го круга.
+ShortRest_Memorizer_Third,,[Мастер запоминания] Удалось восстановить ячейку 3-го круга!
+ShortRest_Memorizer_Second,,[Запоминание] Удалось восстановить ячейку 2-го круга.
+ShortRest_Memorizer_First,,[Запоминание] Удалось восстановить ячейку 1-го круга.
+ShortRest_Unlock_AbilityCheck,,[Все проверки характеристик разблокированы.]
+ShortRest_NoSnell,,Ладно. На сегодня хватит отдыхать.
+ShortRest_Snell_0,,Готов? Круто. Пошли.
+ShortRest_Snell_1,,Закончил отдыхать?
+ShortRest_Snell_2,,"«Хм? А, мы уже идём? Ладно»."
+ShortRest_Snell_3,,Приятно перевести дух. Но работа не ждёт.
+ShortRest_Snell_4,,"Ладно, готов двигаться."
+TriInteraction_Closer,,Надо подойти поближе.
+TriInteraction_OutOfReach_0,,Отсюда не дотянуться.
+TriInteraction_OutOfReach_1,,Слишком далеко.
+TriInteraction_OutOfReach_2,,Не достаю.
+Bark_DS_ArcaneRiddle,Olzis,"«<i>Ах, боже мой...</i>»"
+Bark_DS_PrimalRiddle,,<i>Не расти. Исчезни.</i>
+Bark_DS_DivineRiddle,,<shake>ОТКРОЙСЯ!</shake>
+Bark_OP_ArcaneSecret,,Ого. Это и правда сработало.
+Spell_GoodApple,,Создано чудо-яблок: {0}.
+Spell_GoodApple_Wisdom,,Создано чудо-яблок: {0} (5 + {1} МДР)
+Spell_Augury_0,,<i>Струна</i>. Куда же она меня приведёт?
+Spell_Augury_1,,Хмм.
+Spell_Augury_2,,Вот... я вижу. Она говорит...
+Spell_Augury_WEAL,,<wiggle>БЛАГО...!</wiggle>
+Spell_Augury_WEAL_Low,,Вот везуха.
+Spell_Augury_WEAL_Medium,,"Потрясающе. Посмотрим, что выйдет!"
+Spell_Augury_WEAL_High,,Фортуна на моей стороне. Как и всегда.
+Spell_Augury_WOE,,<shake>БЕДА...</shake>
+Spell_Augury_WOE_Low,,Проклятье.
+Spell_Augury_WOE_Medium,,Бляха. <i>Бляха</i>.
+Spell_Augury_WOE_High,,...Грядёт нечто очень скверное.
+Spell_AuraofVitality,,Выпало {0} ({1}d6)
+Spell_AuraofVitality_Cleric,,[Тот самый жрец] Выпало {0} ({1}d6) + {2}
+Spell_AuraofVitality_Tingle,,[Эзотерическое покалывание] Выпало {0} ({1}d6) + {2}
+Spell_AuraofVitality_Snell_0,,Охренеть. Вот <i>это</i> лечение...
+Spell_AuraofVitality_Snell_1,,<b>Погнали! Да!</b>
+Spell_AuraofVitality_Snell_2,,Ага. Вот теперь я чувствую себя отлично.
+Spell_AuraofVitality_Snell_3,,Вот это я понимаю!
+Spell_AuraofVitality_Enc,,Аура живучести: выпало {0} (2d6).
+Spell_AuraofVitality_Enc_Cleric,,[Тот самый жрец] Аура живучести: {0} (2d6) + {1}.
+Spell_AuraofVitality_Enc_Tingle,,[Эзотерическое покалывание] Аура живучести: {0} (4d6) + {1}.
+Spell_AuraofVitality_Enc_Snell_0,,"Так держать, Жрец!"
+Spell_AuraofVitality_Enc_Snell_1,,"Как раз то, что нужно."
+Spell_AuraofVitality_Enc_Snell_2,,Это поможет. Спасибо.
+Spell_AuraofVitality_Enc_Snell_3,,"Отлично, теперь сосредоточься на бою!"
+Spell_CureWounds,,Выпало {0} (1d8)
+Spell_CureWounds_wis,,Выпало {0} (1d8) + {1} (МДР)
+Spell_CureWounds_wis_Cleric,,[Тот самый жрец] Выпало {0} (1d8) + {1} (МДР) + {2}
+Spell_CureWounds_wis_Tingle,,[Эзотерическое покалывание] Выпало {0} (2d8) + {1} (МДР) + {2}
+Spell_CureWounds_str_Cleric,,[Тот самый жрец] Выпало {0} (1d8) + {1} (СИЛ) + {2}
+Spell_CureWounds_str_Tingle,,[Эзотерическое покалывание] Выпало {0} (2d8) + {1} (СИЛ) + {2}
+Spell_PrayerofHealing,,Выпало {0} (2d8)
+Spell_PrayerofHealing_wis,,Выпало {0} (2d8) + {1} (МДР)
+Spell_PrayerofHealing_wis_Cleric,,[Тот самый жрец] Выпало {0} (2d8) + {1} (МДР) + {2}
+Spell_PrayerofHealing_wis_Tingle,,[Эзотерическое покалывание] Выпало {0} (4d8) + {1} (МДР) + {2}
+Spell_PrayerofHealing_str_Cleric,,[Тот самый жрец] Выпало {0} (2d8) + {1} (СИЛ) + {2}
+Spell_PrayerofHealing_str_Tingle,,[Эзотерическое покалывание] Выпало {0} (4d8) + {1} (СИЛ) + {2}
+Spell_PrayerofHealing_Snell_0,Snell,«Спасибо».
+Spell_PrayerofHealing_Snell_1,Snell,«Класс. Хоть силы вернулись».
+Spell_PrayerofHealing_Snell_2,Snell,«Свеженький как огурчик».
+Spell_PrayerofHealing_Snell_3,Snell,"«Ценю, Жрец»."
+Spell_PrayerofHealing_Ettir_0,Ettir,"«Благодарю, Жрец»."
+Spell_PrayerofHealing_Ettir_1,Ettir,"«В этом не было нужды, но я признательна»."
+Spell_PrayerofHealing_Ettir_2,Ettir,«Твоё исцеление могущественно».
+Spell_PrayerofHealing_Ettir_3,Ettir,«Магия Урта пробуждает воспоминания».
+Spell_InflictWound_Hit,,ПОПАДАНИЕ
+Spell_InflictWound_Miss,,ПРОМАХ
+IdeaBox_Locked,,???
+IdeaBox_QuestTimes_0,,<i>безуспешно</i>
+IdeaBox_QuestTimes_1,,<i>один-единственный раз</i>
+IdeaBox_QuestTimes_2,,{0} раз(а)
+IdeaBox_UpdatedOn,,Обновлено: {0}
+IdeaBox_1stDay,,"1-й день, {0}"
+IdeaBox_2ndDay,,"2-й день, {0}"
+IdeaBox_3rdDay,,"3-й день, {0}"
+IdeaBox_DayBeforeElection,,"Канун выборов, {0}"
+IdeaBox_ElectionDay,,"День выборов, {0}"
+ItemType_Weapon,,Оружие
+ItemType_Head,,Голова
+ItemType_Spellbook,,Книга заклинаний
+ItemType_Scroll,,Свиток
+ItemType_Potion,,Зелье
+ItemType_Shard,,Осколок
+ItemType_Incense,,Благовония
+ItemType_Coin,,Монета
+ItemType_Misc,,Разное
+ItemType_KeyItem,,Ключевой предмет
+ItemType_AllItem,,Все предметы
+ItemType_StrMod,,Мод. СИЛ
+ItemType_DexMod,,Мод. ЛОВ
+ItemType_ConMod,,Мод. ТЕЛ
+ItemType_IntMod,,Мод. ИНТ
+ItemType_WisMod,,Мод. МДР
+ItemType_ChaMod,,Мод. ХАР
+ItemType_None,,Нет
+ItemTitle_Normal_Weapon,,Вооружение
+ItemTitle_SlightlyOff_Weapon,,Оружие
+ItemTitle_Stupid_Weapon,,Аружее
+ItemTitle_VeryStupid_Weapon,,Бей-колоти
+ItemTitle_Normal_Head,,Шлемы
+ItemTitle_SlightlyOff_Head,,Шлемцы
+ItemTitle_Stupid_Head,,Штука на башку
+ItemTitle_VeryStupid_Head,,Лицо
+ItemTitle_Normal_Spellbook,,Литература
+ItemTitle_SlightlyOff_Spellbook,,Тексты
+ItemTitle_Stupid_Spellbook,,Бумажки
+ItemTitle_VeryStupid_Spellbook,,Ниасилил
+ItemTitle_Normal_Scroll,,Свитки
+ItemTitle_SlightlyOff_Scroll,,Бумажные рулоны
+ItemTitle_Stupid_Scroll,,Кручёные штуки
+ItemTitle_VeryStupid_Scroll,,Волшебная салфетка
+ItemTitle_Normal_Potion,,Расходники
+ItemTitle_SlightlyOff_Potion,,Еда
+ItemTitle_Stupid_Potion,,Жратва
+ItemTitle_VeryStupid_Potion,,Вкусняшки
+ItemTitle_Normal_Shard,,Осколки
+ItemTitle_SlightlyOff_Shard,,Блестяшки
+ItemTitle_Stupid_Shard,,Блястючие камни
+ItemTitle_VeryStupid_Shard,,Зачем?
+ItemTitle_Normal_Incense,,Святыни
+ItemTitle_SlightlyOff_Incense,,Штуки жреца
+ItemTitle_Stupid_Incense,,Святое барахло
+ItemTitle_VeryStupid_Incense,,Вкусная штука
+ItemTitle_Normal_Coin,,Норвикские кроны
+ItemTitle_SlightlyOff_Coin,,Кроны
+ItemTitle_Stupid_Coin,,Монетки
+ItemTitle_VeryStupid_Coin,,Денюжки
+ItemTitle_Normal_Misc,,Безделушки
+ItemTitle_SlightlyOff_Misc,,Побрякушки
+ItemTitle_Stupid_Misc,,Надеваемое
+ItemTitle_VeryStupid_Misc,,Фигнюшки
+ItemTitle_Normal_KeyItem,,Ключевые предметы
+ItemTitle_SlightlyOff_KeyItem,,Ключевые вещи
+ItemTitle_Stupid_KeyItem,,Важности
+ItemTitle_VeryStupid_KeyItem,,Ключики?
+ItemTitle_Normal_AllItem,,Все предметы
+ItemTitle_SlightlyOff_AllItem,,Все вещи
+ItemTitle_Stupid_AllItem,,Ваще всё
+ItemTitle_VeryStupid_AllItem,,Всё тута
+ItemTitle_Normal_StrMod,,Сила
+ItemTitle_SlightlyOff_StrMod,,Сила
+ItemTitle_Stupid_StrMod,,Сильный
+ItemTitle_VeryStupid_StrMod,,Мощь
+ItemTitle_Normal_DexMod,,Ловкость
+ItemTitle_SlightlyOff_DexMod,,Ловкость
+ItemTitle_Stupid_DexMod,,Быстрый
+ItemTitle_VeryStupid_DexMod,,Ловкий?
+ItemTitle_Normal_ConMod,,Телосложение
+ItemTitle_SlightlyOff_ConMod,,Телосложение
+ItemTitle_Stupid_ConMod,,Крепкий
+ItemTitle_VeryStupid_ConMod,,Чую нутром
+ItemTitle_Normal_IntMod,,Интеллект
+ItemTitle_SlightlyOff_IntMod,,Интеллект
+ItemTitle_Stupid_IntMod,,Умный
+ItemTitle_VeryStupid_IntMod,,Большая башка
+ItemTitle_Normal_WisMod,,Мудрость
+ItemTitle_SlightlyOff_WisMod,,Мудрость
+ItemTitle_Stupid_WisMod,,Чувства
+ItemTitle_VeryStupid_WisMod,,Любовь
+ItemTitle_Normal_ChaMod,,Харизма
+ItemTitle_SlightlyOff_ChaMod,,Харизма
+ItemTitle_Stupid_ChaMod,,Обаяшка
+ItemTitle_VeryStupid_ChaMod,,Хочу любви
+SpecType_Class,,класс
+SpecType_PoliticalStance,,политическая позиция
+SpecName_Cleric,,Жрец
+SpecName_Rogue,,Плут
+SpecName_Wizard,,Волшебник
+SpecName_Druid,,Друид
+SpecName_Bard,,Бард
+SpecName_Barbarian,,Варвар
+SpecName_Nationalist,,Националист
+SpecName_Freestrider,,Вольный странник
+SpecName_Azgalist,,Азгалист
+SpecName_Arcanist,,Арканист
+SpecName_Apolitical,,Аполитичный
+SpecName_Agrarian,,Аграрий
+SpecName_Rogue_DickAss,,Засранец
+SpecName_Cleric_Article,,Тот самый
+SpecName_Barbarian_DeathDefying,,Бесстрашный
+SpecName_Bard_Philogynistic,,Дамский угодник
+SpecName_Druid_NatureLoving,,Природолюбивый
+SpecName_Indefinitive_Cleric,,<b>Жрец</b>
+SpecName_Indefinitive_Rogue,,<b>Плут</b>
+SpecName_Indefinitive_Wizard,,<b>Волшебник</b>
+SpecName_Indefinitive_Druid,,<b>Друид</b>
+SpecName_Indefinitive_Bard,,<b>Бард</b>
+SpecName_Indefinitive_Barbarian,,<b>Варвар</b>
+SpecName_Indefinitive_Nationalist,,<b>Националист</b>
+SpecName_Indefinitive_Freestrider,,<b>Вольный странник</b>
+SpecName_Indefinitive_Azgalist,,<b>Азгалист</b>
+SpecName_Indefinitive_Arcanist,,<b>Арканист</b>
+SpecName_Indefinitive_Apolitical,,<b>Аполитичный</b>
+SpecName_Indefinitive_Agrarian,,<b>Аграрий</b>
+Race_Human_Urthfolk,,"Человек, народ Урта"
+Race_Human_Reedsfolk,,"Человек, житель Ридс"
+Race_Human_Coastfolk,,"Человек, житель Побережья"
+Race_Human_Hordefolk,,"Человек, житель Орды"
+Race_Halfling_Fordfolk,,"Полурослик, фордец"
+Race_Halfling_Stormblood,,"Полурослик, грозокровый"
+Race_Elf_Illym,,Иллимский эльф
+Race_Elf_Ym,,Имский эльф
+Race_Elf_Pimea,,Эльф Пимея
+Race_Dwarf_Exile,,Изгнанный дварф
+Race_Under_Dwarf,,Подземный дварф
+Race_Empire_Dwarf,,Высший дварф
+Race_Gnome_Tealfolk,,"Гном, бирюзовый род"
+Race_Gnome_Glintfolk,,"Гном, искристый род"
+Race_Goblin_Forest,,Лесной гоблин
+Race_Goblin_Hill,,Холмовой гоблин
+Race_Goblin_Cave,,Пещерный гоблин
+Race_Bugbear,,Багбир
+Race_Ogre,,Огр
+Race_Troll,,Тролль
+Race_Birdfolk,,Птицелюд
+Race_Orc_Fellfolk,,Фелльский орк
+Race_Orc_Belifolk,,Белийский орк
+Race_Merfolk,,Тритон
+Race_Kobold,,Кобольд
+Race_Crocoliskfolk,,Кроколиск
+Race_Snailfolk,,Улитколюд
+Race_Undead,,Нежить
+Race_Devil,,Дьявол
+Race_Demon,,Демон
+Race_Celestial,,Небожитель
+Race_Aberration,,Аберрация
+Race_Beast,,Зверь
+Race_Monstrosity,,Чудовище
+Race_Plant,,Растение
+Race_Fey,,Фея
+Race_Elemental,,Элементаль
+Alignment_Lawful_Good,,"Законопослушный
+Добрый"
+Alignment_Neutral_Good,,"Нейтральный
+Добрый"
+Alignment_Chaotic_Good,,"Хаотичный
+Добрый"
+Alignment_Lawful_Neutral,,"Законопослушный
+Нейтральный"
+Alignment_True_Neutral,,"Истинно
+Нейтральный"
+Alignment_Chaotic_Neutral,,"Хаотичный
+Нейтральный"
+Alignment_Lawful_Evil,,"Законопослушный
+Злой"
+Alignment_Neutral_Evil,,"Нейтральный
+Злой"
+Alignment_Chaotic_Evil,,"Хаотичный
+Злой"
+GlossaryTags_City,,Город
+GlossaryTags_Skills,,Навыки
+GlossaryTags_Esoterics,,Эзотерика
+GlossaryTags_Folk,,Народы
+GlossaryTags_Geography,,География
+GlossaryTags_History,,История
+GlossaryTags_Language,,Языки
+GlossaryTags_Literature,,Литература
+GlossaryTags_Nature,,Природа
+GlossaryTags_Politics,,Политика
+GlossaryTags_Religion,,Религия
+GlossaryTags_Spells,,Заклинания
+GlossaryTags_Strength,,Сила
+GlossaryTags_Dexterity,,Ловкость
+GlossaryTags_Constitution,,Телосложение
+GlossaryTags_Intelligence,,Интеллект
+GlossaryTags_Wisdom,,Мудрость
+GlossaryTags_Charisma,,Харизма
+AbilityScoreReveal_0,DEX,"Хм? Постой, вода...?"
+AbilityScoreReveal_1,INT,Осколок Йора.
+AbilityScoreReveal_2,WIS,Эзотерический осколок во тьме.
+AbilityScoreReveal_3,STR,<i>Следы лап</i>...?
+AbilityScoreReveal_4,WIS,СТОЙ НЕ ДВИГАЯСЬ.
+AbilityScoreReveal_5,WIS,Запах мускуса — <i>сквозняк</i>.
+AbilityScoreReveal_6,DEX,Чёрт. Нелегко приходится авантюристам.
+AbilityScoreReveal_7,STR,Ты смог бы это поднять.
+AbilityScoreReveal_8,STR,Крыса! Хватай её!
+AbilityScoreReveal_9,STR,Под этими ТЯЖЁЛЫМИ камнями что-то припрятано.
+AbilityScoreReveal_10,INT,Этот волшебник — на его каменной поверхности есть кое-что любопытное.
+AbilityScoreReveal_11,WIS,Эта стена... это дверь.
+AbilityScoreReveal_12,DEX,Тут добыча!
+AbilityScoreReveal_13,DEX,Тут ещё добыча!
+AbilityScoreReveal_14,CON,"Железо — шатается. Поверни, потом потяни."
+AbilityScoreReveal_15,INT,Книга. Осмотри её.
+AbilityScoreReveal_16,CHA,"Похоже на камень, на который можно встать и привлечь внимание..."
+AbilityScoreReveal_17,CON,Что... ЭТО... такое?
+AbilityScoreReveal_18,STR,Ты можешь сдвинуть этот кирпич.
+DoorLocked_0_0,,Тут понадобится какой-то ключ.
+DoorLocked_0_1,,Заперто намертво.
+DoorLocked_0_2,,"Чтобы подняться сюда, нужен ключ. Может... ключ от склепа."
+DoorLocked_1_0,,Длинный коридор охраняют. Туда не пройти.
+DoorLocked_1_1,,Да. Сначала надо поговорить с гоблином на троне.
+DoorLocked_1_2,,Выпустите меня! Я хочу <shake>УЙТИ</shake>!
+DoorLocked_2_0,,Здесь двери за мощными решётками.
+DoorLocked_2_1,,Сначала стоит поговорить с той женщиной на троне.
+DoorLocked_2_2,,"Чувствую, кто-то сверлит меня взглядом."
+DoorLocked_3_0,,Ого. Забаррикадировали на совесть.
+DoorLocked_3_1,,Этим путём отсюда не выбраться.
+DoorLocked_3_2,,"Да ладно, у меня есть верёвка. Просто вылезу так."
+DoorLocked_4_0,,Обычная вроде квартира. Но...
+DoorLocked_4_1,,"Может, позже я смогу сюда попасть. Есть такое чувство."
+DoorLocked_4_2,,Выглядит как очень приличная квартира.
+DoorLocked_4_3,,"Странно. Откуда я знаю, что эта квартира особенная?"
+DoorLocked_5_0,,Снелл уже со мной.
+DoorLocked_5_1,,"Если захочу, чтобы Снелл шёл домой, придётся сказать ему об этом."
+DoorLocked_5_2,,Это квартира Снелла.
+DoorLocked_5_3,,На двери написано: «Снелл».
+DoorLocked_6_0,,"Должно быть, Снелл внутри."
+DoorLocked_6_1,,"Думаю, Снелл там спит."
+DoorLocked_6_2,,"Правда, не стоит его будить."
+DoorLocked_6_3,,"Жаль, что Снелл сейчас спит."
+DoorLocked_7_0,,Я здесь не живу.
+DoorLocked_7_1,,Просто случайная квартира.
+DoorLocked_7_2,,У меня нет причин интересоваться именно этой дверью.
+DoorLocked_8_0,,Не открывается до заката.
+DoorLocked_8_1,,Туда не пройти.
+DoorLocked_8_2,,Почему-то этот замок нельзя взломать. Очень эзотерично.
+DoorLocked_8_3,,"Придётся подождать, чтобы войти. До 18:00."
+DoorLocked_9_0,,Эта квартира — мне незачем туда заходить.
+DoorLocked_9_1,,Нет.
+DoorLocked_9_2,,Не стану я просто так ломиться в чужие двери. Это было бы безумием.
+DoorLocked_10_0,,На сегодня закрыто.
+DoorLocked_10_1,,"Может, есть другой вход?"
+DoorLocked_10_2,,"Да уж, нет. Заперто на засов."
+DoorLocked_10_3,,Должны быть и другие пути внутрь...
+DoorLocked_11_0,,На сегодня закрыто.
+DoorLocked_11_1,,"Да уж, нет. Заперто на засов."
+DoorLocked_11_2,,"Наверное, зайду завтра."
+DoorLocked_12_0,,Закрыто. Наглухо закрыто. Даже магией сюда не пролезть.
+DoorLocked_12_1,,Заперто намертво. Никак не войти.
+DoorLocked_13_0,,Закрыто. Наглухо заперто.
+DoorLocked_13_1,,"Похоже, на сегодня закрыто."
+DoorLocked_14_0,,Изнутри доносится храп.
+DoorLocked_14_1,,Никак сюда не попасть.
+DoorLocked_14_2,,Утром должно открыться.
+DoorLocked_15_0,,Внизу по лестнице — запертая на засов дверь.
+DoorLocked_15_1,,Без разрешения сюда не пройти.
+DoorLocked_15_2,,Никак. Пока этот путь перекрыт.
+DoorLocked_15_3,,"Кажется, это ведёт на склад..."
+DoorLocked_15_4,,Сюда не пройти.
+DoorLocked_16_0,,Дверь внутри заперта на засов.
+DoorLocked_16_1,,Хм. Дверь в этом туннеле не открывается.
+DoorLocked_16_2,,Чёрт. Здесь не пройти.
+DoorLocked_16_3,,С этой стороны не открыть. Придётся идти в обход.
+DoorLocked_17_0,,Тут всё ещё заколочено.
+DoorLocked_17_1,,С этой стороны эти доски не выбить.
+DoorLocked_17_2,,Ага. Эзотерически запечатанные доски.
+DoorLocked_17_3,,Придётся открывать снаружи.
+DoorLocked_17_4,,"А, так вот это обычный вход. Понятно."
+DoorLocked_18_0,,Сюда не пробиться. Там за ней ещё штук пять дверей.
+DoorLocked_18_1,,"Кажется, это ведёт в старый склеп."
+DoorLocked_18_2,,Тут точно нужен ключ. Без сомнений.
+DoorLocked_18_3,,Хм. Тут нужен какой-то «ключ от склепа».
+DoorLocked_18_4,,Даже «Открывание» не поможет. Слишком много запертых врат одно за другим.
+DoorLocked_19_0,,Не открывается до заката.
+DoorLocked_19_1,,Туда не пройти.
+DoorLocked_19_2,,Почему-то этот замок нельзя взломать. Очень эзотерично.
+DoorLocked_19_3,,"Придётся подождать, чтобы войти. До 18:00."
+DoorLocked_19_4,,«Впустите меня! Я жажду <shake>атмосферы таверны</shake>!»
+DoorLocked_19_5,,Терпение — добродетель вургенских монахов. <i>Не</i> народа Урта.
+DoorLocked_20_0,,Понадобится ключ.
+DoorLocked_20_1,,Это государственная собственность.
+DoorLocked_20_2,,Без ключа мне сюда не попасть.
+DoorLocked_20_3,,Сюда не войти.
+Boon_Name_0,,Бодрость: восстановить 1d4 хитов.
+Boon_Name_1,,Прилив сил: снять 1 уровень истощения.
+Boon_Name_2,,Свежее дыхание: вернуть 1 потраченную кость хитов.
+Boon_Name_3,,Магический дар: вернуть 1 ячейку 1-го круга.
+Boon_Name_4,,Мистический дар: вернуть 1 ячейку 2-го круга.
+Boon_Name_5,,Эзотерический дар: вернуть 1 ячейку 3-го круга.
+Boon_Name_6,,Удачная находка: найти мешочек с 2d6 крон.
+Boon_Name_7,,Удачная находка: найти мешочек с 6d6 крон.
+Boon_Name_8,,Прилив живучести: получить 3d4 хитов.
+Boon_Name_9,,Возрождение сил: снять 2 уровня истощения.
+Boon_Name_10,,Передышка: вернуть 2 потраченные кости хитов.
+Boon_Name_11,,Арканное обновление: вернуть 2 ячейки 1-го круга.
+Boon_Name_12,,Мистический подъём: вернуть 2 ячейки 2-го круга.
+Boon_Name_13,,Эзотерическое обновление: вернуть 2 ячейки 3-го круга.
+Boon_Name_14,,Счастливая находка: большой кошель с 12d6 крон.
+Boon_Name_15,,Счастливая находка: кошель с 20d6 крон.
+Boon_Name_16,,Невероятная находка: ОГРОМНЫЙ кошель с 24d6 крон.
+Boon_Name_17,,Длань божества: восстановить 6d4 хитов.
+Boon_Name_18,,"Готовность творить: вернуть по 1 ячейке 1-го, 2-го и 3-го круга."
+Boon_Name_19,,<b>Дар богов: +1 к характеристике на одну неделю.</b>
+Hover_1d4,,1d4
+Hover_1d12,,1d12
+Variable_Desc_Hardmode_0,,<i>Мастер тебя недолюбливает.</i>
+Variable_Desc_Hardmode_1,,<i>Ты явно играешь на высокой сложности.</i>
+Variable_Desc_Hardmode_2,,<i>Мастер-Хочет-Тебя-Убить.</i>
+Variable_Desc_Hardmode_3,,<i>Ты сам выбрал эту сложность.</i>
+Variable_Desc_Hardmode_4,,<i>Мастер — редкостный злодей.</i>
+Variable_Desc_Hardmode_5,,<i>Твой Мастер по-настоящему сопротивляется.</i>
+Variable_Desc_Plants,,Преимущество против растений
+Variable_Desc_Bureaucrats,,Преимущество против бюрократов
+Variable_Desc_Elementals,,Преимущество против элементалей
+Variable_Desc_ProtectionFromEvil,,"ЗАЩИТА ОТ ДОБРА, ЗЛА И ПРОЧЕГО"
+Variable_Desc_Meek_0,,Мик помогает!
+Variable_Desc_Meek_1,,Мик начеку!
+Variable_Desc_Meek_2,,Мик здесь!
+Variable_Desc_Meek_3,,Мик на твоей стороне!
+Variable_Desc_Meek_4,,Мик...!
+Variable_Desc_Meek_5,,Мик не даёт потерять бдительность
+Variable_Desc_DetectThoughts,,Ты <i>обнаружил</i> любопытные <i>мысли</i>...
+Variable_Desc_Dwarves,,Преимущество против дварфов
+Variable_Desc_Elves,,Преимущество против эльфов
+Variable_Desc_Aberrations,,Преимущество против аберраций
+Variable_Desc_Urthfolk,,Преимущество против народа Урта
+Variable_Desc_Evil,,Преимущество против злых
+Variable_Desc_Good,,Преимущество против добрых
+Variable_Desc_Chaotic,,Преимущество против хаотичных
+Variable_Desc_Lawful,,Преимущество против законопослушных
+Variable_Desc_Exhausted_0,,Ты измотан.
+Variable_Desc_Exhausted_1,,"Ты измотан, но ещё держишься."
+Variable_Desc_Rested,,Прошлой ночью ты спал больше 8 ЧАСОВ.
+Variable_Desc_Lie,,Прекрасная ложь.
+Variable_Desc_Fool,,ДУРАК.
+Variable_Desc_Jester,,ШУТ.
+Variable_Desc_Bless,,Под действием БЛАГОСЛОВЕНИЯ.
+Variable_Desc_Enhance,,Под действием УЛУЧШЕНИЯ ХАРАКТЕРИСТИКИ.
+Variable_Desc_CrusadersMantle,,Под действием МАНТИИ КРЕСТОНОСЦА.
+Variable_Desc_EsotericRage,,Под действием ЭЗОТЕРИЧЕСКОЙ ЯРОСТИ.
+Variable_Desc_DivineHex,,На цель наложен БОЖЕСТВЕННЫЙ СГЛАЗ.
+Variable_Desc_WhitemanesBless,,Под действием БЛАГОСЛОВЕНИЯ БЕЛОГРИВЫХ.
+Variable_Desc_Weal,,БЛАГО.
+Variable_Desc_Woe,,БЕДА.
+Difficulty_0_0,,Пустяк
+Difficulty_0_1,,Не должно быть проблемой
+Difficulty_0_2,,Без труда
+Difficulty_0_3,,Проще простого
+Difficulty_0_4,,А.Н.П. (Абсолютно Не Нужно Пытаться)
+Difficulty_0_5,,Пара пустяков
+Difficulty_1,,Легко
+Difficulty_6,,Умеренно
+Difficulty_11,,Сложно
+Difficulty_16,,Тяжело
+Difficulty_21,,Невозможно
+Difficulty_26,,Богоподобно
+Area_LL,,Нижнее логово
+Area_VL,,Логово Вискена
+Area_TS,,Толстад
+Area_TSS,,Южный Толстад
+Area_TSE,,Восточный Толстад
+Area_TSW,,Западный Толстад
+Area_TSN,,Северный Толстад
+Area_DN,,Гнездо Дэрроу
+Area_GT,,Сторожевая башня
+Area_RM,,Вальцовая мельница
+Area_TE,,Чайная лавка
+Area_ST,,Потайной туннель
+Area_TU,,Храм Урта
+Area_DS,,Пьяный сфинкс
+Area_GG,,Гоблинский сад
+Area_GW,,Склад гильдии
+Area_PC,,Столповый перекрёсток
+Area_SH,,Нора Симии
+Area_SP,,Хата Снелла
+Area_SO,,Кабинет Снурре
+Area_AR,,Аскан-Ридс
+Area_WL,,Вид на Водный переулок
+Area_CB,,Нижний город
+Area_CRYPT,,Первый склеп Урта
+Area_LIBRARY,,Живая библиотека
+Area_NORTH_CAVERNS,,Северные пещеры
+Area_ROOTS,,Корни
+Area_SOUTH_CAVERNS,,Южные пещеры
+Area_SEWERS,,Канализация
+Area_LP,,Обитель Лизы
+Area_OP,,Старая тюрьма
+Area_UP,,Тропа Подбережья
+Area_JC,,Перекрёсток Йора
+SubArea_CN,,Центр Норвика
+SubArea_CB,,Город под Городом
+SubArea_LT,,Нижний Толстад
+SubArea_UT,,Верхний Толстад
+SubArea_UR,,Хребет Верхней Впадины
+SubArea_DS_BeyondName,,Потусторонье
+SubArea_Journal_Crypts,,Склепы
+SubArea_Journal_Stairs,,Ступени
+SubArea_Journal_Doom,,Роковая палата
+SubArea_Journal_Niche,,Шипы?
+SubArea_Journal_Study,,Кабинет
+SubArea_Journal_LostApartment,,Потерянная квартира
+SubArea_Journal_Survey,,Обзорная
+SubArea_Journal_Shrine,,Святилище
+Notification_JournalUpdated,,Дневник обновлён
+ActiveSpellUI_Text,,Осталось минут: {0}.
+Time_Dusk,,Сумерки
+Time_Dawn,,Рассвет
+Time_Day,,дня {0}
+Time_Election,,Финал
+Time_Election_Day,,Дня выборов
+InfoList_Proficient,,<i>Владение</i>
+InfoList_Potion,,Выпитое зелье
+InfoList_FEAT_MILL,,[Хранитель тысячелетий]
+InfoList_AbilityScore,,Благословлён Уртом
+InfoList_Enhance,,УЛУЧШЕНИЕ ХАРАКТЕРИСТИКИ
+CalculateModifiers_Modified,,(Изменено)
+NewGame_RemainingPoints,,Характеристики — Осталось очков: {0}
+NewSpec_New,,"Теперь вы — <b>{0}</b>.
+Получено {1} XP за выбор ({2})."
+NewSpec_Replace,,"Вы больше не <i>«{3}»</i>...
+Теперь вы — <b>{0}</b>!
+Получено {1} XP за смену ({2})."
+NewSpec_FlipFlop_Warning,,"(Но серьёзно, пора выбрать ({0}) и держаться этого. В следующий раз за <i>виляние</i> опыта не дадут.)"
+NewSpec_FlipFlop_New,,"Теперь вы — <b>{0}</b>.
+Получено всего {1} XP, потому что вы слишком часто метались. Ну серьёзно, пора определиться ({2})."
+NewSpec_FlipFlop_Replace,,"Вы больше не <i>{0}</i>...
+Получено всего {1} XP, потому что вы слишком часто метались. Ну серьёзно, выберите уже ({2})."
+HighestSpec_XpGain_Initial,,Получено {0} XP (5 x {1}) за выбор ({2}) {1} раз(а).
+HighestSpec_XpGain,,Получено {0} XP (5 x {1}).
+HighestSpec_Class_Message_0,,"Несмотря ни на что, теперь вы — {0}."
+HighestSpec_Class_Message_0_Cleric,,Вы ещё немного склонились к роли <b>Жреца</b>.
+HighestSpec_Class_Message_3,,"Путь, где вы — {0}, становится всё привычнее."
+HighestSpec_Class_Message_4,,"Вас всё сильнее тянет стать тем, кто зовётся {0}."
+HighestSpec_Class_Message_5,,Теперь уже не отвертеться. Вы — {0}.
+HighestSpec_Class_Message_6,,Начало «<b>{0}</b>» пробуждается в вас с тихой уверенностью.
+HighestSpec_Class_Message_6_Apolitical,,<b>Аполитичность</b> пробуждается в вас с тихой уверенностью.
+HighestSpec_Class_Message_7,,Окружающие начинают замечать в вашей походке черты: <b>{0}</b>.
+HighestSpec_Class_Message_7_Apolitical,,Окружающие начинают замечать в вашей походке <b>Аполитичность</b>.
+HighestSpec_Class_Message_8,,Ваша приверженность стилю «<b>{0}</b>» уходит всё глубже.
+HighestSpec_Class_Message_9,,«<b>{0}</b>»? Скорее уж — <i>вы сами</i>.
+HighestSpec_Class_Message_10,,Вы несёте бремя и гордость истинного типа: <b>{0}</b>.
+HighestSpec_Class_Message_10_Apolitical,,Вы несёте бремя и гордость истинно <b>Аполитичного</b> человека.
+HighestSpec_Class_Message_11,,Мало кто усомнится в вашей преданности пути ({0}).
+HighestSpec_Class_Message_12,,Судьба ({0}) изменила ваш взгляд на весь мир.
+HighestSpec_Class_Message_13,,Вы говорите — и люди слышат: {0}.
+HighestSpec_Class_Message_14,,Природа ({0}) пронизывает ваши решения словно вторая натура.
+HighestSpec_Class_Message_15,,"Вы стали тем, к чему стремятся многие — убеждённым образцом: <b>{0}</b>."
+HighestSpec_Class_Message_16,,Ваше имя и «<b>{0}</b>» постепенно сливаются воедино.
+HighestSpec_Class_Message_17,,Легенды строятся на убеждениях вроде ваших. {0} выстоит.
+HighestSpec_Class_Message_18,,«<b>{0}</b>» — вот что высечено на самой вашей душе.
+HighestSpec_Class_Message_19,,"Вы стоите как эталон того, что значит быть: {0}."
+HighestSpec_Class_Message_20,,Доказывать больше нечего. Вы — <i>тот самый</i> <b>{0}</b>.
+HighestSpec_Political_Message_0,,"Вы стали тем, кто зовётся {0}."
+HighestSpec_Political_Message_3,,Вы всё больше превращаетесь в образ: {0}.
+HighestSpec_Political_Message_4,,Вы упорно называете себя так: {0}.
+HighestSpec_Political_Message_5,,Вы ловите себя на защите идеалов движения «<b>{0}</b>».
+HighestSpec_Political_Message_6,,Вы с лёгкостью излагаете тезисы позиции «{0}».
+HighestSpec_Political_Message_7,,Вы озвучиваете чаяния сторонников линии «{0}».
+HighestSpec_Political_Message_8,,Вы действуете строго по партийной линии: <b>{0}</b>.
+HighestSpec_Political_Message_8_Apolitical,,Вы действуете строго по <b>Аполитичной</b> философии.
+HighestSpec_Political_Message_9,,Соратники признали вас убеждённым поборником: <b>{0}</b>.
+HighestSpec_Political_Message_9_Apolitical,,Соратники признали вас по-настоящему <b>Аполитичным</b> человеком.
+HighestSpec_Political_Message_10,,В политике вы несёте вес преданного деятеля: <b>{0}</b>.
+HighestSpec_Political_Message_10_Apolitical,,В политике вы несёте вес убеждённо <b>Аполитичного</b> человека.
+HighestSpec_Political_Message_11,,Вы неустанно агитируете за повестку: <b>{0}</b>.
+HighestSpec_Political_Message_11_Apolitical,,Вы неустанно продвигаете <b>Аполитичную</b> повестку.
+HighestSpec_Political_Message_12,,Вы смотрите на любую общественную проблему сквозь призму: {0}.
+HighestSpec_Political_Message_13,,Вы берёте слово — и массы слышат ведущий голос: <b>{0}</b>.
+HighestSpec_Political_Message_14,,Вы пишете программы и принимаете решения как матёрый <b>{0}</b>.
+HighestSpec_Political_Message_15,,Вы стали видным знаменосцем мыслителей течения «<b>{0}</b>».
+HighestSpec_Political_Message_16,,Вы вдохновляете других вступать в движение «<b>{0}</b>».
+HighestSpec_Political_Message_16_Apolitical,,Вы вдохновляете других примкнуть к <b>Аполитичности</b>.
+HighestSpec_Political_Message_17,,Вы возглавляете борьбу за масштабные реформы в духе «<b>{0}</b>».
+HighestSpec_Political_Message_17_Apolitical,,Вы возглавляете борьбу за масштабные <b>{0}</b> нереформы.
+HighestSpec_Political_Message_18,,Вы посвящаете жизнь продвижению идеологии: <b>{0}</b>.
+HighestSpec_Political_Message_18_Apolitical,,Вы посвящаете жизнь откату любой политической идеологии. Ведь вы такой <b>{0}</b>.
+HighestSpec_Political_Message_19,,Вы — бесспорный чемпион лагеря «<b>{0}</b>».
+HighestSpec_Political_Message_19_Apolitical,,Вы — бесспорный чемпион всего чудесно <b>Аполитичного</b>.
+HighestSpec_Political_Message_20,,"Вы — высший авторитет в вопросе о том, что значит быть: {0}."
+SessionNotes_Message_0,,"Пора сыграть ещё одну сессию! Правда, если вы видите это сообщение, значит, я не смог подтянуть данные о прошлой сессии. Что-то пошло совсем не так: либо я где-то накосячил, либо вы ковырялись в файле сохранения. Если вы видите это и <i>не</i> трогали сохранения — смело дайте мне знать! <i>-Крис</i>"
+SessionNotes_Message_1,,"Ну и кампания выдалась. Вы спустились в Нижний город, нырнули в Потусторонье, а теперь впереди самое опасное и сложное задание из всех:
+
+Пришло время проголосовать на выборах. Удачи. Она вам понадобится."
+SessionNotes_Message_2,,"Вы стоите в тени человека без пути. Финальное столкновение. Последний рубеж. Конец кампании. Ну, или смотря что вы здесь выберете. В любом случае — удачи, и постарайтесь не умереть.
+
+Потому что, честно говоря, на этот раз я и правда пытаюсь вас прикончить."
+SessionNotes_Message_3,,"Время почти пришло. Мы близки к развязке. В прошлый раз вы нашли Мериадока, <i>главного свидетеля</i>, которого искали всю кампанию. Он рассказал о невидимом дымящемся человеке, который «вошёл внутрь Столпа». Как бы безумно это ни звучало, вы уверены: нужно идти следом.
+
+Вы должны найти способ попасть в Столп Йора."
+SessionNotes_Message_4,,В прошлый раз вы далеко не ушли. Это моя вина.
+SessionNotes_Message_4a,,"Надо было сказать яснее: Нижний город — <i>подземелье</i> — это скорее зона для <i>3+ уровня</i>.
+
+С другой стороны, если верите в свою удачу... можно попробовать снова?"
+SessionNotes_Message_4b,,"Готовы к новому заходу?
+
+Маленький совет: подготовьте заклинания у святилища, затем подлечитесь. И поешьте яблок. Это поможет пережить <i>мясорубку в морге</i>."
+SessionNotes_Message_5,,"Итак — в прошлый раз вы прошли всё вступление. Буквально день назад в городе взорвалась чайная лавка, и ваша работа — выяснить почему. По какой-то причине вы очнулись в подвале морга. Отличное начало."
+SessionNotes_Message_5a,,"Вы немного поболтали с Вискеном, бледнолицым местным гробовщиком."
+SessionNotes_Message_5b,,"Затем вы вышли осмотреть город. Толстад — место немаленькое, но даже на этом крошечном пятачке уже полно народу. Посмотреть было на что. Теперь всё ещё нужно разыскать вождя гоблинов..."
+SessionNotes_Message_5c,,"Ну и, конечно, вы заглянули вниз, в Нижний город — туда ещё придётся вернуться позже."
+SessionNotes_Message_5d,,"Но вы всё ещё в логове Вискена. В смысле — в доме лича. То есть — в местном морге. Так что, эм, выйдите на улицу!"
+SessionNotes_Message_6,,"Вы очнулись в морге. Накануне взорвалась местная чайная лавка, и вы должны выяснить причины. Вы уже осмотрели город и обзавелись язвительным напарником-гоблином. Отлично. Теперь главное: когда над городом садится солнце, вы <i>знаете</i> — Монетный лорд ждёт.
+
+Не буквально — он не из тех, кто вообще кого-то ждёт, — но встреча назначена. В любое время после полуночи. Только не заставляйте его ждать до рассвета..."
+SessionNotes_Message_6a,,"Впрочем, раз вы уже побывали внутри чайной лавки... ну, <i>особой</i> помощи от него можно не ждать."
+SessionNotes_Message_7,,"Вы прибыли на Толстад (очнувшись в морге), подобрали напарника-гоблина, а теперь... теперь пора заняться самой работой. <i>Взорвавшейся чайной лавкой</i>."
+SessionNotes_Message_7a,,"Для начала нужно попасть внутрь. Вход находится прямо в центре большой открытой площади. Если упрётесь в тупик, наверняка найдутся и другие способы проникнуть внутрь..."
+SessionNotes_Message_7b,,Вы уже побывали внутри и осмотрелись в поисках <i>улик</i>.
+SessionNotes_Message_7c,,Но кое-что всё ещё ускользает от вас.
+SessionNotes_Message_7d,,Стоит доложить о мёртвой эльфийке леди Шалфейный Лист. Если только вы не решили вообще пропустить это дело.
+SessionNotes_Message_7e,,"Помимо этого, нужно выследить владельца. Судя по слухам, он уже мог убраться из города. Но если повезёт, успеете перехватить его до следующего корабля на Водном переулке."
+SessionNotes_Message_7f,,"К тому же вы нашли владельца. Этот птицелюд пытался <i>отправить сам себя посылкой</i> через Побережье. К счастью, вы поймали его до того, как ящик унесли."
+SessionNotes_Message_7g,,Но пока ничего не дало решающих доказательств.
+SessionNotes_Message_7h,,"А ещё этот убийца в маске. Понятия НЕ ИМЕЕТЕ, кто на вас точит зуб."
+SessionNotes_Message_7i,,Всё это дело <i>попахивает</i>.
+SessionNotes_Message_7j,,И не забудьте: в чайной лавке ещё остался тяжёлый перевёрнутый стол. Берите Снелла — он поможет.
+SessionNotes_Message_8,,"Вы очнулись в морге. Завели напарника-гоблина. Казалось бы, простое дело — выяснить, почему взорвалась чайная лавка. И вот вы стоите здесь, а перед глазами стоит образ: <i>мёртвая эльфийка</i>. Даже <i>живого</i> эльфа увидеть — редкость."
+SessionNotes_Message_8a,,"А ещё тот странный убийца в маске. Понятия НЕ ИМЕЕТЕ, кто желает вам смерти. Но кто-то точно желает."
+SessionNotes_Message_8b,,"Помимо этого, нужно выследить владельца. Судя по слухам, он уже мог убраться из города. Но если повезёт, успеете перехватить его до следующего корабля на Водном переулке."
+SessionNotes_Message_8c,,"К тому же вы нашли владельца. Этот птицелюд пытался <i>отправить сам себя посылкой</i> через Побережье. К счастью, вы поймали его до того, как ящик унесли."
+SessionNotes_Message_8d,,"Судя по всему, искать осталось только в одном месте: в <i>Нижнем городе</i>. Ваш главный свидетель, этот <i>Фрэнк, сын Фрэнка</i>, похоже, направился именно туда. Пора спускаться следом, в глубины..."
+SessionNotes_Message_8e,,"И наконец вы спустились прямо в Нижний город. Эзотерические коридоры, полные ловушек. Секреты за каждым углом. Чудовища, <i>ползущие</i> из глубин.
+
+Вы просто чувствуете: кто-то или <i>что-то</i> пытается не дать вам докопаться до правды. Нужно искать дальше. Обыскать каждый угол. Поговорить со всеми. Разобраться в политической возне наверху и эзотерическом безумии внизу. Рано или поздно вы найдёте путь вперёд..."
+SessionNotes_Message_8f,,"И наконец вы спустились прямо в Нижний город. Эзотерические коридоры, полные ловушек. Секреты за каждым углом. Чудовища, <i>ползущие</i> из глубин.
+
+Кто-то или <i>что-то</i> пытается скрыть от вас правду. И вот вы нашли его: потайной ход, уходящий далеко-далеко в дикие земли Тропы Подбережья. Обыщите каждый угол. Поговорите со всеми. Разберитесь в политической возне наверху и эзотерическом безумии внизу. Рано или поздно путь откроется..."
+SessionNotes_Message_9,,"Жрец на задании. На эзотерическом задании — разгадать тайну Взорвавшейся чайной лавки. Это вы! Пора выдвигаться — исследовать улицы, туннели и башни этого города."
+PCBackground_PunchingBag_name,,Мальчик для битья
+PCBackground_PunchingBag_desc,OBJ,"Фермерский сынок, выросший в городе — конечно, ты стал изгоем. Понадобилось время, но ты всё-таки научился с этим жить."
+PCBackground_PunchingBag_date,,"1 Хронуса, 6 П.Э."
+PCBackground_Trollkiller_name,,Убийца троллей
+PCBackground_Trollkiller_desc,OBJ,"Ты не помнишь этого, но прекрасно знаешь, как погиб твой отец. Порой это подстёгивало тебя. Порой казалось планкой, до которой не допрыгнуть."
+PCBackground_Trollkiller_date,,"14 Фельтени, 7 П.Э."
+PCBackground_KioskKid_name,,Паренёк из киоска
+PCBackground_KioskKid_desc,OBJ,"Матери часто не было дома, и чтобы уберечь тебя от бед, она заставила устроиться на подработку после школы. Ты до сих пор ненавидишь запах газет."
+PCBackground_KioskKid_date,,"22 Горгони, 10 П.Э."
+PCBackground_LoreEnthusiast_name,,Любитель преданий
+PCBackground_LoreEnthusiast_desc,OBJ,"Бродя по городу в одиночестве, ты нередко оседал в Библиотеке Дэрроу. Странная история Владений Йора была твоим верным спутником."
+PCBackground_LoreEnthusiast_date,,11 П.Э.
+PCBackground_CrowdPleaser_name,,Угодник толпы
+PCBackground_CrowdPleaser_desc,OBJ,Неизбежно ты связался с дурной компанией. Быстро нахватался уличного жаргона и радикальных словечек — лишь бы завести настоящих друзей.
+PCBackground_CrowdPleaser_date,,"11 П.Э., 12 П.Э., 13 П.Э."
+PCBackground_LittleWeirdo_name,,Мелкий чудак
+PCBackground_LittleWeirdo_desc,OBJ,"Для них ты был диковинкой. Мальчишкой, готовым ляпнуть или сделать что угодно ради внимания. <i>Ради одобрения</i>. Пару лет спустя ты стал в этом настоящим мастером."
+PCBackground_LittleWeirdo_date,,13 П.Э.
+PCBackground_AzgalistActivist_name,,Активист-азгалист
+PCBackground_AzgalistActivist_desc,OBJ,Твои «друзья» вскоре показали тебе бунтарское брюхо Норвика. Подростком ты годами сеял хаос — а то и хуже: <i>дварфийскую пропаганду</i>.
+PCBackground_AzgalistActivist_date,,"19 Хронуса, 15 П.Э."
+PCBackground_UrthguardRecruit_name,,Новобранец Стражи Урта
+PCBackground_UrthguardRecruit_desc,OBJ,"После ареста спорить особо не пришлось. Три изнурительных года муштры, вбивания городского устава и добродетелей. Но ты выжил."
+PCBackground_UrthguardRecruit_date,,"3 Ингарми, 17 П.Э."
+PCBackground_OneFriend_name,,Один-единственный друг
+PCBackground_OneFriend_desc,OBJ,"В те одинокие годы ты по-настоящему молил лишь об одном. Но боги не ответили. И ты, как всегда, научился справляться сам."
+PCBackground_OneFriend_date,,18 П.Э.
+PCBackground_Acolyte_name,,Послушник
+PCBackground_Acolyte_desc,OBJ,"Способность к писцовому делу принесла тебе перевод к духовной службе. Выделенный из рядов, ты быстро доказал преданность своему священному городу."
+PCBackground_Acolyte_date,,"19 П.Э., 20 П.Э."
+PCBackground_TowerApprentice_name,,Ученик Башен
+PCBackground_TowerApprentice_desc,OBJ,"Поступить в Башни — честь, выпадающая немногим. И страшное испытание — даже для тебя. Кто бы подумал, что лекции так выматывают?"
+PCBackground_TowerApprentice_date,,"21 Соумиля, 21 П.Э."
+PCBackground_ArcaneProdigy_name,,Арканный вундеркинд
+PCBackground_ArcaneProdigy_desc,OBJ,"Впервые в жизни всё давалось само собой. Пару заговоров ты знал всегда, но истинная магия была совсем иной. Это была <i>сила</i>."
+PCBackground_ArcaneProdigy_date,,22 П.Э.
+PCBackground_PalacePawn_name,,Дворцовая пешка
+PCBackground_PalacePawn_desc,OBJ,"Как подающий надежды талант, ты то и дело оказывался посреди интриг начальства, как ни старался их избегать. Хорошо это не кончалось никогда."
+PCBackground_PalacePawn_date,,"9 Белтана, 22 П.Э."
+PCBackground_FaithfulHarbinger_name,,Верный предвестник
+PCBackground_FaithfulHarbinger_desc,OBJ,"Что-то не так. Молитвы мёртвому богу, чей шёпот ещё дрожит в воздухе... медленно угасая. Среди равных ты в полной изоляции."
+PCBackground_FaithfulHarbinger_date,,???
+PCBackground_EsotericExpert_name,,Знаток эзотерики
+PCBackground_EsotericExpert_desc,OBJ,"Почти все ночи ты проводил в поисках эзотерического прозрения. Одинокая жизнь. Властям твои открытия были не нужны, но ты не остановился. Никогда."
+PCBackground_EsotericExpert_date,,"30 Эльтре, 25 П.Э."
+PCBackground_RevolutionaryScribe_name,,Революционный писец
+PCBackground_RevolutionaryScribe_desc,OBJ,"Разочарование. Город, предающий свои идеалы. Однажды ты выбрал сторону: зарождающуюся демократию. Ты писал дни и ночи напролёт. Ради <i>перемен и славы</i>."
+PCBackground_RevolutionaryScribe_date,,"3 марта, 26 П.Э."
+PCBackground_AbjectApostate_name,,Жалкий отступник
+PCBackground_AbjectApostate_desc,OBJ,"Тебя никто не любит. Когда тебя разжаловали за нерадивость, никто и слова не сказал в защиту. Но ничего. Ты справишься. В конце концов, тебе не привыкать."
+PCBackground_AbjectApostate_date,,"23 Хронуса, 26 П.Э."
+PCBackground_DeadCleric_name,,Мёртвый жрец
+PCBackground_DeadCleric_desc,OBJ,Рос один. Влипал в передряги. Служил в Страже Урта. Посвятил жизнь служению и стал жрецом. Неужели всё это должно было кончиться в <i>Реке</i>?
+PCBackground_DeadCleric_date,,"25 марта, 27 П.Э."
+AbilityScoreInfo_Strength_LoreQuote,STR,"<i>«Каждый пастух знает ту песню. Она гремит вверх по реке. Урт живёт в той полоске земли».
+</i>
+— Плач Торны, народная молитва"
+AbilityScoreInfo_Strength_LoreDesc,STR,"<b><color=#FF3959>СИЛА</color></b> измеряет вашу природную телесную мощь и пропитанный тестостероном склад ума. Мужчине просто положено оттачивать своё тело и его возможности. Но зачем?
+
+Поиск смысла столь же важен, как и борьба за мастерство. К счастью, своё призвание вы уже знаете.
+
+<b>Защищать невинных</b>. Вести за собой слабых. Жертвовать собой, пока одни лишь кости не рухнут на мостовую. Буквально <b>умереть</b>.
+"
+AbilityScoreInfo_Strength_LoreFootNote,STR,Станьте <b>ФАНАТИКОМ</b>. Верните честь. Отправляйтесь на <b><size=33>СВЯЩЕННУЮ МИССИЮ</b>.
+AbilityScoreInfo_Strength_LoreNotice,,Особый взгляд Жреца на Силу.
+AbilityScoreInfo_Strength_RoleHigh_Title,,Жрец с высокой Силой...
+AbilityScoreInfo_Strength_RoleHigh_Point1,,Голосует за Партию Норвика.
+AbilityScoreInfo_Strength_RoleHigh_Point2,,Молится своему мёртвому богу.
+AbilityScoreInfo_Strength_RoleHigh_Point3,,Решает головоломки грубой силой.
+AbilityScoreInfo_Strength_RoleHigh_Point4,,Бьёт главных злодеев прямо в рожу.
+AbilityScoreInfo_Strength_RoleHigh_Point5,,Мечтает стать настоящим человеческим героем.
+AbilityScoreInfo_Strength_RoleHigh_Point6,,Обожает задания.
+AbilityScoreInfo_Strength_RoleHigh_Point7,,Проще некуда.
+AbilityScoreInfo_Strength_RoleLow_Title,,Жрец с низкой Силой...
+AbilityScoreInfo_Strength_RoleLow_Point1,,"Жалкая, сопливая крыса."
+AbilityScoreInfo_Strength_RoleLow_Point2,,"Кланяется любому, кто сильнее."
+AbilityScoreInfo_Strength_RoleLow_Point3,,Не вывозит подколов.
+AbilityScoreInfo_Strength_RoleLow_Point4,,"Сдаётся, едва становится туго."
+AbilityScoreInfo_Strength_RoleLow_Point5,,Боится женщин.
+AbilityScoreInfo_Strength_RoleLow_Point6,,Плевать хотел на задания.
+AbilityScoreInfo_Strength_RoleNotice,,Как Сила влияет на Жреца.
+AbilityScoreInfo_Strength_Uses1,,"<size=38>Высокая Сила</size>
+позволяет носить 
+<size=45>БОЛЬШЕ ВЕЩЕЙ"
+AbilityScoreInfo_Strength_Uses2,,Будь буйным и мужественным <size=33>Полезно в стычках
+AbilityScoreInfo_Strength_Uses3,,Религиозный пыл и <size=63>Эстетический <size=50>Национализм
+AbilityScoreInfo_Strength_Uses4,,"Возросшая 
+мужественность"
+AbilityScoreInfo_Strength_UsesNotice,,Игровая польза Силы
+AbilityScoreInfo_Wisdom_LoreQuote,WIS,"<i>«Крупные рушатся под грузом своих тел. Таинственные дрогнут в решающий миг. Малые же поднимаются на высоту задачи».</i>
+— Поэма Халфвида"
+AbilityScoreInfo_Wisdom_LoreDesc,WIS,"<b><color=#63CD5E>МУДРОСТЬ</color></b> измеряет вашу чуткость, интуицию и способность понимать окружающий мир. Чувствовать его. Вы можете не знать почему, но, встретив взгляд другого человека, обретаете эмпатическую связь с ней — с её желаниями и страхами, мечтами и надеждами. Вы читаете людей — к добру или к худу — и замечаете детали, мимо которых пройдут остальные."
+AbilityScoreInfo_Wisdom_LoreFootNote,WIS,"Это ваша <b>ВЕРА</b> в сердце каждого. Отдавать и делить то, что имеешь, оставаясь абсолютно, до конца <b>БЕСКОРЫСТНЫМ</b>. Это единственный истинный путь к искуплению. Лишь боги знают, как тяжело вы стараетесь."
+AbilityScoreInfo_Wisdom_LoreNotice,,Особый взгляд Жреца на Мудрость.
+AbilityScoreInfo_Wisdom_RoleHigh_Title,,Жрец с высокой Мудростью...
+AbilityScoreInfo_Wisdom_RoleHigh_Point1,,Голосует за Азгальскую рабочую партию.
+AbilityScoreInfo_Wisdom_RoleHigh_Point2,,Не ненавидит ничего (кроме иерархий).
+AbilityScoreInfo_Wisdom_RoleHigh_Point3,,Принимает свою женственную сторону.
+AbilityScoreInfo_Wisdom_RoleHigh_Point4,,Следует велению сострадательного сердца.
+AbilityScoreInfo_Wisdom_RoleHigh_Point5,,Постигает Первобытную магию.
+AbilityScoreInfo_Wisdom_RoleHigh_Point6,,Читает язык тела как чемпион.
+AbilityScoreInfo_Wisdom_RoleHigh_Point7,,Замечает ВСЕ детали.
+AbilityScoreInfo_Wisdom_RoleLow_Title,,Жрец с низкой Мудростью...
+AbilityScoreInfo_Wisdom_RoleLow_Point1,,Недалёкий остолоп.
+AbilityScoreInfo_Wisdom_RoleLow_Point2,,Постоянно неверно считывает намёки.
+AbilityScoreInfo_Wisdom_RoleLow_Point3,,Не думает о низших классах.
+AbilityScoreInfo_Wisdom_RoleLow_Point4,,Вообще не «понимает» людей.
+AbilityScoreInfo_Wisdom_RoleLow_Point5,,Не замечает ловушки.
+AbilityScoreInfo_Wisdom_RoleLow_Point6,,"Не понимает, где находится? Типа, что здесь происходит? Я запутался, тут..."
+AbilityScoreInfo_Wisdom_RoleNotice,,Как Мудрость влияет на Жреца.
+AbilityScoreInfo_Wisdom_Uses1,,"Высокая Мудрость позволяет
+<size=65>Усилить</size> 
+<size=42>Ваши заклинания"
+AbilityScoreInfo_Wisdom_Uses2,,Будь добр и видь благо во <size=77>Всех народах
+AbilityScoreInfo_Wisdom_Uses3,,Эгалитарная надежда <size=73>Азгальского <size=43>Рабочего класса 
+AbilityScoreInfo_Wisdom_Uses4,,"Нет никаких 
+главных злодеев"
+AbilityScoreInfo_Wisdom_UsesNotice,,Игровая польза Мудрости
+AbilityScoreInfo_Intelligence_LoreQuote,INT,"<i>«Славный замысел. Пусть те, кто учится, правят. По заслугам способностей и ничему более».</i>
+— Лорд Филлиус Пракс, Автобиография Пракса"
+AbilityScoreInfo_Intelligence_LoreDesc,INT,"<b><color=#5782FD>ИНТЕЛЛЕКТ</color></b> измеряет способность запоминать, хранить и обрабатывать информацию. Это ваш логический сосуд и вычислитель. Оттачивать эту пульсирующую массу в черепе вполне естественно. Но зачем?"
+AbilityScoreInfo_Intelligence_LoreFootNote,INT,"Всё просто. Чистое, неразбавленное <b>ЭГО</b>. Знание правит миром. Так и вы однажды поведёте слабых. Несите свой гений массам. Если не склонятся — значит, вас не достойны. Вы знаете всё о <b>ПРОШЛОМ</b>, а потому совершенно логично, что и будущее вам будет известно.
+
+<size=31><b>Просвещайте невежественную чернь."
+AbilityScoreInfo_Intelligence_LoreNotice,,Особый взгляд Жреца на Интеллект.
+AbilityScoreInfo_Intelligence_RoleHigh_Title,,Жрец с высоким Интеллектом...
+AbilityScoreInfo_Intelligence_RoleHigh_Point1,,Голосует за лучшего Волшебника (за вас).
+AbilityScoreInfo_Intelligence_RoleHigh_Point2,,Презирает богов и завидует им.
+AbilityScoreInfo_Intelligence_RoleHigh_Point3,,С лёгкостью разгадывает любую тайну.
+AbilityScoreInfo_Intelligence_RoleHigh_Point4,,Овладевает Арканной магией.
+AbilityScoreInfo_Intelligence_RoleHigh_Point5,,Часами сыплет историческими справками.
+AbilityScoreInfo_Intelligence_RoleHigh_Point6,,Свысока смотрит на менее одарённых.
+AbilityScoreInfo_Intelligence_RoleHigh_Point7,,Знает буквально всё.
+AbilityScoreInfo_Intelligence_RoleLow_Title,,Жрец с низким Интеллектом...
+AbilityScoreInfo_Intelligence_RoleLow_Point1,,Не знает ничего.
+AbilityScoreInfo_Intelligence_RoleLow_Point2,,"И невежественен, и самоуверен. Ой-ой."
+AbilityScoreInfo_Intelligence_RoleLow_Point3,,"Выдумывает байки, чтобы казаться умным."
+AbilityScoreInfo_Intelligence_RoleLow_Point4,,Едва ли обладает разумом.
+AbilityScoreInfo_Intelligence_RoleLow_Point5,,Не способен — по крайней мере осознанно — раскрывать тайны.
+AbilityScoreInfo_Intelligence_RoleLow_Point6,,Ну просто идиот.
+AbilityScoreInfo_Intelligence_RoleNotice,,Как Интеллект влияет на Жреца.
+AbilityScoreInfo_Intelligence_Uses1,,"Высокий Интеллект даёт
+<size=65>Готовить</size> 
+<size=42>Больше заклинаний"
+AbilityScoreInfo_Intelligence_Uses2,,"Думай, планируй и воплощай <size=42>Настоящий План"
+AbilityScoreInfo_Intelligence_Uses3,,Сверши магократический возврат <size=35>Голосуй за себя
+AbilityScoreInfo_Intelligence_Uses4,,Будь гением без равных
+AbilityScoreInfo_Intelligence_UsesNotice,,Игровая польза Интеллекта.
+AbilityScoreInfo_Dexterity_LoreQuote,DEX,"<i>«Необходимо просто объяснить этим людям, что у них есть право выбора. Вера в себя справедлива. Богатство строится изнутри».</i>
+— Мериадок Лунный Дозор, Взгляд за пределы Ридс"
+AbilityScoreInfo_Dexterity_LoreDesc,DEX,"<b><color=#F8FF5D>ЛОВКОСТЬ</color></b> измеряет природную реакцию, равновесие и самообладание. Быстроту, с которой вы вставляете колкое замечание или замечаете нервный взгляд. И, конечно, умение изящно уходить от последствий своих поступков. Всё решает риск против награды!"
+AbilityScoreInfo_Dexterity_LoreFootNote,DEX,"Это то самое чувство <b>САМОСОХРАНЕНИЯ</b>, когда всё вокруг рушится. Хапать сколько унесёшь, пока дают хапать. Шагать к новому будущему, полному <b>СВОБОДЫ</b>, чтобы те, кто заботится о себе, могли преуспеть и выжить."
+AbilityScoreInfo_Dexterity_LoreNotice,,Особый взгляд Жреца на Ловкость.
+AbilityScoreInfo_Dexterity_RoleHigh_Title,,Жрец с высокой Ловкостью...
+AbilityScoreInfo_Dexterity_RoleHigh_Point1,,Голосует за Революционных вольных странников.
+AbilityScoreInfo_Dexterity_RoleHigh_Point2,,Копит горы блестящих монет.
+AbilityScoreInfo_Dexterity_RoleHigh_Point3,,Ходит первым в каждом столкновении.
+AbilityScoreInfo_Dexterity_RoleHigh_Point4,,"Обходит беду ещё до того, как она назреет."
+AbilityScoreInfo_Dexterity_RoleHigh_Point5,,За словом в карман не лезет.
+AbilityScoreInfo_Dexterity_RoleHigh_Point6,,Думает прежде всего о себе.
+AbilityScoreInfo_Dexterity_RoleHigh_Point7,,Идёт на крупный риск и всегда срывает куш.
+AbilityScoreInfo_Dexterity_RoleLow_Title,,Жрец с низкой Ловкостью...
+AbilityScoreInfo_Dexterity_RoleLow_Point1,,Идёт на крупный риск и каждый раз прогорает.
+AbilityScoreInfo_Dexterity_RoleLow_Point2,,Ничего не замечает вовремя.
+AbilityScoreInfo_Dexterity_RoleLow_Point3,,Спотыкается на ровном месте.
+AbilityScoreInfo_Dexterity_RoleLow_Point4,,"Лажает по полной — и в переносном, и в прямом смысле."
+AbilityScoreInfo_Dexterity_RoleLow_Point5,,"Тормозит. И умом, и телом."
+AbilityScoreInfo_Dexterity_RoleLow_Point6,,Нищ как церковная мышь. Какой стыд.
+AbilityScoreInfo_Dexterity_RoleNotice,,Как Ловкость влияет на Жреца.
+AbilityScoreInfo_Dexterity_Uses1,,"С высокой Ловкостью можно 
+<size=33>УКРАСТЬ ЧТО УГОДНО."
+AbilityScoreInfo_Dexterity_Uses2,,"Вскрывать замки, красться, уходить от ловушек, быть первым в бою 
+<size=35> Как лихой Плут"
+AbilityScoreInfo_Dexterity_Uses3,,Разбогатей как <size=55>Республиканец-<size=41>Революционер
+AbilityScoreInfo_Dexterity_Uses4,,"Просто беги, дурачок"
+AbilityScoreInfo_Dexterity_UsesNotice,,Игровая польза Ловкости
+AbilityScoreInfo_Constitution_LoreQuote,CON,"<i>«Всегда слушай свой голодный желудок».
+</i>
+— Гедонисты, Слепой манифест"
+AbilityScoreInfo_Constitution_LoreDesc,CON,"<b><color=#C3863F>ТЕЛОСЛОЖЕНИЕ</color></b> измеряет вашу природную выносливость — как душевную, так и телесную. Сколько вы способны выдержать, прежде чем рухнете. Мир суров и беспощаден: он изобьёт вас до полусмерти и словами, и палками.
+"
+AbilityScoreInfo_Constitution_LoreFootNote,CON,"Так что слушайте нутро — инстинкт, просыпающийся на краю пропасти. Это голос, говорящий лишь <b>ТЕЛЕСНУЮ ПРАВДУ</b>. Каждый ваш выбор, каждая накопленная эмоция восходят к нижней половине этого вашего желудка.
+
+Следуйте ему. Храните <b>СМЕРТНОСТЬ</b> плотской логики. Просто. Легко. <b>ПРАВДИВО</b>."
+AbilityScoreInfo_Constitution_LoreNotice,,Особый взгляд Жреца на Телосложение.
+AbilityScoreInfo_Constitution_RoleHigh_Title,,Жрец с высоким Телосложением...
+AbilityScoreInfo_Constitution_RoleHigh_Point1,,"Постоянно забывает, что скоро выборы."
+AbilityScoreInfo_Constitution_RoleHigh_Point2,,Ценит простые радости жизни.
+AbilityScoreInfo_Constitution_RoleHigh_Point3,,Крепче самой энтропии.
+AbilityScoreInfo_Constitution_RoleHigh_Point4,,Держит свои неврозы в узде.
+AbilityScoreInfo_Constitution_RoleHigh_Point5,,Болтает с духами в стенах.
+AbilityScoreInfo_Constitution_RoleHigh_Point6,,Слушает своё нутро.
+AbilityScoreInfo_Constitution_RoleHigh_Point7,,Уже мёртв.
+AbilityScoreInfo_Constitution_RoleLow_Title,,Жрец с низким Телосложением...
+AbilityScoreInfo_Constitution_RoleLow_Point1,,Умрёт.
+AbilityScoreInfo_Constitution_RoleLow_Point2,,Паникует из-за любой мелочи.
+AbilityScoreInfo_Constitution_RoleLow_Point3,,Слушает нутро — и ошибается.
+AbilityScoreInfo_Constitution_RoleLow_Point4,,Совсем не контролирует функции организма.
+AbilityScoreInfo_Constitution_RoleLow_Point5,,Не выносит боли.
+AbilityScoreInfo_Constitution_RoleLow_Point6,,<b>НЕ ИМЕЕТ</b> особой связи со стенами.
+AbilityScoreInfo_Constitution_RoleNotice,,Как Телосложение влияет на Жреца.
+AbilityScoreInfo_Constitution_Uses1,,"Телосложение
+нужно для
+<size=52> Хитов"
+AbilityScoreInfo_Constitution_Uses2,,Управляй телом и его <size=33>Эзотерической связью
+AbilityScoreInfo_Constitution_Uses3,,"Твоя партия набрала 2% на прошлой неделе, а
+<size=43>Тебе плевать"
+AbilityScoreInfo_Constitution_Uses4,,Боль идёт тебе на пользу
+AbilityScoreInfo_Constitution_UsesNotice,,Игровая польза Телосложения
+AbilityScoreInfo_Charisma_LoreQuote,CHA,"<i>«Те, кто верят в демократию, прекрасно думают о народе — полагают, будто он способен принимать разумные, взвешенные решения без личных предрассудков и эмоций. Откровенно говоря, это даже вдохновляет».
+</i>
+— Николас Дэрроу, Мемуары государственного деятеля"
+AbilityScoreInfo_Charisma_LoreDesc,CHA,"<b><color=#CF5DCB>ХАРИЗМА</color></b> измеряет ваше красноречие, уверенность и умение лавировать в любых социальных ситуациях. Короче говоря, это натиск вашей неуёмной натуры. Но остальным знать об этом необязательно."
+AbilityScoreInfo_Charisma_LoreFootNote,CHA,"Заговорите себе дорогу к любому желанному посту. Примкните к любой известной фракции или идее. Реальность прогибается под вашу волю. Подобно хамелеону, станьте <b>МАСТЕРОМ ОБЩЕНИЯ</b>. Станьте кем угодно, лишь бы все наконец <b>ПОЛЮБИЛИ ВАС</b>."
+AbilityScoreInfo_Charisma_LoreNotice,,Особый взгляд Жреца на Харизму.
+AbilityScoreInfo_Charisma_RoleHigh_Title,,Жрец с высокой Харизмой...
+AbilityScoreInfo_Charisma_RoleHigh_Point1,,"Голосует за то, что сделает его популярнее."
+AbilityScoreInfo_Charisma_RoleHigh_Point2,,В детстве его всё-таки социализировали.
+AbilityScoreInfo_Charisma_RoleHigh_Point3,,"Знает, что сказать, чтобы снискать расположение."
+AbilityScoreInfo_Charisma_RoleHigh_Point4,,Способен даже приударить за опасными особами.
+AbilityScoreInfo_Charisma_RoleHigh_Point5,,Обожает манипулировать чужим разумом.
+AbilityScoreInfo_Charisma_RoleHigh_Point6,,Считает правду просто рекомендацией.
+AbilityScoreInfo_Charisma_RoleHigh_Point7,,Не имеет души.
+AbilityScoreInfo_Charisma_RoleLow_Title,,Жрец с низкой Харизмой...
+AbilityScoreInfo_Charisma_RoleLow_Point1,,Мало кому симпатичен.
+AbilityScoreInfo_Charisma_RoleLow_Point2,,Не умеет вести себя с людьми.
+AbilityScoreInfo_Charisma_RoleLow_Point3,,Позорно сливает попытки флирта.
+AbilityScoreInfo_Charisma_RoleLow_Point4,,Боится разговоров.
+AbilityScoreInfo_Charisma_RoleLow_Point5,,"Он, типа, полная противоположность искусного оратора."
+AbilityScoreInfo_Charisma_RoleLow_Point6,,Никакого стиля.
+AbilityScoreInfo_Charisma_RoleNotice,,Как Харизма влияет на Жреца.
+AbilityScoreInfo_Charisma_Uses1,,"<size=30>С высокой Харизмой</size>
+ты автоматически получаешь
+<size=56>СКИДКУ</size>
+<size=24>в избранных лавках города"
+AbilityScoreInfo_Charisma_Uses2,,"Выигрывай каждый спор
+<size=22>Говори <size=40>Нужные Слова"
+AbilityScoreInfo_Charisma_Uses3,,"Говори всё, чтобы нравиться людям, и стань <size=63>Аполитичной</size>
+<size=40>Стихийной силой"
+AbilityScoreInfo_Charisma_Uses4,,Вполне вероятно — социопат
+AbilityScoreInfo_Charisma_UsesNotice,,Игровая польза Харизмы.
+Death_SavingThrows,,Спасброски от смерти
+Death_ReturnToMenu,,В главное меню
+BadEnding_Normal_1,,Жрец мёртв
+BadEnding_Normal_2,,Струна оборвана
+BadEnding_Genocide_1,,<color=#e93c3c>Красный</color> Жрец
+BadEnding_Genocide_2,,"Молва стремительно разлетелась по Побережью. Город, окутанный алой пеленой — туманом крови и ужаса. Красный Жрец, выкованный в эзотерическом огне, призывающий ВРАТА распахнуться.
+
+<i>Верная смерть в День Голосования</i>.
+
+В этом сплетении много историй. Ужас Норвика. Возвращение Урта. Ранняя Война Ходячих Богов... но нашим шансам это никак не помогает. Ищи в другом месте, мой Невежественный Огонь. В свой час ты будешь вознаграждён."
+BadEnding_Snell_1,,Как поступил бы друг?
+BadEnding_Snell_2,,...
+BadEnding_Donjon_1,,Темница
+BadEnding_Donjon_2,,"Мир ещё молод. Всего через полмириада лет один лишь Жрец переживёт всё остальное. Эта нить судьбы выведет его на поля сражений расколотых земель, где народы умирают и начинаются вновь. Ему суждено увидеть Последнюю Эру. Проклятие. Легенда. Последний человек Йора.
+
+Увы, слишком далеко. Возвращайся назад."
+BadEnding_Death_1,,Принятие смерти
+BadEnding_Death_2,,"Здесь спокойно. Холодно. Пусто.
+
+Нет. Жрецу не по душе эта нить — несмотря на её обещание покоя. Какую бы дорогу ты ни выбрал дальше, он непременно поступит разумнее."
+BadEnding_Lose_1,,Дразнить судьбу и проиграть
+BadEnding_Lose_2,,"Таков естественный порядок вещей. Не будь так горделив, полагая, будто знаешь истинное положение дел — мир куда обширнее, чем когда-либо покажет эта Струна.
+
+Впрочем, сам Жрец чувствует лишь лёгкую досаду из-за своего последнего неудачного выбора."
+BadEnding_Gel_1,,Один.
+BadEnding_Gel_2,,"Жалкая штука — эта одинокая жизнь. Пусть многие из нас несут бремя таланта и столь <i>великого природного дара</i>, но когда ложится зимняя стужа и тропа становится невыносимо тяжёлой, до весны доживает лишь зверь из стаи.
+
+Человек без брата — всего лишь горсть костей на дороге."
+BadEnding_Finger_1,,Восстал как невольник
+BadEnding_Finger_2,,Работа есть работа. Какое труду дело до жизни?
+BadEnding_Books_1,,Стать историей
+BadEnding_Books_2,,"Обмен неравноценный. И всё же его коллективное сознание может стать крохотной песчинкой роста для этой вечной и вечно живой библиотеки. Именно об этом под конец размышляет Жрец, пока содержимое его черепа обращается в легендарный пепел."
+BadEnding_Roper_1,,Съеден верёвочником
+BadEnding_Roper_2,,"В некотором смысле это естественно. Не будь это аберрация, возможно, не так уж противно было бы стать <i>едой</i>.
+
+Когда тысячи зубов смыкаются на его теле, последняя мысль Жреца — об отце. Неужели тот чувствовал то же самое, когда его тело хрустнуло под тяжестью асканийского чудовища?"
+BadEnding_Gorm_1,,Мгновенное обезглавливание
+BadEnding_Gorm_2,,"В последние мгновения Жрец наверняка подумал обо всех иных путях, которыми мог пойти. Если бы сражался упорнее, если бы шагал осмотрительнее...
+
+Если бы нашёл побольше друзей."
+BadEnding_Skeleton_1,,Смерть от скелета
+BadEnding_Skeleton_2,,"Жрец погиб, как и подобает настоящему Жрецу — в бою с нежитью. Быть может, однажды он к ним присоединится..."
+BadEnding_Tinn_1,,Дымный мефит забирается под доспехи и сжигает тебя изнутри.
+BadEnding_Tinn_2,,"Когда Струна обрывается, у тебя остаётся чёткое ощущение, что смерть Жреца просто заметут под тот очень шикарный ковёр."
+BadEnding_Well_1,,Жрец упал.
+BadEnding_Well_2,,Вниз в колодец
+BadEnding_Well_3,,(20d6 урона от падения)
+BadEnding_Assassin_1,,Колдунская магия сжимает твои внутренности в мелкую кровавую дымку.
+BadEnding_Assassin_2,,"Как мерзко — пасть так глубоко в бою. Он бился изо всех сил, а эта нить обрывается столь жалко. Какой ужас."
+BadEnding_IOM_1,,Твоё тело поглощает некое древнее проклятие.
+BadEnding_IOM_2,,"Ты умираешь ещё до того, как долетаешь до Переворота гравитации.
+
+<i>Lugal-me-en.</i>"
+BadEnding_Gourgalash_1,,Великий Вождь Гургалаш откусывает тебе голову.
+BadEnding_Gourgalash_2,,"Тварь из другой Эры. Чтобы одолеть этого тролля, жрецу понадобилось бы куда больше сил. Или помощи.
+
+Или просто намного больше удачи."
+BadEnding_Filuur_1,,жрец разозлил не ту <size=200>ГАРГУЛЬЮ
+BadEnding_Filuur_2,,Не повезло или сам перегнул палку?
+BadEnding_SoloAss_1,,жрец погиб в том затхлом проходе. его кровь впиталась в мох.
+BadEnding_SoloAss_2,,"Не стоило ему спускаться так глубоко — в одиночку.
+Может быть, однажды его молитва будет услышана."
+BadEnding_Exhaustion_1,,Истощение настигло Жреца. Он падает — как и всё сущее со временем.
+BadEnding_Exhaustion_2,,"Наверное, ему стоило ложиться спать пораньше. Бодрствовать после 06:00 вредно для здоровья."
+LevelUp_LevelReached,,Достигнут {0} уровень
+LevelUp_HitPoints,,Хиты {0}
+LevelUp_HitDice,,Кость хитов +1
+LevelUp_FirstSpellSlots,,Ячейки 1-го круга +{0}
+LevelUp_SecondSpellSlots,,Ячейки 2-го круга +{0}
+LevelUp_ThirdSpellSlots,,Ячейки 3-го круга +{0}
+LevelUp_AbilityScore,,Характеристика +1
+PreBuild_PrimalCleric_Title,,Первобытный жрец
+PreBuild_TricksterCleric_Title,,Жрец-трикстер
+PreBuild_ScholarCleric_Title,,Жрец-учёный
+PreBuild_BeefyCleric_Title,,Здоровенный жрец
+PreBuild_UnstableCleric_Title,,Нестабильный жрец
+PreBuild_PrimalCleric_Desc,,В чём природа человека?
+PreBuild_TricksterCleric_Desc,,Не держи руки в своих карманах.
+PreBuild_ScholarCleric_Desc,,"Одиночка, мыслитель, генератор идей."
+PreBuild_BeefyCleric_Desc,,"Да. Побольше яблок, Яблочный мальчик."
+PreBuild_UnstableCleric_Desc,,Они должны пасть ниц перед твоим ЭГО.

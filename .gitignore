@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Original game files & local working batches
+game_source/
+work/
+tmp/
+*.xlsx
+
+# Build & release artifacts
+dist/
+build/
+*.exe
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

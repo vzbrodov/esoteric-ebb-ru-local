@@ -1,0 +1,8 @@
+# Preserve exact UTF-8 and line endings inside localization CSVs (including LF inside multiline cells)
+*.csv -text
+
+# Standard text files
+*.py text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
