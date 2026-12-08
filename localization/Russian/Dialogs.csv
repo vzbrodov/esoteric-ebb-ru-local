@@ -20257,60 +20257,60 @@ DS_Smarter_97,DS,wis,LINE,"Несколько человек в помещени
 DS_Smarter_98,DS,wis,LINE,"Похоже, никому здесь нет дела."
 DS_Smarter_99,DS,cha,LINE,"Видимо, это бывает часто."
 DS_Smarter_100,DS,cha,LINE,Это... смешно? Или грустно?
-DS_Smarter_101,DS,cha,LINE,
-DS_Smarter_102,DS,PC,CHOICE,
-DS_Smarter_103,DS,Smarter,LINE,
-DS_Smarter_104,DS,Snell,LINE,
-DS_Smarter_105,DS,Snell,LINE,
-DS_Smarter_106,DS,PC,CHOICE,
-DS_Smarter_107,DS,Smarter,LINE,
-DS_Smarter_108,DS,Smarter,LINE,
-DS_Smarter_109,DS,int,LINE,
-DS_Smarter_110,DS,int,LINE,
-DS_Smarter_111,DS,int,LINE,
-DS_Smarter_112,DS,dex,LINE,
-DS_Smarter_113,DS,dex,LINE,
-DS_Smarter_114,DS,dex,LINE,
-DS_Smarter_115,DS,dex,LINE,
-DS_Smarter_116,DS,PC,CHOICE,
-DS_Smarter_117,DS,Smarter,LINE,
-DS_Smarter_118,DS,Snell,LINE,
-DS_Smarter_119,DS,Snell,LINE,
-DS_Smarter_120,DS,PC,CHOICE,
-DS_Smarter_121,DS,Smarter,LINE,
-DS_Smarter_122,DS,PC,CHOICE,
-DS_Smarter_123,DS,Smarter,LINE,
-DS_Smarter_124,DS,PC,CHOICE,
-DS_Smarter_125,DS,int,LINE,
-DS_Smarter_126,DS,int,LINE,
-DS_Smarter_127,DS,int,LINE,
-DS_Smarter_128,DS,int,LINE,
-DS_Smarter_129,DS,PC,CHOICE,
-DS_Smarter_130,DS,cha,LINE,
-DS_Smarter_131,DS,cha,LINE,
-DS_Smarter_132,DS,cha,LINE,
-DS_Smarter_133,DS,PC,CHOICE,
-DS_Smarter_134,DS,PC,CHOICE,
-DS_Smarter_135,DS,Smarter,LINE,
-DS_Smarter_136,DS,Smarter,LINE,
-DS_Smarter_137,DS,Smarter,LINE,
-DS_Smarter_138,DS,Smarter,LINE,
-DS_Smarter_139,DS,PC,CHOICE,
-DS_Smarter_140,DS,PC,CHOICE,
-DS_Smarter_141,DS,PC,CHOICE,
-DS_Smarter_142,DS,Smarter,LINE,
-DS_Smarter_143,DS,Smarter,LINE,
-DS_Smarter_144,DS,Smarter,LINE,
-DS_Smarter_145,DS,Smarter,LINE,
-DS_Smarter_146,DS,cha,LINE,
-DS_Smarter_147,DS,cha,LINE,
-DS_Smarter_148,DS,PC,CHOICE,
-DS_Smarter_149,DS,int,LINE,
-DS_Smarter_150,DS,int,LINE,
-DS_Smarter_151,DS,int,LINE,
-DS_Smarter_152,DS,int,LINE,
-DS_Smarter_153,DS,int,LINE,
-DS_Smarter_154,DS,PC,CHOICE,
+DS_Smarter_101,DS,cha,LINE,Бедняга. Теперь ему некому запереть за собой дверь!
+DS_Smarter_102,DS,PC,CHOICE,Э-э...
+DS_Smarter_103,DS,Smarter,LINE,Ты подходишь к бездыханному гоблину.
+DS_Smarter_104,DS,Snell,LINE,«О боги. <i>Смартер</i>».
+DS_Smarter_105,DS,Snell,LINE,«Предлагаю его полечить. Даже вопреки собственному здравому смыслу».
+DS_Smarter_106,DS,PC,CHOICE,(Осмотреть его руки — вдруг он всё-таки что-то унёс.)
+DS_Smarter_107,DS,Smarter,LINE,"Ты наклоняешься и обнаруживаешь, что он сжимает в лапках... гравий."
+DS_Smarter_108,DS,Smarter,LINE,Просто... гравий.
+DS_Smarter_109,DS,int,LINE,"Ты... это что, серьёзно..."
+DS_Smarter_110,DS,int,LINE,То есть ты так и ходишь — с гравием в сумке?
+DS_Smarter_111,DS,int,LINE,Ох...! Твой карманный гравий!
+DS_Smarter_112,DS,dex,LINE,Как... как он...
+DS_Smarter_113,DS,dex,LINE,Каким <b>образом</b> он умудрился... не унести <i>НИЧЕГО</i> ценного?
+DS_Smarter_114,DS,dex,LINE,Это должен быть худший вор в истории Побережья.
+DS_Smarter_115,DS,dex,LINE,Без малейших конкурентов.
+DS_Smarter_116,DS,PC,CHOICE,«Эй. Зачем ты это сделал?»
+DS_Smarter_117,DS,Smarter,LINE,Ответа нет.
+DS_Smarter_118,DS,Snell,LINE,«Он не может с собой ничего поделать. Это патология».
+DS_Smarter_119,DS,Snell,LINE,"«Мы все просто стараются не замечать. Всё равно, кроме себя, он никому вреда не причиняет»."
+DS_Smarter_120,DS,PC,CHOICE,«Погоди-ка. Должен спросить: что ты знаешь о чайной лавке?»
+DS_Smarter_121,DS,Smarter,LINE,Ответа нет.
+DS_Smarter_122,DS,PC,CHOICE,«За кого ты голосуешь на выборах?»
+DS_Smarter_123,DS,Smarter,LINE,Ответа нет.
+DS_Smarter_124,DS,PC,CHOICE,Он жив? Ему нужна помощь?
+DS_Smarter_125,DS,int,LINE,Ага? Он дышит?
+DS_Smarter_126,DS,int,LINE,"И да, и нет. Смотри: гоблины одновременно и хрупкие, и на удивление живучие."
+DS_Smarter_127,DS,int,LINE,"Они куда менее склонны к необратимым травмам головы, чем люди."
+DS_Smarter_128,DS,int,LINE,"Это не значит, что они лучше, заметь. Зато они запросто... вырубаются вот так от небольшого падения."
+DS_Smarter_129,DS,PC,CHOICE,(Осмотреться.)
+DS_Smarter_130,DS,cha,LINE,Нет. Никто не хочет ему помогать.
+DS_Smarter_131,DS,cha,LINE,"Похоже, такое тут случается сплошь и рядом."
+DS_Smarter_132,DS,cha,LINE,"Должно быть, парня тут искренне ненавидят."
+DS_Smarter_133,DS,PC,CHOICE,(Прочитать над ним «Лечение ран».)
+DS_Smarter_134,DS,PC,CHOICE,(Просто уйти.)
+DS_Smarter_135,DS,Smarter,LINE,Ты быстро произносишь нужное слово и касаешься головы гоблина.
+DS_Smarter_136,DS,Smarter,LINE,Тот вздрагивает и просыпается.
+DS_Smarter_137,DS,Smarter,LINE,«Ох...!»
+DS_Smarter_138,DS,Smarter,LINE,«Где я?»
+DS_Smarter_139,DS,PC,CHOICE,«В „Пьяном сфинксе“».
+DS_Smarter_140,DS,PC,CHOICE,"«Доброе утречко, <i>воришка</i>»."
+DS_Smarter_141,DS,PC,CHOICE,«У меня к тебе пара вопросов».
+DS_Smarter_142,DS,Smarter,LINE,"Он ловит твой взгляд, ворочаясь на полу."
+DS_Smarter_143,DS,Smarter,LINE,И его глаза расширяются.
+DS_Smarter_144,DS,Smarter,LINE,"Не пройдёт и полсекунды, как гоблин уже на ногах и несётся к выходу."
+DS_Smarter_145,DS,Smarter,LINE,Оставив твой драгоценный карманный гравий валяться на полу.
+DS_Smarter_146,DS,cha,LINE,Навсегда забудем об этом.
+DS_Smarter_147,DS,cha,LINE,Какой же ты добрый.
+DS_Smarter_148,DS,PC,CHOICE,"Погоди, я что, не потратил ячейку заклинания?"
+DS_Smarter_149,DS,int,LINE,Хм. Именно.
+DS_Smarter_150,DS,int,LINE,Это довольно странно.
+DS_Smarter_151,DS,int,LINE,Прочитанное тобой «Лечение ран» сработало — однако некая эзотерическая сила не дала твоей ячейке заклинания потратиться.
+DS_Smarter_152,DS,int,LINE,Не принимай это за божественное чудо. Это наверняка эзотерическое событие. Пусть и мелкое.
+DS_Smarter_153,DS,int,LINE,"Должно быть, за тобой присматривает какой-то бог. Эти мелочные ублюдки любят такое."
+DS_Smarter_154,DS,PC,CHOICE,Так-так. Прекрасно.
 DS_Snurre_1,DS,Snurre,LINE,Ты видишь крошечного мужчину на высоком стуле; в руках он сжимает стакан с чем-то крепким.
 DS_Snurre_2,DS,Snurre,LINE,"«А, дорогой страж закона», — пьяно тянет он с озорным блеском в глазах."
 DS_Snurre_3,DS,wis,LINE,Не блеск. Боль.
@@ -20441,102 +20441,102 @@ DS_Viira_27,DS,Viira,LINE,"«Я приняла вас за обычного ка
 DS_Viira_28,DS,Rix,LINE,"Виира косится на демоницу за стойкой, которая сдерживает смешок."
 DS_Viira_29,DS,Rix,LINE,«...Поговорим позже!»
 DS_Viira_30,DS,Viira,LINE,Виира лишь качает головой.
-DS_Well_1,DS,OBJ,LINE,
-DS_Well_2,DS,wis,LINE,
-DS_Well_3,DS,wis,LINE,
-DS_Well_4,DS,con,LINE,
-DS_Well_5,DS,con,LINE,
-DS_Well_6,DS,PC,CHOICE,
-DS_Well_7,DS,wis,LINE,
-DS_Well_8,DS,PC,CHOICE,
-DS_Well_9,DS,int,LINE,
-DS_Well_10,DS,int,LINE,
-DS_Well_11,DS,PC,CHOICE,
-DS_Well_12,DS,OBJ,LINE,
-DS_Well_13,DS,Snell,LINE,
-DS_Well_14,DS,Snell,LINE,
-DS_Well_15,DS,str,LINE,
-DS_Well_16,DS,str,LINE,
-DS_Well_17,DS,cha,LINE,
-DS_Well_18,DS,PC,CHOICE,
-DS_Well_19,DS,con,LINE,
-DS_Well_20,DS,OBJ,LINE,
-DS_Well_21,DS,PC,CHOICE,
-DS_Well_22,DS,dex,LINE,
-DS_Well_23,DS,dex,LINE,
-DS_Well_24,DS,dex,LINE,
-DS_Well_25,DS,dex,LINE,
-DS_Well_26,DS,PC,CHOICE,
-DS_Well_27,DS,PC,CHOICE,
-DS_Well_28,DS,dex,LINE,
-DS_Well_29,DS,PC,CHOICE,
-DS_Well_30,DS,PC,CHOICE,
-DS_Well_31,DS,PC,CHOICE,
-DS_Well_32,DS,Snell,LINE,
-DS_Well_33,DS,Snell,LINE,
-DS_Well_34,DS,Snell,LINE,
-DS_Well_35,DS,Snell,LINE,
-DS_Well_36,DS,PC,CHOICE,
-DS_Well_37,DS,Snell,LINE,
-DS_Well_38,DS,Snell,LINE,
-DS_Well_39,DS,Snell,LINE,
-DS_Well_40,DS,PC,CHOICE,
-DS_Well_41,DS,Snell,LINE,
-DS_Well_42,DS,Snell,LINE,
-DS_Well_43,DS,con,LINE,
-DS_Well_44,DS,con,LINE,
-DS_Well_45,DS,PC,CHOICE,
-DS_Well_46,DS,OBJ,LINE,
-DS_Well_47,DS,Meek,LINE,
-DS_Well_48,DS,Meek,LINE,
-DS_Well_49,DS,Snell,LINE,
-DS_Well_50,DS,PC,CHOICE,
-DS_Well_51,DS,Snell,LINE,
-DS_Well_52,DS,PC,CHOICE,
-DS_Well_53,DS,Snell,LINE,
-DS_Well_54,DS,PC,CHOICE,
-DS_Well_55,DS,Snell,LINE,
-DS_Well_56,DS,PC,CHOICE,
-DS_Well_57,DS,Snell,LINE,
-DS_Well_58,DS,Snell,LINE,
-DS_Well_59,DS,OBJ,LINE,
-DS_Well_60,DS,OBJ,LINE,
-DS_Well_61,DS,con,LINE,
-DS_Well_62,DS,con,LINE,
-DS_Well_63,DS,con,LINE,
-DS_Well_64,DS,con,LINE,
-DS_Well_65,DS,wis,LINE,
-DS_Well_66,DS,wis,LINE,
-DS_Well_67,DS,wis,LINE,
-DS_Well_68,DS,int,LINE,
-DS_Well_69,DS,Snell,LINE,
-DS_Well_70,DS,Snell,LINE,
-DS_Well_71,DS,Snell,LINE,
-DS_Well_72,DS,int,LINE,
-DS_Well_73,DS,OBJ,LINE,
-DS_Well_74,DS,PC,CHOICE,
-DS_Well_75,DS,OBJ,LINE,
-DS_Well_76,DS,Snell,LINE,
-DS_Well_77,DS,PC,CHOICE,
-DS_Well_78,DS,OBJ,LINE,
-DS_Well_79,DS,con,LINE,
-DS_Well_80,DS,wis,LINE,
-DS_Well_81,DS,con,LINE,
-DS_Well_82,DS,con,LINE,
-DS_Well_83,DS,con,LINE,
-DS_Well_84,DS,con,LINE,
-DS_Well_85,DS,PC,CHOICE,
-DS_Well_86,DS,con,LINE,
-DS_Well_87,DS,Snell,LINE,
-DS_Well_88,DS,Snell,LINE,
-DS_Well_89,DS,PC,CHOICE,
-DS_Well_90,DS,Snell,LINE,
-DS_Well_91,DS,Snell,LINE,
-DS_Well_92,DS,Snell,LINE,
-DS_Well_93,DS,PC,CHOICE,
-DS_Well_94,DS,PC,CHOICE,
-DS_Well_95,DS,DEATH,LINE,
-DS_Well_96,DS,YOU,LINE,
+DS_Well_1,DS,OBJ,LINE,Ты подходишь к старому колодцу. Он сухой.
+DS_Well_2,DS,wis,LINE,Очень сухой.
+DS_Well_3,DS,wis,LINE,"И очень, очень глубокий."
+DS_Well_4,DS,con,LINE,Ты переживёшь падение.
+DS_Well_5,DS,con,LINE,<shake>Прыгай.</shake>
+DS_Well_6,DS,PC,CHOICE,(Заглянуть в колодец.)
+DS_Well_7,DS,wis,LINE,Внизу — одна только тьма.
+DS_Well_8,DS,PC,CHOICE,Это колодец желаний?
+DS_Well_9,DS,int,LINE,Нет.
+DS_Well_10,DS,int,LINE,Конечно же.
+DS_Well_11,DS,PC,CHOICE,«Желаю стать величайшим рыцарем всей Аскании».
+DS_Well_12,DS,OBJ,LINE,Ничего не происходит.
+DS_Well_13,DS,Snell,LINE,«А ты посмотри-ка на это».
+DS_Well_14,DS,Snell,LINE,"«Значит, ты <i>уже</i> величайший рыцарь, верно?»"
+DS_Well_15,DS,str,LINE,ПРАВДА.
+DS_Well_16,DS,str,LINE,Гоблин говорит ПРАВДУ.
+DS_Well_17,DS,cha,LINE,Он над тобой издевается.
+DS_Well_18,DS,PC,CHOICE,"«<i>Медленный, как улитка</i>»."
+DS_Well_19,DS,con,LINE,По твоему телу разливается покалывание.
+DS_Well_20,DS,OBJ,LINE,"Колодец выглядит так, словно создан, чтобы в него прыгнуть."
+DS_Well_21,DS,PC,CHOICE,(Прыгнуть.)
+DS_Well_22,DS,dex,LINE,Прошу прощения?
+DS_Well_23,DS,dex,LINE,"Ты собрался сделать <b>что</b>, простите?"
+DS_Well_24,DS,dex,LINE,Ясно. Даже с «Пёрышком» это всё ещё опасно.
+DS_Well_25,DS,dex,LINE,Так что... будь осторожен. Ясно?
+DS_Well_26,DS,PC,CHOICE,"Знаю, знаю. (Просто прыгнуть.)"
+DS_Well_27,DS,PC,CHOICE,Я прыгаю. В колодец.
+DS_Well_28,DS,dex,LINE,"...Ты говоришь это так, будто это хоть сколь-нибудь хорошая идея?!"
+DS_Well_29,DS,PC,CHOICE,"...Может, и не надо. (Не прыгать в колодец.)"
+DS_Well_30,DS,PC,CHOICE,(Просто ПРЫГНУТЬ.)
+DS_Well_31,DS,PC,CHOICE,(Просто ПРЫГНУТЬ.)
+DS_Well_32,DS,Snell,LINE,Снелл хватает тебя.
+DS_Well_33,DS,Snell,LINE,«НЕТ!»
+DS_Well_34,DS,Snell,LINE,«Вот <i>плохой</i> жрец!»
+DS_Well_35,DS,Snell,LINE,Он оттаскивает тебя от глубокой-преглубокой дыры.
+DS_Well_36,DS,PC,CHOICE,"«Спасибо. Сам не понимаю, на что я рассчитывал»."
+DS_Well_37,DS,Snell,LINE,«Чёрт...!»
+DS_Well_38,DS,Snell,LINE,"Он жадно ловит воздух, в шоке от того, что ты чуть не прыгнул."
+DS_Well_39,DS,Snell,LINE,«Не смей так делать!»
+DS_Well_40,DS,PC,CHOICE,"«Но Снелл, я же хотел спрыгнуть»."
+DS_Well_41,DS,Snell,LINE,«Пока я рядом — даже не думай!»
+DS_Well_42,DS,Snell,LINE,"«Хочешь сдохнуть от <i>ебучего стремительного спуска в подземелье</i> — делай это в свободное время, задница!»"
+DS_Well_43,DS,con,LINE,"Придётся вернуться сюда без Снелла, если хочешь добраться до Нижнего города..."
+DS_Well_44,DS,con,LINE,"Ты знаешь, что у тебя ПОЛУЧИТСЯ."
+DS_Well_45,DS,PC,CHOICE,(Уйти.)
+DS_Well_46,DS,OBJ,LINE,Ты делаешь шаг и встаёшь на край.
+DS_Well_47,DS,Meek,LINE,«Там дорога в подземелье».
+DS_Well_48,DS,Meek,LINE,«Мик немножко тоскует по дому. Тут хорошо!»
+DS_Well_49,DS,Snell,LINE,«Ты точно уверен?»
+DS_Well_50,DS,PC,CHOICE,"«Конечно, Снелл. Я чувствую магию колодца»."
+DS_Well_51,DS,Snell,LINE,...Ясно. Магический колодец. Эзотерическое падение.
+DS_Well_52,DS,PC,CHOICE,«Ага».
+DS_Well_53,DS,Snell,LINE,...А что значит «ага»?!
+DS_Well_54,DS,PC,CHOICE,«Нет».
+DS_Well_55,DS,Snell,LINE,«Что? Но...»
+DS_Well_56,DS,PC,CHOICE,(Просто прыгнуть.)
+DS_Well_57,DS,Snell,LINE,«ДА ЧТО ЖЕ ТАКОЕ!»
+DS_Well_58,DS,Snell,LINE,Гоблин прыгает вместе с тобой.
+DS_Well_59,DS,OBJ,LINE,А потом...
+DS_Well_60,DS,OBJ,LINE,Ты падаешь в темноту.
+DS_Well_61,DS,con,LINE,"Несколько секунд ты чувствуешь лишь воздух, проносящийся сквозь мундир и шлем."
+DS_Well_62,DS,con,LINE,Пока крайнее покалывание НЕ ЗАПОЛНЯЕТ твои чувства...
+DS_Well_63,DS,con,LINE,Чувство ПАДЕНИЯ.
+DS_Well_64,DS,con,LINE,Затем нутро наполняет другое ощущение.
+DS_Well_65,DS,wis,LINE,<i>Эзотерическое</i> ощущение.
+DS_Well_66,DS,wis,LINE,"Твоё падение бережно и осторожно замедляют, пока оно не превращается в лёгкий спуск."
+DS_Well_67,DS,wis,LINE,"Твоё падение бережно и осторожно замедляют, пока оно не превращается в лёгкий спуск."
+DS_Well_68,DS,int,LINE,Колодец прочитал над тобой «Пёрышко».
+DS_Well_69,DS,Snell,LINE,«<shake>ОХРЕНЕТЬ</shake>...!»
+DS_Well_70,DS,Snell,LINE,«Ха-ха!»
+DS_Well_71,DS,Snell,LINE,"«Мы, блять, ЛЕТИМ!»"
+DS_Well_72,DS,int,LINE,"Не совсем, гоблин."
+DS_Well_73,DS,OBJ,LINE,"Через мгновение ты видишь, как внизу, в темноте, проступает земля..."
+DS_Well_74,DS,PC,CHOICE,(Плавно коснуться земли.)
+DS_Well_75,DS,OBJ,LINE,Ты оказываешься на каком-то выступе.
+DS_Well_76,DS,Snell,LINE,«Хм. Только взгляни на это».
+DS_Well_77,DS,PC,CHOICE,(Осмотреться.)
+DS_Well_78,DS,OBJ,LINE,А затем — резкий и жестокий финал: ты с грохотом падаешь на землю.
+DS_Well_79,DS,con,LINE,ХРУСТ КОСТЕЙ.
+DS_Well_80,DS,wis,LINE,Ты лежишь в темноте.
+DS_Well_81,DS,con,LINE,Ты ИЗЛОМАН.
+DS_Well_82,DS,con,LINE,Но...
+DS_Well_83,DS,con,LINE,НО...!
+DS_Well_84,DS,con,LINE,Ты ЖИВ.
+DS_Well_85,DS,PC,CHOICE,(Судорожно вдохнуть.)
+DS_Well_86,DS,con,LINE,Сквозь хриплое дыхание ты это делаешь.
+DS_Well_87,DS,Snell,LINE,"И ты обнаруживаешь, что Снелл стоит над тобой."
+DS_Well_88,DS,Snell,LINE,"«Тебя долго искал. Понятия не имею, как ты выжил после такого падения, но молодец»."
+DS_Well_89,DS,PC,CHOICE,«Как...? Что...?»
+DS_Well_90,DS,Snell,LINE,"«Я догадался, что ты окажешься где-то тут, внизу. На этот выступ забираться было муторно, но я услышал, как ты сипишь»."
+DS_Well_91,DS,Snell,LINE,"«Я просто рад, что не пришлось просить леди Шалфейный Лист искать другого жреца. И ради дела, и ради твоего возможного воскрешения»."
+DS_Well_92,DS,Snell,LINE,"«Впрочем, неважно. Отряхивайся, и давай осмотрим это место»."
+DS_Well_93,DS,PC,CHOICE,(Осмотреться.)
+DS_Well_94,DS,PC,CHOICE,(Удариться о землю.)
+DS_Well_95,DS,DEATH,LINE,...
+DS_Well_96,DS,YOU,LINE,...
 Enc_Below_1,Enc,Masked,LINE,Словно из самого воздуха возникает фигура в маске.
 Enc_Below_2,Enc,Meek,LINE,«Хозяин — дурная аура <shake>сзади</shake>!»
 Enc_Below_3,Enc,Masked,LINE,"Грозная тень стоит с кинжалом в руке, готовая нанести удар."
